@@ -303,6 +303,25 @@
       "why_he": "הספר שלו נמכר בעשרות מיליוני עותקים והפך את בניית ההרגלים לשפה משותפת.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "Vr9OA_o6FsA",
+          "title": "James Clear, author of Atomic Habits, on how small habits lead to exponential growth over time.",
+          "source_url": "https://www.youtube.com/shorts/Vr9OA_o6FsA",
+          "about_he": "ג'יימס קליר, מחבר \"הרגלים אטומיים\", מסביר איך הרגלים קטנים מובילים לצמיחה מעריכית לאורך זמן.",
+          "bottom_line_he": "שיפור קטן ועקבי בהרגלים מצטבר עם הזמן לתוצאה הרבה יותר גדולה ממה שנראה בהתחלה.",
+          "worth_he": "למי שרוצה להבין את העיקרון שמאחורי כל הספר בלי לקרוא אותו."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "Bah0a66tIzo",
+          "title": "Atomic Habits by James Clear in 1 Minute: Transform Your Life with Small Changes",
+          "source_url": "https://www.youtube.com/shorts/Bah0a66tIzo",
+          "about_he": "סיכום של דקה אחת לספר \"הרגלים אטומיים\" מאת ג'יימס קליר.",
+          "worth_he": "למי שרוצה טעימה מהירה מהספר."
+        },
+        {
           "youtube_id": "M7kFkagIu1Q",
           "title": "Building atomic habits with James Clear | ReThinking with Adam Grant",
           "source_url": "https://www.youtube.com/watch?v=M7kFkagIu1Q",
@@ -313,12 +332,6 @@
           "title": "The Man Who Wrote Atomic Habits: Your Goals Are Quietly Restricting Your Happiness | James Clear",
           "source_url": "https://www.youtube.com/watch?v=rtufWBLOXgw",
           "blurb_he": "ראיון ארוך עם קליר על הרגלים, מטרות ולמה מערכות חשובות יותר מיעדים."
-        },
-        {
-          "youtube_id": "s4yYzQ3PwwE",
-          "title": "James Clear Explains Why Starting Is Your Real Superpower",
-          "source_url": "https://www.youtube.com/watch?v=s4yYzQ3PwwE",
-          "blurb_he": "קליר מסביר למה עצם ההתחלה, לא המוטיבציה, היא העל-כוח האמיתי."
         }
       ]
     },
@@ -329,6 +342,24 @@
       "role_he": "פרופסור למדעי המחשב בג'ורג'טאון, מחבר Deep Work ו-Slow Productivity",
       "why_he": "הקול המוביל בעולם על ריכוז, עבודה עמוקה וחיים דיגיטליים מכוונים.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "RrOcmC48Uqg",
+          "title": "Deep Work by Cal Newport - 1 Minute Summary #1Min1Book #BookSummary #DeepWork #CalNewport",
+          "source_url": "https://www.youtube.com/shorts/RrOcmC48Uqg",
+          "about_he": "סיכום של דקה אחת לספר \"עבודה עמוקה\" מאת קאל ניופורט.",
+          "worth_he": "למי שלא קרא את הספר ורוצה את התמצית."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "GBH-QVS6Mtc",
+          "title": "Four methods to practice deep work",
+          "source_url": "https://www.youtube.com/shorts/GBH-QVS6Mtc",
+          "about_he": "קאל ניופורט מציג ארבע שיטות לתרגל עבודה עמוקה ומרוכזת.",
+          "worth_he": "למי שמחפש שיטה מעשית להתחיל איתה."
+        },
         {
           "youtube_id": "nPzFhkTe2Uw",
           "title": "Rules For Deep Work — Updated for 2026 | Cal Newport",
@@ -351,6 +382,26 @@
       "why_he": "מחבר The 4-Hour Workweek ומראיין של מאות מבצעי-על על השגרות והשיטות שלהם.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "JenfAJqfJ14",
+          "title": "Tim Ferriss' 80/20 Rule: The Secret to Productive Success!",
+          "source_url": "https://www.youtube.com/shorts/JenfAJqfJ14",
+          "about_he": "טים פריס מסביר את כלל 80/20 כסוד להצלחה פרודוקטיבית.",
+          "bottom_line_he": "רוב התוצאות שלך מגיעות מחלק קטן מהפעולות שלך, ולכן כדאי למצוא את אותו חלק קטן.",
+          "worth_he": "למי שמרגיש עמוס במשימות ולא יודע על מה להתמקד."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "_RyFd-sICF4",
+          "title": "\"Focus on being productive instead of busy.\" — Tim Ferriss",
+          "source_url": "https://www.youtube.com/shorts/_RyFd-sICF4",
+          "about_he": "טים פריס על ההבדל בין להיות פרודוקטיבי לבין להיות עסוק.",
+          "bottom_line_he": "צריך להתמקד בלהיות פרודוקטיבי, לא בלהיות עסוק.",
+          "worth_he": "למי שמרגיש עסוק כל היום בלי להספיק דברים משמעותיים."
+        },
+        {
           "youtube_id": "doupx8SAs5Y",
           "title": "Tim Ferriss: How to Learn Better & Create Your Best Future | Huberman Lab Podcast",
           "source_url": "https://www.youtube.com/watch?v=doupx8SAs5Y",
@@ -372,6 +423,25 @@
       "why_he": "אחד היוצרים הנצפים בעולם בתחום הפרודוקטיביות, עם גישה מבוססת-ראיות ומהנה.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "Fz3FnH3IaOA",
+          "title": "Feel-Good Productivity - Ali Abdaal",
+          "source_url": "https://www.youtube.com/shorts/Fz3FnH3IaOA",
+          "about_he": "עלי עבדאל מציג את הגישה שלו ל\"פרודוקטיביות מרגישה טוב\".",
+          "bottom_line_he": "אפשר להיות פרודוקטיבי בלי לשחוק את עצמך, אם בוחרים משימות שמרגישות נכון.",
+          "worth_he": "למי שמרגיש שכל שיטת פרודוקטיביות גורמת לו לשחיקה."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "tI5EHrQZZu4",
+          "title": "Ali Abdaal explains why being a youtuber is better than being a doctor for him",
+          "source_url": "https://www.youtube.com/shorts/tI5EHrQZZu4",
+          "about_he": "עלי עבדאל מסביר למה להיות יוטיובר מתאים לו יותר מלהיות רופא.",
+          "worth_he": "למי ששוקל לעזוב קריירה יציבה בשביל תשוקה."
+        },
+        {
           "youtube_id": "h_TvzVO7LVk",
           "title": "Ali Abdaal | Feel-Good Productivity: How to Do More of What Matters to You | Talks at Google",
           "source_url": "https://m.youtube.com/watch?v=h_TvzVO7LVk",
@@ -382,12 +452,6 @@
           "title": "Productivity Expert: How To Finally Stay Productive: Ali Abdaal | E93",
           "source_url": "https://www.youtube.com/watch?v=Ck2yqXMofoc",
           "blurb_he": "ראיון על איך להישאר פרודוקטיבי לאורך זמן."
-        },
-        {
-          "youtube_id": "urgnixLJNjU",
-          "title": "Is Hard Work Overrated? Ali Abdaal on Feelgood Productivity",
-          "source_url": "https://www.youtube.com/watch?v=urgnixLJNjU",
-          "blurb_he": "עבדאל על הרעיון של 'פרודוקטיביות מרגישה טוב' - ואם עבודה קשה באמת מוערכת יתר על המידה."
         }
       ]
     },
@@ -398,6 +462,24 @@
       "role_he": "מומחה לניהול ידע אישי, מחבר Building a Second Brain",
       "why_he": "בנה את שיטת ה'מוח השני' ואת מערכת PARA שאימצו מאות אלפי עובדי ידע.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "eIVX5VCF6CI",
+          "title": "How do we deal with information overload? Build a second brain. #shorts",
+          "source_url": "https://www.youtube.com/shorts/eIVX5VCF6CI",
+          "about_he": "טיאגו פורטה על עומס מידע ועל איך לבנות \"מוח שני\" דיגיטלי שמארגן את החיים שלך.",
+          "worth_he": "למי שמרגיש מוצף במידע ובמשימות."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "2Xf4hcQ41SA",
+          "title": "Using a Second Brain 🧠",
+          "source_url": "https://www.youtube.com/shorts/2Xf4hcQ41SA",
+          "about_he": "הסבר קצר על הרעיון של \"מוח שני\" לארגון החיים הדיגיטליים.",
+          "worth_he": "למי שרוצה שיטה לארגן הערות ומידע."
+        },
         {
           "youtube_id": "Y86GOtc1KNo",
           "title": "Tiago Forte | Building a Second Brain | Talks at Google",
@@ -420,6 +502,25 @@
       "why_he": "מודל ההתנהגות שלו (B=MAP) הוא הבסיס המדעי של רוב שיטות ההרגלים המודרניות.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "y4UH7JCoQKU",
+          "title": "BJ Foggs Model - Motivation x Ability x Trigger",
+          "source_url": "https://www.youtube.com/shorts/y4UH7JCoQKU",
+          "about_he": "ביג'יי פוג מציג את המודל שלו: מוטיבציה כפול יכולת כפול טריגר.",
+          "bottom_line_he": "התנהגות קורית רק כשיש מספיק מוטיבציה, מספיק יכולת, וגורם מפעיל שמתרחש באותו רגע.",
+          "worth_he": "למי שרוצה להבין למה הרגלים חדשים לא נדבקים."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "64ysZ-SP1aE",
+          "title": "Fogg Behavior Model Explained in 60 Seconds",
+          "source_url": "https://www.youtube.com/shorts/64ysZ-SP1aE",
+          "about_he": "הסבר של 60 שניות למודל ההתנהגות של ביג'יי פוג.",
+          "worth_he": "למי שרוצה סיכום מהיר של המודל לפני שמנסים ליישם אותו."
+        },
+        {
           "youtube_id": "AdKUJxjn-R8",
           "title": "Forget big change, start with a tiny habit: BJ Fogg at TEDxFremont",
           "source_url": "https://www.youtube.com/watch?v=AdKUJxjn-R8",
@@ -440,6 +541,25 @@
       "role_he": "עיתונאי וסופר, מחבר Four Thousand Weeks",
       "why_he": "הקול שמזכיר לעולם הפרודוקטיביות שהזמן סופי ושהמטרה היא לבחור, לא להספיק הכול.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "M6S41pSYAyM",
+          "title": "Oliver Burkeman's Four Thousand Weeks changed Trevor Noah's entire perspective on time.",
+          "source_url": "https://www.youtube.com/shorts/M6S41pSYAyM",
+          "about_he": "אוליבר בורקמן על איך הספר \"ארבעת אלפים השבועות\" שינה לחלוטין את התפיסה של טרוור נואה לגבי זמן.",
+          "bottom_line_he": "בהנחה שתחיה עד גיל שמונים, יש לך בערך ארבעת אלפים שבועות בלבד, וזה משנה איך כדאי לחשוב על זמן.",
+          "worth_he": "למי שמרגיש שאין לו מספיק זמן לכל מה שהוא רוצה לעשות."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "8ZJjTnuYKWQ",
+          "title": "Why Doing It All Is Killing Your Life 💥",
+          "source_url": "https://www.youtube.com/shorts/8ZJjTnuYKWQ",
+          "about_he": "אוליבר בורקמן מסביר למה הניסיון \"לעשות הכול\" פוגע באיכות החיים.",
+          "worth_he": "למי שתמיד מרגיש שהוא מפגר אחרי רשימת המשימות שלו."
+        },
         {
           "youtube_id": "i9juUTtvCzI",
           "title": "Oliver Burkeman | Four Thousand Weeks: Time and How to Use It | Talks at Google",
@@ -462,6 +582,24 @@
       "why_he": "מתרגם מדעי מוח לפרוטוקולים מעשיים של ריכוז, מוטיבציה ושינה.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "FRmfTe474OM",
+          "title": "\"The Science of Dopamine: Explained by Andrew Huberman\"",
+          "source_url": "https://www.youtube.com/shorts/FRmfTe474OM",
+          "about_he": "אנדרו הוברמן, נוירוביולוג, מסביר את המדע שמאחורי דופמין.",
+          "worth_he": "למי שרוצה להבין מדעית למה קשה להתרכז."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "B_fXSJ97H0E",
+          "title": "Neuroscientist: How To Focus In 30 Seconds",
+          "source_url": "https://www.youtube.com/shorts/B_fXSJ97H0E",
+          "about_he": "אנדרו הוברמן נותן טיפ איך להתמקד תוך 30 שניות.",
+          "worth_he": "למי שצריך להתרכז עכשיו, מיד."
+        },
+        {
           "youtube_id": "XeN6eGO6FVQ",
           "title": "Controlling Your Dopamine for Motivation, Focus & Satisfaction | Huberman Lab Essentials",
           "source_url": "https://www.youtube.com/watch?v=XeN6eGO6FVQ",
@@ -472,12 +610,6 @@
           "title": "Optimizing Workspace for Productivity, Focus & Creativity | Huberman Lab Essentials",
           "source_url": "https://www.youtube.com/watch?v=23t_ynq2tmk",
           "blurb_he": "פרק על התאמת סביבת העבודה לפרודוקטיביות, ריכוז ויצירתיות."
-        },
-        {
-          "youtube_id": "5wHyklLr_FA",
-          "title": "How to Improve Your Attention & Focus | Dr. Jennifer Groh & Dr. Andrew Huberman",
-          "source_url": "https://www.youtube.com/watch?v=5wHyklLr_FA",
-          "blurb_he": "הוברמן וחוקרת קשב על כימיית המוח שמאחורי תשומת לב וריכוז."
         }
       ]
     },
@@ -488,6 +620,25 @@
       "role_he": "סופר ומרצה, מחבר Indistractable ו-Hooked",
       "why_he": "מסביר את שני צידי המטבע — איך מוצרים ממכרים אותנו ואיך לוקחים את הקשב בחזרה.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "3T_tAoKRWyo",
+          "title": "Remove all DISTRACTIONS with the 10-min Rule",
+          "source_url": "https://www.youtube.com/shorts/3T_tAoKRWyo",
+          "about_he": "ניר אייל מציג את \"כלל עשר הדקות\" להסרת הסחות דעת.",
+          "bottom_line_he": "כשמתחשק לך להיסחף להסחת דעת, חכה עשר דקות לפני שאתה נכנע לה.",
+          "worth_he": "למי שנופל כל פעם מחדש לרשתות החברתיות באמצע עבודה."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "mnuLDuTltD4",
+          "title": "The 4-Part Framework to Beat Distraction",
+          "source_url": "https://www.youtube.com/shorts/mnuLDuTltD4",
+          "about_he": "ניר אייל מציג מסגרת בת ארבעה חלקים להתגברות על הסחות דעת.",
+          "worth_he": "למי שרוצה שיטה שלמה ולא רק טריק אחד."
+        },
         {
           "youtube_id": "WtLIJwObk2M",
           "title": "Nir Eyal | Indistractable: How to Control Your Attention and Choose Your Life | Talks at Google",
@@ -509,6 +660,24 @@
       "role_he": "פרופסור להנדסה, יוצרת הקורס Learning How to Learn",
       "why_he": "הקורס המקוון הפופולרי בעולם על למידה נבנה על עבודתה, יחד עם הספר A Mind for Numbers.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "uuc5JM4PlhQ",
+          "title": "The Key to Faster Learning by Unlocking Curiousity",
+          "source_url": "https://www.youtube.com/shorts/uuc5JM4PlhQ",
+          "about_he": "ברברה אוקלי על איך סקרנות עוזרת ללמידה מהירה יותר.",
+          "worth_he": "למי שמתקשה להישאר ממוקד בזמן לימוד."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "xZZHxZB-E8k",
+          "title": "A Mind for Numbers by Barbara Oakley, Ph.D. (Heroic Wisdom Daily)",
+          "source_url": "https://www.youtube.com/shorts/xZZHxZB-E8k",
+          "about_he": "הצגת הספר \"מוח למספרים\" מאת ברברה אוקלי.",
+          "worth_he": "למי שמרגיש שהוא \"לא טיפוס של מתמטיקה\"."
+        },
         {
           "youtube_id": "O96fE1E-rf8",
           "title": "Learning how to learn | Barbara Oakley | TEDxOaklandUniversity",
@@ -675,7 +844,20 @@
         "https://atomichabitssummary.com/chapter-1-surprising-power-of-atomic-habits",
         "https://lastminutelecture.com/books/atomic-habits-1st-edition/chapters/the-surprising-power-of-atomic-habits/"
       ],
-      "image_query": "staircase steps sunlight"
+      "image_query": "staircase steps sunlight",
+      "hook_he": "שיפור של אחוז ביום. שנה אחרי: פי 37.",
+      "quiz": {
+        "q_he": "לפי קליר, הרגלים נראים חשובים כבר מההתחלה וההשפעה שלהם מורגשת מיד.",
+        "answer": false,
+        "explain_he": "הם נראים חסרי משמעות עד שחוצים סף קריטי, כמו ריבית דריבית."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "rpYy_qlWmkk",
+        "title": "Atomic Habits: How 1% Improvements Create Remarkable Results",
+        "source_url": "https://www.youtube.com/shorts/rpYy_qlWmkk",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_deep_work",
@@ -696,7 +878,20 @@
         "https://lankydan.dev/deep-work-a-summary/",
         "https://learnsharedo.com/book-deep-work-part-1-introduction-and-summary/"
       ],
-      "image_query": "locked door office focus"
+      "image_query": "locked door office focus",
+      "hook_he": "הכישרון הנדיר ביותר היום? לשבת שעה בלי להתפצל.",
+      "quiz": {
+        "q_he": "לפי ניופורט, איכות העבודה היא זמן שהושקע כפול עוצמת הריכוז.",
+        "answer": true,
+        "explain_he": "מי שמרוכז לאורך זמן מייצר עבודה איכותית ומתבלט."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "b12zBQSQHNY",
+        "title": "What Is Deep Work vs Shallow Work",
+        "source_url": "https://www.youtube.com/shorts/b12zBQSQHNY",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_getting_things_done",
@@ -716,7 +911,20 @@
         "https://williammeller.com/getting-things-done-by-david-allen/",
         "https://www.bookey.app/book/getting-things-done"
       ],
-      "image_query": "cluttered desk papers"
+      "image_query": "cluttered desk papers",
+      "hook_he": "הלחץ שלכם לא בא מהעבודה. הוא בא מהדברים שלא כתבתם.",
+      "quiz": {
+        "q_he": "לפי אלן, הראש נועד לאחסן רעיונות ומשימות ולא ליצור אותם.",
+        "answer": false,
+        "explain_he": "הראש נועד לייצר רעיונות, וכל 'פתוח' שלא נלכד ממשיך לצרוך קשב."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "EjfNOuQUbyg",
+        "title": "Getting Things Done in 60 Seconds #shorts",
+        "source_url": "https://www.youtube.com/shorts/EjfNOuQUbyg",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_7_habits",
@@ -737,7 +945,20 @@
         "https://www.coursehero.com/lit/The-7-Habits-of-Highly-Effective-People/part-1-inside-out-summary/",
         "https://alinmiu.com/2024/02/14/the-7-habits-of-highly-effective-people-part-one-paradigms-and-principles/"
       ],
-      "image_query": "mirror self reflection"
+      "image_query": "mirror self reflection",
+      "hook_he": "טכניקה לא תציל אתכם. המפה שלכם כן.",
+      "quiz": {
+        "q_he": "לפי קובי, שינוי אמיתי מתחיל בטכניקות השפעה ובתדמית.",
+        "answer": false,
+        "explain_he": "הוא מתחיל בפרדיגמות ובאופי, לא בטכניקות."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "BjNxB6vZJH4",
+        "title": "The 7 Habits of Highly Effective People by Stephen R. Covey — in 60 seconds",
+        "source_url": "https://www.youtube.com/shorts/BjNxB6vZJH4",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_power_of_habit",
@@ -757,7 +978,20 @@
         "https://www.supersummary.com/the-power-of-habit/part-1-chapter-1-summary/",
         "https://charlesduhigg.com/wp-content/uploads/2025/01/Power-of-Habit-Chapter-One.pdf"
       ],
-      "image_query": "vending machine snack"
+      "image_query": "vending machine snack",
+      "hook_he": "אדם שאיבד את הזיכרון עדיין למד הרגלים חדשים.",
+      "quiz": {
+        "q_he": "לפי דוהיג, המוח מבחין בין הרגל טוב לרע ושומר רק את הטובים.",
+        "answer": false,
+        "explain_he": "המוח לא מבחין ביניהם והוא שומר את כולם באותה צורה."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "KD_a9YEr2A0",
+        "title": "The Power of Habit by Charles Duhigg (Heroic Wisdom Daily)",
+        "source_url": "https://www.youtube.com/shorts/KD_a9YEr2A0",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_essentialism",
@@ -777,7 +1011,20 @@
         "https://medium.com/@johnnysbooksummaries/summary-of-essentialism-the-disciplined-pursuit-of-less-by-greg-mckeown-6d69585a05ad",
         "https://www.hustleescape.com/book-summary-essentialism-by-greg-mckeown/"
       ],
-      "image_query": "single flower vase"
+      "image_query": "single flower vase",
+      "hook_he": "לעשות פחות. לעשות רק את הנכון.",
+      "quiz": {
+        "q_he": "לפי מקיואן, אם לא תבחרו, אחרים יבחרו בשבילכם.",
+        "answer": true,
+        "explain_he": "בחירה מודעת היא הליבה של האסנציאליזם."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "gSHetDGVxX0",
+        "title": "Essentialism - 1 Minute Summary #1Min1Book #BookSummary #Essentialism #GregMcKeown",
+        "source_url": "https://www.youtube.com/shorts/gSHetDGVxX0",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_atomic_habits",
@@ -797,7 +1044,13 @@
         "https://medium.com/binibuku/atomic-habits-chapter-2-summary-how-your-habits-shape-your-identity-and-vice-versa-cbb95a51a569",
         "https://bitemybooks.com/atomic-habits-chapter-2-summary/"
       ],
-      "image_query": "runner identity shoes"
+      "image_query": "runner identity shoes",
+      "hook_he": "אל תשאלו מה תשיגו. שאלו מי תהיו.",
+      "quiz": {
+        "q_he": "לפי קליר, מטרה כמו 'לרדת 5 קילו' יעילה יותר מזהות כמו 'אני מתאמן'.",
+        "answer": false,
+        "explain_he": "זהות כמו 'אני מישהו שמתאמן בקביעות' יעילה יותר כמניע."
+      }
     },
     {
       "book_id": "b_atomic_habits",
@@ -817,7 +1070,13 @@
         "https://www.litcharts.com/lit/atomic-habits/chapter-3",
         "https://grahammann.net/book-notes/atomic-habits-james-clear"
       ],
-      "image_query": "recipe card steps"
+      "image_query": "recipe card steps",
+      "hook_he": "ארבע שאלות. כל הרגל שלכם ניתן לתכנון.",
+      "quiz": {
+        "q_he": "לפי קליר, כדי לשבור הרגל רע הופכים אותו לברור ומושך.",
+        "answer": false,
+        "explain_he": "כדי לשבור הרגל רע הופכים אותו לבלתי נראה, לא מושך, קשה ולא מספק."
+      }
     },
     {
       "book_id": "b_atomic_habits",
@@ -837,7 +1096,13 @@
         "https://medium.com/activated-thinker/atomic-habits-chapter-4-summary-the-man-who-didnt-look-right-power-of-awareness-db2717cefb3e",
         "https://omranic.com/atomic-habits-chapter-4-the-man-who-didnt-look-right/"
       ],
-      "image_query": "detective magnifying glass"
+      "image_query": "detective magnifying glass",
+      "hook_he": "רוב ההרגלים שלכם בלתי נראים. אפילו לכם.",
+      "quiz": {
+        "q_he": "לפי קליר, שינוי מתחיל במודעות להרגל הקיים.",
+        "answer": true,
+        "explain_he": "הרגלים שחוזרים על עצמם הופכים בלתי נראים ולכן צריך לשים לב אליהם."
+      }
     },
     {
       "book_id": "b_deep_work",
@@ -857,7 +1122,13 @@
         "https://www.simplimba.com/deep-work-by-cal-newport-book-summary/",
         "https://ursummary.com/deep-work-summary-by-chapter-cal-newport/"
       ],
-      "image_query": "crowded office cubicles"
+      "image_query": "crowded office cubicles",
+      "hook_he": "עסוקים זה לא פרודוקטיביים. פשוט נראה כך.",
+      "quiz": {
+        "q_he": "לפי ניופורט, בעבודת ידע בלי מדד ברור, עסוקות נראית לעין הופכת לתחליף מזויף לתפוקה.",
+        "answer": true,
+        "explain_he": "שיתוף פעולה מהיר ונוכחות ברשת מתוגמלים ארגונית גם כשהם פוגעים בריכוז."
+      }
     },
     {
       "book_id": "b_deep_work",
@@ -877,7 +1148,13 @@
         "https://theprocesshacker.com/blog/deep-work-cal-newport-pdf-book-summary",
         "https://www.runn.io/blog/deep-work-summary"
       ],
-      "image_query": "blacksmith forge craft"
+      "image_query": "blacksmith forge craft",
+      "hook_he": "נפח שקוע במלאכתו מלמד אותנו משהו על משמעות.",
+      "quiz": {
+        "q_he": "לפי ניופורט, משמעות מגיעה רק מההישג שבסוף ולא מהטביעה במשימה עצמה.",
+        "answer": false,
+        "explain_he": "טביעה מלאה במשימה קשה מספקת תחושת משמעות בפני עצמה."
+      }
     },
     {
       "book_id": "b_deep_work",
@@ -897,7 +1174,13 @@
         "https://grahammann.net/book-notes/deep-work-cal-newport",
         "https://deepworkblock.net/en/deep-work/4-rules-of-deep-work/"
       ],
-      "image_query": "morning coffee ritual desk"
+      "image_query": "morning coffee ritual desk",
+      "hook_he": "כוח רצון? תשכחו. מה שעובד זה טקס.",
+      "quiz": {
+        "q_he": "לפי ניופורט, כניסה לעבודה עמוקה צריכה להיות תלויה בכוח רצון יומיומי.",
+        "answer": false,
+        "explain_he": "היא צריכה להיות תלויה בטקסים וסדירות שמצמצמים את המאמץ."
+      }
     },
     {
       "book_id": "b_getting_things_done",
@@ -917,7 +1200,13 @@
         "https://lipsachhotray.medium.com/getting-things-done-chapter-2-summary-dd0907aebbcf",
         "https://www.shortform.com/blog/gtd-workflow/"
       ],
-      "image_query": "inbox sorting trays"
+      "image_query": "inbox sorting trays",
+      "hook_he": "חמישה צעדים. ואין יותר 'מה שמטריד אותי'.",
+      "quiz": {
+        "q_he": "לפי כלל שתי הדקות, פעולה שלוקחת פחות משתי דקות מבצעים מיד.",
+        "answer": true,
+        "explain_he": "זה הכלל בשלב ההבהרה של אלן."
+      }
     },
     {
       "book_id": "b_getting_things_done",
@@ -937,7 +1226,13 @@
         "http://apppm.man.dtu.dk/index.php/Getting_Things_Done_in_Project_Management:_The_Five_Phases_of_Project_Planning",
         "https://weekplan.net/Getting-Things-Done-The-Five-Stages-of-Mastering-Workflow/"
       ],
-      "image_query": "sticky notes planning wall"
+      "image_query": "sticky notes planning wall",
+      "hook_he": "המוח כבר מתכנן נכון. תפסיקו להפריע לו.",
+      "quiz": {
+        "q_he": "לפי אלן, תכנון טבעי מתחיל בטפסים מובנים ובתכנון נוקשה.",
+        "answer": false,
+        "explain_he": "הוא מתחיל בסיעור מוחות ללא שיפוט, ולא בתכנון מובנה מדי."
+      }
     },
     {
       "book_id": "b_getting_things_done",
@@ -957,7 +1252,13 @@
         "https://saanys.org/wp-content/uploads/2020/10/The-Main-Idea-Getting-Things-Done-August-2017.pdf",
         "https://theprocesshacker.com/blog/getting-things-done-book-summary"
       ],
-      "image_query": "junk drawer clutter"
+      "image_query": "junk drawer clutter",
+      "hook_he": "איסוף של 80% הוא עדיין לא מספיק.",
+      "quiz": {
+        "q_he": "לפי אלן, איסוף חלקי של 80% מהמחויבויות מספיק כדי להפיג את הלחץ.",
+        "answer": false,
+        "explain_he": "איסוף חלקי משאיר לחץ כי המוח לא סומך על המערכת."
+      }
     },
     {
       "book_id": "b_7_habits",
@@ -977,7 +1278,13 @@
         "https://www.franklincovey.com/courses/the-7-habits/habit-1/",
         "https://www.oberlo.com/blog/7-habits-of-highly-effective-people-by-stephen-covey-summary"
       ],
-      "image_query": "steering wheel driver"
+      "image_query": "steering wheel driver",
+      "hook_he": "בין מה שקרה לבין מה שתעשו יש רווח. ושם אתם חופשיים.",
+      "quiz": {
+        "q_he": "לפי קובי, יש לנו חופש לבחור את התגובה שלנו לכל מה שקורה.",
+        "answer": true,
+        "explain_he": "אנשים בעלי יוזמה לא נתונים לחסדי הנסיבות."
+      }
     },
     {
       "book_id": "b_7_habits",
@@ -997,7 +1304,13 @@
         "https://www.franklincovey.com/courses/the-7-habits/habit-2/",
         "https://www.tutuwaahwoi.com/booknotes/book-notes-habit-2-begin-with-the-end-in-mind-from-the-7-habits-of-highly-effective-people-by-stephen-r-covey/"
       ],
-      "image_query": "mountain summit view"
+      "image_query": "mountain summit view",
+      "hook_he": "אתם חיים לפי ברירת מחדל. או לפי חוקה.",
+      "quiz": {
+        "q_he": "לפי קובי, הצהרת ייעוד אישית עם הזמן הופכת ל'חוקה' שמנחה החלטות.",
+        "answer": true,
+        "explain_he": "היא הכלי המרכזי להתחיל עם הסוף בראש."
+      }
     },
     {
       "book_id": "b_7_habits",
@@ -1017,7 +1330,13 @@
         "https://www.shortform.com/blog/habit-3-put-first-things-first-7-habits/",
         "https://weekplan.net/habit-3-put-first-things-first/"
       ],
-      "image_query": "calendar priorities pen"
+      "image_query": "calendar priorities pen",
+      "hook_he": "הדבר הכי חשוב בלו\"ז שלכם לא מתקשר אליכם.",
+      "quiz": {
+        "q_he": "לפי קובי, רביע II הוא חשוב ודחוף.",
+        "answer": false,
+        "explain_he": "רביע II הוא חשוב אך לא דחוף, והוא המפתח לאפקטיביות ארוכת טווח."
+      }
     },
     {
       "book_id": "b_power_of_habit",
@@ -1037,7 +1356,13 @@
         "https://www.litcharts.com/lit/the-power-of-habit/summary",
         "https://www.scienceofpeople.com/power-of-habit-summary/"
       ],
-      "image_query": "chocolate bar craving"
+      "image_query": "chocolate bar craving",
+      "hook_he": "אף אחד לא קנה משחת שיניים בגלל התועלת.",
+      "quiz": {
+        "q_he": "לפי דוהיג, פפסודנט הצליחה כי יצרה תשוקה למוצר ולא רק הוכיחה תועלת.",
+        "answer": true,
+        "explain_he": "התשוקה היא המנוע הפסיכולוגי שמניע את כל לולאת ההרגל."
+      }
     },
     {
       "book_id": "b_power_of_habit",
@@ -1057,7 +1382,13 @@
         "https://www.litcharts.com/lit/the-power-of-habit/chapter-3-the-golden-rule-of-habit-change-why-transformation-occurs",
         "https://grahammann.net/book-notes/the-power-of-habit-charles-duhigg"
       ],
-      "image_query": "light switch on off"
+      "image_query": "light switch on off",
+      "hook_he": "את ההרגל אי אפשר למחוק. אבל אפשר לרמות אותו.",
+      "quiz": {
+        "q_he": "לפי הכלל הזהוב, כדי להחליף הרגל משנים גם את הרמז וגם את התגמול.",
+        "answer": false,
+        "explain_he": "שומרים על אותו רמז ואותו תגמול ומחליפים רק את השגרה."
+      }
     },
     {
       "book_id": "b_power_of_habit",
@@ -1078,7 +1409,13 @@
         "https://www.scienceofpeople.com/power-of-habit-summary/",
         "https://www.valuecapturellc.com/blog/paul-oneill-in-the-power-of-habit"
       ],
-      "image_query": "domino first tile falling"
+      "image_query": "domino first tile falling",
+      "hook_he": "פלפס, אלקואה, ושינוי אחד שפתח הכול.",
+      "quiz": {
+        "q_he": "לפי דוהיג, הצלחה דורשת לתקן את כל ההרגלים בבת אחת.",
+        "answer": false,
+        "explain_he": "היא תלויה בזיהוי כמה הרגלי מפתח שמחוללים שרשרת שינויים."
+      }
     },
     {
       "book_id": "b_essentialism",
@@ -1098,7 +1435,13 @@
         "https://medium.com/@johnnysbooksummaries/summary-of-essentialism-the-disciplined-pursuit-of-less-by-greg-mckeown-6d69585a05ad",
         "https://auresnotes.com/summary-essentialism-greg-mckeown/"
       ],
-      "image_query": "fork in road signpost"
+      "image_query": "fork in road signpost",
+      "hook_he": "כשאתם אומרים 'אני חייב', אתם משקרים.",
+      "quiz": {
+        "q_he": "לפי מקיואן, 'אני חייב' מסתיר בחירה אמיתית שקיימת גם כשהיא לא נוחה.",
+        "answer": true,
+        "explain_he": "החלפת 'אני חייב' ב'אני בוחר' משנה את תחושת השליטה."
+      }
     },
     {
       "book_id": "b_essentialism",
@@ -1118,7 +1461,13 @@
         "https://elevatesociety.com/takeaways-essentialism/",
         "https://nielsbohrmann.com/essentialism-book-summary/"
       ],
-      "image_query": "needle in haystack"
+      "image_query": "needle in haystack",
+      "hook_he": "רוב מה שעל הצלחת שלכם לא חשוב. מי מהם כן?",
+      "quiz": {
+        "q_he": "לפי מקיואן, רוב הדברים בחיים הם 'חיוניים' ורק מעטים הם טריוויאליים.",
+        "answer": false,
+        "explain_he": "הרוב הוא 'רבים טריוויאליים' ורק מעטים הם חיוניים באמת."
+      }
     },
     {
       "book_id": "b_essentialism",
@@ -1138,7 +1487,13 @@
         "https://medium.com/@DeanNatukunda/a-summary-and-review-of-essentialism-by-greg-mckeown-5d8c7fe266b3",
         "https://elevatesociety.com/takeaways-essentialism/"
       ],
-      "image_query": "scale balance weighing"
+      "image_query": "scale balance weighing",
+      "hook_he": "אם זה לא 'כן מוחלט', זה 'לא'.",
+      "quiz": {
+        "q_he": "לפי מקיואן, אסנציאליסט מנסה להימנע מכל פשרה בבחירותיו.",
+        "answer": false,
+        "explain_he": "הוא מקבל במודע את המחיר של כל בחירה, כמו סאות'ווסט שהסכימה לפשרות ברורות."
+      }
     }
   ]
 }

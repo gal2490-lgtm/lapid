@@ -296,6 +296,24 @@
       "why_he": "הביוגרף המשפיע ביותר של דורנו — ג'ובס, מאסק, לאונרדו, איינשטיין ופרנקלין.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "u2F93908Uvo",
+          "title": "Elon Musk biographer Walter Isaacson on the struggles of great minds",
+          "source_url": "https://www.youtube.com/shorts/u2F93908Uvo",
+          "about_he": "וולטר אייזקסון, הביוגרף של אילון מאסק, מדבר על המאבקים הפנימיים של אנשי גאונות.",
+          "worth_he": "למי שקרא את הביוגרפיה של מאסק ורוצה עוד פיסת תובנה."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "6rmj8ZJNkAI",
+          "title": "Einstein: His Life and Universe by Walter Isaacson - 1 Minute Summary #1Min1Book #BookSummary",
+          "source_url": "https://www.youtube.com/shorts/6rmj8ZJNkAI",
+          "about_he": "סיכום של דקה אחת לספר \"איינשטיין: חייו ויקומו\" מאת וולטר אייזקסון.",
+          "worth_he": "למי שרוצה טעימה קצרה מהביוגרפיה של איינשטיין."
+        },
+        {
           "youtube_id": "wUsHHNmUWno",
           "title": "Walter Isaacson interview on his latest biography, \"Elon Musk\"",
           "source_url": "https://www.youtube.com/watch?v=wUsHHNmUWno",
@@ -316,6 +334,25 @@
       "role_he": "היסטוריון, מרצה באוניברסיטה העברית, מחבר 'קיצור תולדות האנושות'",
       "why_he": "ההיסטוריון הישראלי הנקרא ביותר בעולם, שמחבר בין היסטוריה ארוכת טווח לשאלות של טכנולוגיה ועתיד.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "-D2i2zY8vw8",
+          "title": "Sapiens by Yuval Noah Harari - 1 Minute Summary #sapiens #homosapien #book #booksummary #shorts",
+          "source_url": "https://www.youtube.com/shorts/-D2i2zY8vw8",
+          "about_he": "סיכום של דקה אחת לספר \"קיצור תולדות האנושות\" מאת יובל נח הררי.",
+          "worth_he": "למי שלא קרא את הספר ורוצה את התמצית במהירות."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "6-x13VM_1Ww",
+          "title": "Yuval Noah Harari: AI is a knife that can decide by itself whether to cut salad or to commit murder.",
+          "source_url": "https://www.youtube.com/shorts/6-x13VM_1Ww",
+          "about_he": "יובל נח הררי משווה בינה מלאכותית לסכין שיכולה להחליט בעצמה אם לחתוך סלט או לרצוח.",
+          "bottom_line_he": "בניגוד לכלים קודמים, בינה מלאכותית יכולה לקבל החלטות בעצמה בלי שאדם יכוון אותה בכל רגע.",
+          "worth_he": "למי שרוצה לחשוב מחדש על הסיכון שבבינה מלאכותית."
+        },
         {
           "youtube_id": "Bw9P_ZXWDJU",
           "title": "21 Lessons for the 21st Century | Yuval Noah Harari | Talks at Google",
@@ -338,6 +375,24 @@
       "why_he": "היסטוריון כלכלי ופוליטי שמיישם היסטוריה על גיאופוליטיקה ושווקים בזמן אמת.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "mLkvwl5M8LE",
+          "title": "Was the British Empire a net positive for the world? #history #britain #ukpolitics #colonisation",
+          "source_url": "https://www.youtube.com/shorts/mLkvwl5M8LE",
+          "about_he": "ניל פרגוסון דן בשאלה השנויה במחלוקת אם האימפריה הבריטית הייתה בסך הכול חיובית לעולם.",
+          "worth_he": "למי שרוצה נקודת מבט שנויה במחלוקת על קולוניאליזם."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "ZE3B9KPrWtk",
+          "title": "The Ascent of Money: Niall Ferguson's Book Reviewed #shorts",
+          "source_url": "https://www.youtube.com/shorts/ZE3B9KPrWtk",
+          "about_he": "סקירה קצרה לספרו של ניל פרגוסון \"עליית הכסף\" על תולדות הכספים מאז מצרים העתיקה.",
+          "worth_he": "למי שמתעניין בהיסטוריה של כסף ופיננסים."
+        },
+        {
           "youtube_id": "vDBZeHhx3YE",
           "title": "Conflict: Niall Ferguson on Ukraine, Taiwan, and His War of Words with V. P. Vance",
           "source_url": "https://www.youtube.com/watch?v=vDBZeHhx3YE",
@@ -348,12 +403,6 @@
           "title": "Niall Ferguson on What History Teaches Us About Covid-19",
           "source_url": "https://www.youtube.com/watch?v=OQ4bfsElVNs",
           "blurb_he": "שיחה עם ראנה מיטר על מה ההיסטוריה מלמדת על מגפות ואסונות."
-        },
-        {
-          "youtube_id": "G1gZnM1J9ok",
-          "title": "Welcome to Cold War Two: historian Niall Ferguson on geopolitics in 2026",
-          "source_url": "https://www.youtube.com/watch?v=G1gZnM1J9ok",
-          "blurb_he": "פרגוסון על מה שהוא מכנה 'המלחמה הקרה השנייה' ומה אפשר ללמוד מהראשונה."
         }
       ]
     },
@@ -364,6 +413,24 @@
       "role_he": "היסטוריון בריטי, ביוגרף של צ'רצ'יל ונפוליאון, חבר בית הלורדים",
       "why_he": "הביוגרף המוביל של צ'רצ'יל וסמכות על מנהיגות צבאית ומדינית.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "QBRVd3uFgQs",
+          "title": "Why Napoleon lost at Waterloo",
+          "source_url": "https://www.youtube.com/shorts/QBRVd3uFgQs",
+          "about_he": "ההיסטוריון אנדרו רוברטס מסביר למה נפוליאון הפסיד בקרב ווטרלו.",
+          "worth_he": "למי שמתעניין בקרבות נפוליאון."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "6mRuX9j3jPQ",
+          "title": "Why Wellington Refused To Kill Napoleon",
+          "source_url": "https://www.youtube.com/shorts/6mRuX9j3jPQ",
+          "about_he": "אנדרו רוברטס מספר על הרגע שבו הדוכס מוולינגטון יכול היה לחסל את נפוליאון ולא עשה זאת.",
+          "worth_he": "למי שאוהב רגעי מפנה היסטוריים קטנים עם השפעה גדולה."
+        },
         {
           "youtube_id": "iLJB2f5HUeA",
           "title": "Why Churchill Still Matters: Andrew Roberts on Great Men in History",
@@ -386,6 +453,15 @@
       "why_he": "המגיש podcast שהפך היסטוריה צבאית לסיפורים בני שעות ששומעים מיליונים.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "o-TC7AJp9kE",
+          "title": "July 2024 Recommendations Part 2-Mania for Subjugation",
+          "source_url": "https://www.youtube.com/shorts/o-TC7AJp9kE",
+          "about_he": "המלצה על פרק \"Mania for Subjugation\" מתוך ה-podcast Hardcore History של דן קרלין.",
+          "worth_he": "למי שמחפש פרק פודקאסט היסטוריה חדש להתחיל איתו."
+        },
+        {
           "youtube_id": "_zgctx6nmCw",
           "title": "Dan Carlin | The New Golden Age of Oral Historical Storytelling | Talks at Google",
           "source_url": "https://www.youtube.com/watch?v=_zgctx6nmCw",
@@ -406,6 +482,26 @@
       "role_he": "היסטוריונית נשיאותית, זוכת פרס פוליצר",
       "why_he": "הסמכות המובילה על מנהיגות נשיאותית — לינקולן, רוזוולט, ג'ונסון.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "jL-BunQE9To",
+          "title": "Doris Kearns Goodwin: The greatest thing a president can display is 'character'",
+          "source_url": "https://www.youtube.com/shorts/jL-BunQE9To",
+          "about_he": "דוריס קירנס גודווין על התכונה החשובה ביותר שנשיא יכול להפגין: אופי.",
+          "bottom_line_he": "הדבר הגדול ביותר שנשיא יכול להפגין הוא אופי, לא כריזמה או כישרון רטורי.",
+          "worth_he": "למי שמתעניין בתכונות מנהיגות של נשיאים גדולים."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "BAUOKP6OWPo",
+          "title": "Leadership In Turbulent Times by Doris Kearns Goodwin (Heroic Wisdom Daily)",
+          "source_url": "https://www.youtube.com/shorts/BAUOKP6OWPo",
+          "about_he": "הצגת הספר \"מנהיגות בזמנים סוערים\" מאת דוריס קירנס גודווין.",
+          "bottom_line_he": "מנהיגים גדולים צומחים דווקא בתוך משברים, לא למרותם.",
+          "worth_he": "למי שמחפש השראה למנהיגות בתקופה קשה."
+        },
         {
           "youtube_id": "IYt5KAODwJs",
           "title": "The David Rubenstein Show: Doris Kearns Goodwin",
@@ -428,6 +524,24 @@
       "why_he": "הביוגרף שסיפורי חייהם של בוני אמריקה בידיו הפכו לתרבות פופולרית.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "tOgTPZCbshs",
+          "title": "How has #Hamilton reshaped the way Americans learn about history?",
+          "source_url": "https://www.youtube.com/shorts/tOgTPZCbshs",
+          "about_he": "רון צ'רנוב על איך הביוגרפיה שלו על המילטון והמחזמר שינו את האופן שבו אמריקאים לומדים היסטוריה.",
+          "worth_he": "למי שאהב את המחזמר \"המילטון\" ורוצה להכיר את המקור."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "zoqFD6Wrdrc",
+          "title": "What was the inspiration behind the book that would lead to the creation of the #Hamilton musical?",
+          "source_url": "https://www.youtube.com/shorts/zoqFD6Wrdrc",
+          "about_he": "רון צ'רנוב מספר מה היה המקור להשראה לספר שהוביל ליצירת המחזמר \"המילטון\".",
+          "worth_he": "למי שרוצה להכיר את סיפור המקור של אחד המחזמרים המצליחים בהיסטוריה."
+        },
+        {
           "youtube_id": "7q_0ClFH_8A",
           "title": "Ron Chernow: Hamilton and Washington (Full Length)",
           "source_url": "https://www.youtube.com/watch?v=7q_0ClFH_8A",
@@ -449,6 +563,25 @@
       "why_he": "טבע את 'מלכודת תוקידידס' והפך את ההיסטוריה של יריבות מעצמות לכלי מדיניות.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "FeiCnZI8WHE",
+          "title": "What is The Thucydides Trap?",
+          "source_url": "https://www.youtube.com/shorts/FeiCnZI8WHE",
+          "about_he": "הסבר קצר על \"מלכודת תוקידידס\" - המושג שטבע גרהם אליסון.",
+          "bottom_line_he": "כאשר כוח עולה מאיים על כוח שליט, הסיכוי למלחמה ביניהם עולה משמעותית.",
+          "worth_he": "למי שרוצה להבין את המתח הגיאופוליטי בין ארה\"ב לסין."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "8KdcK7uGueY",
+          "title": "Harvard Prof. Graham Allison on Russia-China alliance #StudentPolicyReview #shorts",
+          "source_url": "https://www.youtube.com/shorts/8KdcK7uGueY",
+          "about_he": "פרופסור גרהם אליסון מהרווארד על ברית רוסיה-סין.",
+          "worth_he": "למי שעוקב אחרי יחסי הכוחות הגלובליים העכשוויים."
+        },
+        {
           "youtube_id": "GAJ6SXMb-YI",
           "title": "Graham Allison: Unpacking Thucydides's Trap",
           "source_url": "https://www.youtube.com/watch?v=GAJ6SXMb-YI",
@@ -459,12 +592,6 @@
           "title": "Graham Allison on the Thucydides Trap | Munich Security Conference 2020",
           "source_url": "https://www.youtube.com/watch?v=rKBiaCa7wVk",
           "blurb_he": "שיחה בוועידת הביטחון של מינכן על ארה\"ב, סין והסיכון למלחמה."
-        },
-        {
-          "youtube_id": "cjiBelnHPbA",
-          "title": "Expert who wrote about \"Thucydides trap\" reacts to Xi Jinping warning to Trump about U.S. and China",
-          "source_url": "https://www.youtube.com/watch?v=cjiBelnHPbA",
-          "blurb_he": "אליסון מגיב לאזהרת שי ג'ינפינג לטראמפ, ומסביר מה זה אומר על מלכודת תוקידידס."
         }
       ]
     },
@@ -475,6 +602,24 @@
       "role_he": "פרופסור להיסטוריה גלובלית באוקספורד, מחבר 'דרכי המשי'",
       "why_he": "ההיסטוריון שהעביר את מרכז הכובד של ההיסטוריה העולמית מאירופה לאסיה.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "CfzZlYNCeVA",
+          "title": "The New Silk Roads by Peter Frankopan #books #booktok #booktube #bookreview",
+          "source_url": "https://www.youtube.com/shorts/CfzZlYNCeVA",
+          "about_he": "סקירת ספר קצרה ל\"דרכי המשי החדשות\" מאת פיטר פרנקופן.",
+          "worth_he": "למי שרוצה טעימה מהספר לפני שקוראים אותו במלואו."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "KRBq7c7z3QA",
+          "title": "Russia & China aren't the only threat to the world order",
+          "source_url": "https://www.youtube.com/shorts/KRBq7c7z3QA",
+          "about_he": "ההיסטוריון פיטר פרנקופן מסביר שרוסיה וסין אינן האיום היחיד על הסדר העולמי.",
+          "worth_he": "למי שרוצה נקודת מבט רחבה יותר על איומים גיאופוליטיים."
+        },
         {
           "youtube_id": "8AzcYynIL9c",
           "title": "The Silk Roads: A Decade On - Peter Frankopan, Professor of Global History at Oxford",
@@ -497,6 +642,24 @@
       "why_he": "היסטוריון פופולרי שכתב את הביוגרפיות של ירושלים, סטלין והמזרח התיכון המודרני.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "gKbj_f6tYiQ",
+          "title": "The Making of the Modern Middle East with Simon Sebag Montefiore",
+          "source_url": "https://www.youtube.com/shorts/gKbj_f6tYiQ",
+          "about_he": "סיימון סבאג מונטיפיורי על עיצובו של המזרח התיכון המודרני.",
+          "worth_he": "למי שרוצה רקע היסטורי קצר על המזרח התיכון."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "ik0kWOw_wes",
+          "title": "What does the future hold for Iran? With Historian & Author Simon Sebag Montefiore.",
+          "source_url": "https://www.youtube.com/shorts/ik0kWOw_wes",
+          "about_he": "ההיסטוריון סיימון סבאג מונטיפיורי על מה שצפוי לאיראן בעתיד.",
+          "worth_he": "למי שעוקב אחרי האירועים הנוכחיים באיראן ורוצה הקשר היסטורי."
+        },
+        {
           "youtube_id": "Rm9UErAqYSA",
           "title": "The Full History of the Creation of Israel | Simon Sebag Montefiore",
           "source_url": "https://www.youtube.com/watch?v=Rm9UErAqYSA",
@@ -507,12 +670,6 @@
           "title": "An evening with Simon Sebag Montefiore",
           "source_url": "https://www.youtube.com/watch?v=yOM3raQeR7o",
           "blurb_he": "שיחה עם פרופ' סול דיוויד על ספרו 'The World' — היסטוריה של העולם דרך משפחות."
-        },
-        {
-          "youtube_id": "wJWi0jHgwXs",
-          "title": "Simon Sebag Montefiore explains Middle East 'mayhem'",
-          "source_url": "https://www.youtube.com/watch?v=wJWi0jHgwXs",
-          "blurb_he": "מונטיפיורי מסביר את התהום ההיסטורית שמאחורי המהומה במזרח התיכון."
         }
       ]
     }
@@ -670,7 +827,20 @@
         "https://www.sparknotes.com/lit/the-art-of-war/section1/",
         "https://suntzusaid.com/book/1"
       ],
-      "image_query": "ancient map battle strategy"
+      "image_query": "ancient map battle strategy",
+      "hook_he": "חמישה גורמים כבר קבעו מי ינצח. עוד לפני הירייה הראשונה.",
+      "quiz": {
+        "q_he": "לפי סון דזה, תכנון והכנה מכריעים את המלחמה לפני שהיא מתחילה.",
+        "answer": true,
+        "explain_he": "השוואת שני הצדדים בחמשת הגורמים מגלה מי ינצח."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "XuiPfpUdALs",
+        "title": "Sun Tzu's Rule: Win the Battle Before It Begins",
+        "source_url": "https://www.youtube.com/shorts/XuiPfpUdALs",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_sapiens",
@@ -693,7 +863,20 @@
         "https://saurabhdashora.com/sapiens-chapter-1-summary-analysis/",
         "https://www.supersummary.com/sapiens/part-1/"
       ],
-      "image_query": "prehistoric human skull"
+      "image_query": "prehistoric human skull",
+      "hook_he": "רוב ההיסטוריה שלנו? היינו אחד משישה.",
+      "quiz": {
+        "q_he": "לפי הררי, במשך תקופה ארוכה חי הומו ספיינס לבדו, בלי מיני אדם אחרים.",
+        "answer": false,
+        "explain_he": "לפחות שישה מיני אדם חיו במקביל, ביניהם הניאנדרטלים."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "WVnGiTcirvk",
+        "title": "Sapiens Explained: The Story of Humanity That Will Change How You See the World",
+        "source_url": "https://www.youtube.com/shorts/WVnGiTcirvk",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_guns_germs_and_steel",
@@ -716,7 +899,20 @@
         "https://study.com/academy/lesson/guns-germs-and-steel-prologue-summary.html",
         "https://www.litcharts.com/lit/guns-germs-and-steel/chapter-1-up-to-the-starting-line"
       ],
-      "image_query": "tropical village huts"
+      "image_query": "tropical village huts",
+      "hook_he": "שאלה אחת מחוף בגינאה החדשה בנתה ספר שלם.",
+      "quiz": {
+        "q_he": "דיימונד מסביר את הפער בין חברות בעליונות אינטלקטואלית או ביולוגית.",
+        "answer": false,
+        "explain_he": "דיימונד דוחה הסברים כאלה ומצביע על מקריות גיאוגרפית."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "aYHILGp96qI",
+        "title": "The Story of Power: Guns, Germs, and Steel",
+        "source_url": "https://www.youtube.com/shorts/aYHILGp96qI",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_on_war",
@@ -739,7 +935,20 @@
         "https://www.coursehero.com/lit/On-War/book-1-chapter-1-summary/",
         "https://clausewitzstudies.org/readings/Bassford/Trinity/TRININTR.htm"
       ],
-      "image_query": "cannon battlefield smoke"
+      "image_query": "cannon battlefield smoke",
+      "hook_he": "מלחמה היא לא פיצוץ. היא מסר.",
+      "quiz": {
+        "q_he": "לפי קלאוזביץ, מלחמה היא כלי פוליטי אמיתי והמשך המדיניות באמצעים אחרים.",
+        "answer": true,
+        "explain_he": "האלימות היא האמצעי, וכפיית הרצון על היריב היא המטרה."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "vByu__72iSI",
+        "title": "Clausewitz: War is Politics by Other Means",
+        "source_url": "https://www.youtube.com/shorts/vByu__72iSI",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_the_lessons_of_history",
@@ -762,7 +971,13 @@
         "https://en.wikipedia.org/wiki/The_Lessons_of_History",
         "https://lanredahunsi.com/book-summary-the-lessons-of-history-by-will-and-ariel-durant/"
       ],
-      "image_query": "old library books shelves"
+      "image_query": "old library books shelves",
+      "hook_he": "כמה אתם באמת יודעים על העבר?",
+      "quiz": {
+        "q_he": "לפי הדוראנטים, הידע ההיסטורי שלנו שלם ונטול הטיות.",
+        "answer": false,
+        "explain_he": "הם מדגישים שהידע חלקי ומוטה ולכן נדרשת ענווה."
+      }
     },
     {
       "book_id": "b_team_of_rivals",
@@ -784,7 +999,20 @@
         "https://www.bookey.app/book/team-of-rivals",
         "https://en.wikipedia.org/wiki/Team_of_Rivals"
       ],
-      "image_query": "telegraph office 1860"
+      "image_query": "telegraph office 1860",
+      "hook_he": "ארבעה אנשים חיכו לטלגרף. שלושה הפסידו ונכנסו לקבינט.",
+      "quiz": {
+        "q_he": "לפי גודווין, לינקולן היה סנאטור מוביל לפני ועידת 1860.",
+        "answer": false,
+        "explain_he": "הוא היה זר מבחוץ, עורך דין מספרינגפילד, ולא סנאטור ולא מושל."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "r29oPMhX30g",
+        "title": "The Authentic Leadership of Abraham Lincoln: A Team of Rivals",
+        "source_url": "https://www.youtube.com/shorts/r29oPMhX30g",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_the_art_of_war",
@@ -804,7 +1032,13 @@
         "https://www.litcharts.com/lit/the-art-of-war/chapter-2",
         "https://www.coursehero.com/lit/The-Art-of-War/chapter-2-summary/"
       ],
-      "image_query": "war supply wagons"
+      "image_query": "war supply wagons",
+      "hook_he": "אפילו המנצח יוצא מרושש. אלא אם נצח מהר.",
+      "quiz": {
+        "q_he": "לפי סון דזה, מלחמה ממושכת עלולה להועיל למדינה שמנהלת אותה.",
+        "answer": false,
+        "explain_he": "הוא טוען שאין דוגמה למלחמה ארוכה שהועילה למדינה שניהלה אותה."
+      }
     },
     {
       "book_id": "b_the_art_of_war",
@@ -824,7 +1058,13 @@
         "https://www.litcharts.com/lit/the-art-of-war/chapter-3",
         "https://www.sparknotes.com/lit/the-art-of-war/summary-and-analysis/"
       ],
-      "image_query": "chess checkmate board"
+      "image_query": "chess checkmate board",
+      "hook_he": "מאה ניצחונות במאה קרבות? זה עדיין לא שיא.",
+      "quiz": {
+        "q_he": "לפי סון דזה, תקיפת ערים מבוצרות היא הדרך הטובה ביותר להילחם.",
+        "answer": false,
+        "explain_he": "זו הדרך הגרועה ביותר; הטובה ביותר היא לשבש את תוכניות היריב."
+      }
     },
     {
       "book_id": "b_the_art_of_war",
@@ -844,7 +1084,13 @@
         "https://suntzusaid.com/book/4",
         "https://www.druglibrary.net/schaffer/GENERAL/artofwar/chapter4.htm"
       ],
-      "image_query": "fortress wall defense"
+      "image_query": "fortress wall defense",
+      "hook_he": "קודם תהפכו לבלתי ניתנים להבסה. אחר כך תחכו.",
+      "quiz": {
+        "q_he": "לפי סון דזה, ההזדמנות לנצח תלויה ביריב ולא בכם.",
+        "answer": true,
+        "explain_he": "הביטחון מפני תבוסה בידיכם, אבל ההזדמנות לנצח תלויה ביריב."
+      }
     },
     {
       "book_id": "b_sapiens",
@@ -864,7 +1110,13 @@
         "https://www.litcharts.com/lit/sapiens/chapter-2-the-tree-of-knowledge",
         "https://saurabhdashora.com/sapiens-chapter-2-summary-analysis/"
       ],
-      "image_query": "ancient manuscript scroll"
+      "image_query": "ancient manuscript scroll",
+      "hook_he": "הדבר היחיד שמפריד אותנו מהשימפנזים הוא שקר.",
+      "quiz": {
+        "q_he": "לפי הררי, אמונה משותפת בבדיה מאפשרת שיתוף פעולה בין זרים גמורים.",
+        "answer": true,
+        "explain_he": "דת, כסף ומדינה הן 'בדיות' משותפות שמאפשרות ארגון המוני."
+      }
     },
     {
       "book_id": "b_sapiens",
@@ -884,7 +1136,13 @@
         "https://www.litcharts.com/lit/sapiens/chapter-3-a-day-in-the-life-of-adam-and-eve",
         "https://saurabhdashora.com/sapiens-chapter-3-summary-analysis/"
       ],
-      "image_query": "forager basket berries"
+      "image_query": "forager basket berries",
+      "hook_he": "הציידים-לקטים ליקטו יותר משציידו. ואולי חיו טוב יותר.",
+      "quiz": {
+        "q_he": "לפי הררי, רוב התזונה של הציידים-לקטים הגיעה מציד גדול.",
+        "answer": false,
+        "explain_he": "רוב התזונה הגיעה מליקוט של פירות יער, שורשים וטרמיטים."
+      }
     },
     {
       "book_id": "b_sapiens",
@@ -904,7 +1162,13 @@
         "https://www.litcharts.com/lit/sapiens/chapter-4-the-flood",
         "https://saurabhdashora.com/sapiens-chapter-4-summary-the-flood/"
       ],
-      "image_query": "mammoth skeleton museum"
+      "image_query": "mammoth skeleton museum",
+      "hook_he": "23 מתוך 24 חיות ענק נעלמו. האשם לא היה מזג האוויר.",
+      "quiz": {
+        "q_he": "לפי הררי, ההכחדות באוסטרליה תואמות שינויי אקלים ולא את הגעת האדם.",
+        "answer": false,
+        "explain_he": "התזמון תואם את הגעת הספיינס, ולכן הררי דוחה את הסבר האקלים."
+      }
     },
     {
       "book_id": "b_guns_germs_and_steel",
@@ -924,7 +1188,13 @@
         "https://www.litcharts.com/lit/guns-germs-and-steel/chapter-2-a-natural-experiment-of-history",
         "https://study.com/academy/lesson/guns-germs-and-steel-chapter-2-summary.html"
       ],
-      "image_query": "polynesian island canoe"
+      "image_query": "polynesian island canoe",
+      "hook_he": "אותו עם, אלף שנה, וחברות הפוכות לגמרי.",
+      "quiz": {
+        "q_he": "לפי דיימונד, הפער בין המאורי למוריורי נבע מהבדל גנטי ביניהם.",
+        "answer": false,
+        "explain_he": "לא היה ביניהם הבדל גנטי; הסביבה השונה יצרה את הפער."
+      }
     },
     {
       "book_id": "b_guns_germs_and_steel",
@@ -944,7 +1214,13 @@
         "https://www.coursehero.com/lit/Guns-Germs-and-Steel/summaries/",
         "https://www.cs.utexas.edu/~cline/seminar/Guns/GGSstudyguide.pdf"
       ],
-      "image_query": "spanish conquistador armor"
+      "image_query": "spanish conquistador armor",
+      "hook_he": "168 איש מול עשרות אלפים. ואף אחד לא הופתע.",
+      "quiz": {
+        "q_he": "לפי דיימונד, הניצחון הספרדי על האינקה נבע ביתרון אחד בלבד.",
+        "answer": false,
+        "explain_he": "הניצחון נבע משילוב של יתרונות: פלדה, סוסים, טקטיקה וכתב."
+      }
     },
     {
       "book_id": "b_guns_germs_and_steel",
@@ -964,7 +1240,13 @@
         "https://www.litcharts.com/lit/guns-germs-and-steel/chapter-4-farmer-power",
         "https://www.bookrags.com/studyguide-guns-germs-and-steel/chapanal005.html"
       ],
-      "image_query": "wheat field harvest"
+      "image_query": "wheat field harvest",
+      "hook_he": "מי האכיל את המלכים?",
+      "quiz": {
+        "q_he": "עודפי מזון מאפשרים קיום מומחים שלא מגדלים אוכל בעצמם.",
+        "answer": true,
+        "explain_he": "חיילים, כמרים ופקידים התקיימו בזכות עודפי המזון החקלאיים."
+      }
     },
     {
       "book_id": "b_on_war",
@@ -984,7 +1266,13 @@
         "https://clausewitzstudies.org/readings/OnWar1873/BK1ch02.html",
         "https://www.coursehero.com/lit/On-War/book-1-chapters-2-3-summary/"
       ],
-      "image_query": "military map table strategy"
+      "image_query": "military map table strategy",
+      "hook_he": "למה נלחמים? ברגע שמתבלבלים בין האמצעי למטרה, הכול נשבר.",
+      "quiz": {
+        "q_he": "לפי קלאוזביץ, היקף המאמץ במלחמה אחיד ואינו תלוי במטרה המדינית.",
+        "answer": false,
+        "explain_he": "היקף המאמץ משתנה בהתאם למטרה המדינית ולנסיבות."
+      }
     },
     {
       "book_id": "b_on_war",
@@ -1004,7 +1292,13 @@
         "https://clausewitzstudies.org/readings/OnWar1873/BK1ch03.html",
         "https://www.marxists.org/reference/archive/clausewitz/works/on-war/book1/ch03.htm"
       ],
-      "image_query": "general officer uniform portrait"
+      "image_query": "general officer uniform portrait",
+      "hook_he": "הגאון הצבאי לא חייב להיות הכי חכם בחדר.",
+      "quiz": {
+        "q_he": "לפי קלאוזביץ, אומץ הוא התנאי הראשון לגאונות צבאית.",
+        "answer": true,
+        "explain_he": "אומץ קודם לאינטלקט כי המלחמה היא תחום הסכנה."
+      }
     },
     {
       "book_id": "b_on_war",
@@ -1024,7 +1318,13 @@
         "https://clausewitzstudies.org/readings/OnWar1873/BK1ch04.html",
         "https://www.supersummary.com/on-war/summary/"
       ],
-      "image_query": "soldier trench smoke"
+      "image_query": "soldier trench smoke",
+      "hook_he": "מי שלא היה בקרב, טועה בקשר לסכנה.",
+      "quiz": {
+        "q_he": "לפי קלאוזביץ, בקרבת קו החזית הסכנה נעשית מוחשית וישירה יותר.",
+        "answer": true,
+        "explain_he": "ככל שמתקרבים לקרב עצמו, הסכנה מוחשית יותר."
+      }
     },
     {
       "book_id": "b_the_lessons_of_history",
@@ -1044,7 +1344,13 @@
         "https://www.supersummary.com/the-lessons-of-history/summary/",
         "https://www.sloww.co/lessons-of-history-durant/"
       ],
-      "image_query": "ants colony working"
+      "image_query": "ants colony working",
+      "hook_he": "מלחמה היא דרכה של אומה לאכול. נשמע מוזר? קראו שוב.",
+      "quiz": {
+        "q_he": "לפי הדוראנטים, חירות מלאה ושוויון מלא משלימים זה את זה.",
+        "answer": false,
+        "explain_he": "הם טוענים שחירות ושוויון סותרים זה את זה מיסודם."
+      }
     },
     {
       "book_id": "b_the_lessons_of_history",
@@ -1064,7 +1370,13 @@
         "https://www.supersummary.com/the-lessons-of-history/summary/",
         "https://calvinrosser.com/notes/lessons-of-history-will-ariel-durant/"
       ],
-      "image_query": "world map cultures"
+      "image_query": "world map cultures",
+      "hook_he": "סינים, מאיה, הודים: אותו הישג, גזעים שונים לגמרי.",
+      "quiz": {
+        "q_he": "לפי הדוראנטים, הגזע הוא שיוצר את התרבות.",
+        "answer": false,
+        "explain_he": "לפיהם הסביבה מעצבת תרבות, והגזע ממלא תפקיד רקע בלבד."
+      }
     },
     {
       "book_id": "b_the_lessons_of_history",
@@ -1084,7 +1396,13 @@
         "https://medium.com/@aaronvarley_99163/summary-of-the-lessons-of-history-by-will-and-ariel-durant-f0117fa1fa3c",
         "https://lanredahunsi.com/book-summary-the-lessons-of-history-by-will-and-ariel-durant/"
       ],
-      "image_query": "ancient marketplace crowd"
+      "image_query": "ancient marketplace crowd",
+      "hook_he": "רעיון מבריק הוא לפעמים הרסני.",
+      "quiz": {
+        "q_he": "הדוראנטים רואים באינטלקט כוח היסטורי שגם יכול להמיס מוסדות ומסורות.",
+        "answer": true,
+        "explain_he": "הם מגדירים אותו כוח כפול: בונה אך גם ממיס."
+      }
     },
     {
       "book_id": "b_team_of_rivals",
@@ -1104,7 +1422,13 @@
         "https://lastminutelecture.com/books/team-of-rivals-the-political-genius-of-abraham-lincoln-1st-edition/chapters/the-longing-to-rise/",
         "https://summaries.muthu.co/posts/biographies/team-of-rivals/"
       ],
-      "image_query": "log cabin frontier"
+      "image_query": "log cabin frontier",
+      "hook_he": "בלי ספרייה, בלי בית ספר, והוא הפך לנשיא.",
+      "quiz": {
+        "q_he": "לפי גודווין, ללינקולן, כמו ליריביו, היו ספריות וחינוך פורמלי עשיר.",
+        "answer": false,
+        "explain_he": "הוא חינך את עצמו לבדו, בעוד שלושת יריביו נהנו מיתרונות כאלה."
+      }
     },
     {
       "book_id": "b_team_of_rivals",
@@ -1124,7 +1448,13 @@
         "https://www.npr.org/2012/11/15/165220138/doris-kearns-goodwin-on-lincoln-and-his-team-of-rivals",
         "https://civilwar-history.fandom.com/wiki/William_H._Seward"
       ],
-      "image_query": "senate chamber 1860"
+      "image_query": "senate chamber 1860",
+      "hook_he": "הוא כתב את נאום הפרישה מראש. ואז הפסיד.",
+      "quiz": {
+        "q_he": "סיוארד היה בטוח בניצחונו עד כדי הכנת נאום פרישה מהסנאט.",
+        "answer": true,
+        "explain_he": "הוא נחשב לפייבוריט המובהק, והפסד ללינקולן היה מכה קשה."
+      }
     },
     {
       "book_id": "b_team_of_rivals",
@@ -1144,7 +1474,13 @@
         "https://www.enotes.com/topics/team-rivals",
         "https://www.getabstract.com/en/summary/team-of-rivals/18739"
       ],
-      "image_query": "convention hall delegates"
+      "image_query": "convention hall delegates",
+      "hook_he": "ארבעה אויבים. אותה ילדות, אותה שפה, אותה מטרה.",
+      "quiz": {
+        "q_he": "לפי גודווין, כל ארבעת המועמדים איבדו הורה בילדותם.",
+        "answer": false,
+        "explain_he": "רק שלושה מתוך ארבעה, כל מי שאינו סיוארד, חוו אובדן כזה."
+      }
     }
   ]
 }

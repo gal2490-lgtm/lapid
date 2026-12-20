@@ -163,39 +163,48 @@
   .react button.on { color: var(--tint-ink); background: var(--tint); border-color: var(--tint-2); }
   .react button.on.down { color: var(--ink-2); background: var(--surface-2); border-color: var(--line); }
 
-  /* chapter card */
-  .c-chapter .head {
-    background: linear-gradient(160deg, var(--tint) 0%, var(--tint-2) 100%);
-    color: var(--tint-ink);
-    padding: 18px 20px 16px;
+  /* idea card: story stages */
+  .c-chapter .scroll { position: relative; }
+  .progress { position: absolute; top: 10px; inset-inline: 14px; z-index: 5; display: flex; gap: 5px; }
+  .progress i { flex: 1; height: 4px; border-radius: 2px; background: rgba(0,0,0,.14); cursor: pointer; }
+  .progress i.on { background: var(--amber); }
+  .st-hook .progress i { background: rgba(255,255,255,.35); }
+  .stage { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+  .stage.bounce { animation: bounce .3s ease; }
+  @keyframes bounce { 50% { transform: translateY(-6px); } }
+  .stage > * { animation: rise .42s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  .st-hook .hero {
+    position: relative; flex: 1 1 auto; min-height: 100%;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 56px 22px 26px; color: #fff; cursor: pointer;
+    background: linear-gradient(160deg, hsl(var(--hue) 72% 46%) 0%, hsl(var(--hue) 80% 26%) 100%);
   }
-  .c-chapter .head .eyebrow, .c-chapter .head .eyebrow b { color: var(--tint-ink); opacity: .9; }
-  .c-chapter .head { position: relative; display: flex; flex-direction: column; justify-content: flex-end; }
-  .c-chapter .head .hero-img { position: absolute; inset: 0; overflow: hidden; }
-  .c-chapter .head .hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.02); }
-  .c-chapter .head .hero-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,.25) 45%, rgba(0,0,0,.72) 100%); }
-  .c-chapter .head.has-img { min-height: 250px; color: #fff; padding-top: 120px; }
-  .c-chapter .head.has-img .eyebrow, .c-chapter .head.has-img .eyebrow b { color: #fff; opacity: .92; }
-  .c-chapter .head.has-img .eyebrow .dot { background: #fff; }
-  .c-chapter .head > * { position: relative; z-index: 1; }
-  .c-chapter .head .credit { position: absolute; top: 10px; inset-inline-start: 14px; z-index: 2; font-size: 10px; color: rgba(255,255,255,.75); text-decoration: none; letter-spacing: .03em; }
-  .c-chapter .explain { position: relative; margin: 14px 20px 4px; border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 9; max-width: 100%; background: #0c0b09; display: grid; place-items: center; }
-  .c-chapter .explain img, .c-chapter .explain iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
-  .c-chapter .explain .play { width: 52px; height: 52px; }
-  .c-chapter .explain .play svg { width: 22px; height: 22px; }
-  .c-chapter .explain .cap { position: absolute; bottom: 8px; inset-inline-start: 12px; z-index: 1; font-size: 12px; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
-  .c-chapter .idea {
-    font-family: var(--font-display); font-weight: 900;
-    font-size: clamp(24px, 6.4vw, 32px); line-height: 1.2; margin-top: 10px;
-  }
-  .c-chapter .body { padding: 16px 20px 8px; font-size: 16.5px; color: var(--ink); }
-  .points { padding: 4px 20px 6px; display: grid; gap: 8px; }
-  .points li { display: grid; grid-template-columns: 10px 1fr; gap: 12px; align-items: start; color: var(--ink-2); font-size: 15.5px; }
-  .points li::before { content: ""; width: 10px; height: 10px; margin-top: 8px; border-radius: 2px; background: var(--tint-2); transform: rotate(45deg); }
-  .apply { margin: 8px 20px 14px; padding: 12px 14px; border-inline-start: 3px solid var(--amber); background: var(--surface-2); border-radius: 8px; font-size: 15px; }
+  .st-hook .hero .hero-img { position: absolute; inset: 0; overflow: hidden; }
+  .st-hook .hero .hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; animation: kenburns 14s ease-out both; }
+  @keyframes kenburns { from { transform: scale(1.08); } to { transform: scale(1); } }
+  .st-hook .hero .hero-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.08) 0%, rgba(0,0,0,.2) 40%, rgba(0,0,0,.78) 100%); }
+  .st-hook .hero > * { position: relative; z-index: 1; }
+  .st-hook .hero .eyebrow, .st-hook .hero .eyebrow b { color: #fff; opacity: .9; }
+  .st-hook .hero .eyebrow .dot { background: #fff; }
+  .st-hook .hook { font-family: var(--font-display); font-weight: 900; font-size: clamp(30px, 8.6vw, 44px); line-height: 1.12; margin-top: 12px; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+  .st-hook .tap { margin-top: 18px; font-size: 13px; opacity: .85; display: flex; align-items: center; gap: 8px; }
+  .st-hook .tap::before { content: ""; width: 26px; height: 2px; background: #fff; opacity: .8; animation: tapline 1.6s ease-in-out infinite; }
+  @keyframes tapline { 0%, 100% { width: 26px; } 50% { width: 10px; } }
+  .st-hook .hero .credit { position: absolute; top: 24px; inset-inline-start: 14px; z-index: 2; font-size: 10px; color: rgba(255,255,255,.75); text-decoration: none; letter-spacing: .03em; }
+  .stage .pad { padding: 30px 22px 16px; flex: 1 1 auto; display: flex; flex-direction: column; }
+  .stage .next { margin-top: auto; padding-top: 18px; font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+  .stage .next::before { content: ""; width: 22px; height: 2px; background: var(--amber); opacity: .7; animation: tapline 1.6s ease-in-out infinite; }
+  .stage .k { font-size: 12px; letter-spacing: .06em; color: var(--amber); font-weight: 500; margin-bottom: 10px; }
+  .c-chapter .idea { font-family: var(--font-display); font-weight: 900; font-size: clamp(26px, 7vw, 34px); line-height: 1.18; margin-top: 10px; }
+  .c-chapter .body { padding: 16px 0 8px; font-size: 17.5px; color: var(--ink); }
+  .points { display: grid; gap: 14px; }
+  .points li { display: grid; grid-template-columns: 12px 1fr; gap: 14px; align-items: start; color: var(--ink); font-size: 18px; line-height: 1.5; animation: rise .5s cubic-bezier(.2,.7,.2,1) both; }
+  .points li::before { content: ""; width: 12px; height: 12px; margin-top: 9px; border-radius: 3px; background: var(--tint-2); transform: rotate(45deg); }
+  .apply { margin: 16px 0 14px; padding: 14px 16px; border-inline-start: 3px solid var(--amber); background: var(--surface-2); border-radius: 10px; font-size: 16px; }
   .apply b { color: var(--amber); font-weight: 500; display: block; font-size: 12px; letter-spacing: .04em; margin-bottom: 2px; }
-  .quote { margin: 0 20px 14px; font-family: var(--font-display); font-size: 17px; color: var(--ink-2); font-style: italic; direction: ltr; text-align: left; }
-  .bookline { display: flex; align-items: center; gap: 12px; padding: 12px 20px 14px; margin-top: auto; }
+  .quote { margin: 18px 0 0; font-family: var(--font-display); font-size: 18px; color: var(--ink-2); font-style: italic; direction: ltr; text-align: left; }
+  .bookline { display: flex; align-items: center; gap: 12px; padding: 12px 0 6px; margin-top: auto; }
   .cover {
     flex: 0 0 auto; width: 46px; height: 66px; border-radius: 4px 7px 7px 4px;
     background: linear-gradient(135deg, var(--tint-2), var(--tint));
@@ -206,6 +215,39 @@
   .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .bookline .t { font-weight: 500; direction: ltr; text-align: left; line-height: 1.3; }
   .bookline .a { color: var(--muted); font-size: 13px; direction: ltr; text-align: left; }
+  /* short explainer clip inside an idea card */
+  .c-chapter .clip { position: relative; margin: 14px 0 4px; border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 9; max-width: 100%; background: #0c0b09; display: grid; place-items: center; }
+  .c-chapter .clip.vertical { aspect-ratio: 9 / 12; max-height: 44vh; margin-inline: auto; }
+  .c-chapter .clip img, .c-chapter .clip iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+  .c-chapter .clip .play { width: 52px; height: 52px; }
+  .c-chapter .clip .play svg { width: 22px; height: 22px; }
+  .c-chapter .clip .cap { position: absolute; bottom: 8px; inset-inline: 12px; z-index: 1; font-size: 12px; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.7); direction: ltr; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* quiz */
+  .quiz { padding: 16px; border-radius: 16px; background: var(--surface-2); border: 1px solid var(--line); }
+  .quiz .q { font-size: 19px; font-weight: 500; line-height: 1.4; }
+  .quiz .opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+  .quiz .opt { border: 1.5px solid var(--line); background: var(--surface); border-radius: 12px; padding: 12px; font-size: 16px; font-weight: 500; transition: transform .12s ease, background .2s, border-color .2s; }
+  .quiz .opt:active { transform: scale(.97); }
+  .quiz .opt.truth { border-color: #2e9e6b; background: #e6f5ec; color: #19643f; }
+  .quiz.wrong .opt.chosen { border-color: #d9532b; background: #fbe9e4; color: #8a2f16; }
+  .quiz .verdict { margin-top: 12px; font-weight: 700; animation: rise .35s both; }
+  .quiz.right .verdict { color: #2e9e6b; } .quiz.wrong .verdict { color: #d9532b; }
+  .quiz .explain { margin-top: 4px; color: var(--ink-2); font-size: 15px; animation: rise .45s both; }
+  /* quote card */
+  .c-quote .scroll { background: linear-gradient(160deg, hsl(var(--hue) 40% 16%) 0%, hsl(var(--hue) 55% 30%) 100%); color: #fff; }
+  .c-quote .qwrap { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 34px 26px; gap: 12px; }
+  .c-quote .mark { font-family: var(--font-display); font-size: 110px; line-height: .6; opacity: .25; align-self: flex-start; direction: ltr; }
+  .c-quote .big { margin: 0; font-family: var(--font-display); font-size: clamp(24px, 6.8vw, 34px); line-height: 1.25; direction: ltr; text-align: left; font-weight: 700; }
+  .c-quote .who { direction: ltr; text-align: left; opacity: .8; font-size: 14px; }
+  .c-quote .he { margin-top: 10px; font-size: 17px; border-top: 1px solid rgba(255,255,255,.25); padding-top: 12px; }
+  .c-quote .eyebrow, .c-quote .eyebrow b { color: #fff; opacity: .8; }
+  .c-quote .eyebrow .dot { background: #fff; }
+  /* reactions pulse */
+  .react button.pulse { animation: pulse .35s ease; }
+  @keyframes pulse { 40% { transform: scale(1.25); } }
+  /* shorts */
+  .is-short .media { background: #000; }
+  .is-short .media img { object-fit: cover; }
 
   /* video card */
   .c-video .media {
@@ -439,7 +481,7 @@
   function buildItems() {
     const week = weekNumber();
     const day = dayNumber();
-    const byType = { chapter: [], video: [], article: [], leader: [], book: [] };
+    const byType = { chapter: [], video: [], article: [], leader: [], book: [], quote: [] };
     const metaOf = id => (state.index.interests.find(x => x.id === id) || { hue: 30, name_he: id });
 
     for (const id of state.selected) {
@@ -462,6 +504,7 @@
         byType.chapter.push({ type: 'chapter', key: keyOf(c), interest: meta, book, chapter: c, ordinal: list.indexOf(c) + 1, of: list.length, done, liked: list.some(x => state.reactions[keyOf(x)] === 'up') });
       });
 
+      chapters.forEach(c => { if (c.quote && bookById[c.book_id]) byType.quote.push({ type: 'quote', key: 'qt:' + id + ':' + c.book_id + ':' + c.chapter_index, interest: meta, book: bookById[c.book_id], chapter: c }); });
       leaders.forEach(L => {
         byType.leader.push({ type: 'leader', key: 'ld:' + id + ':' + L.id, interest: meta, leader: L });
         (L.videos || []).forEach(v => byType.video.push({ type: 'video', key: 'vd:' + id + ':' + v.youtube_id, interest: meta, leader: L, video: v }));
@@ -477,12 +520,13 @@
       if (state.reactions[it.key] === 'down' || it.done || leaderDown(it)) return 3;
       if (state.seen[it.key]) return 1;
       if (it.type === 'video' && videoLong(it.video)) return 0.5;
+      if (it.type === 'video' && it.video.format === 'short') return -0.5;
       return it.liked ? -1 : 0;
     };
     const order = t => shuffle(byType[t], day + hashStr(t)).sort((a, b) => rank(a) - rank(b));
-    const q = { chapter: order('chapter'), video: order('video'), article: order('article'), leader: order('leader'), book: order('book') };
+    const q = { chapter: order('chapter'), video: order('video'), article: order('article'), leader: order('leader'), book: order('book'), quote: order('quote') };
     // Rhythm of the feed: a chapter, a video, an article, a chapter, a leader or book, an article …
-    const pattern = ['chapter', 'video', 'chapter', 'article', 'leader', 'chapter', 'video', 'book'];
+    const pattern = ['chapter', 'video', 'chapter', 'quote', 'article', 'chapter', 'video', 'leader', 'chapter', 'book'];
     const out = [];
     let guard = 0;
     while (guard++ < 2000) {
@@ -509,6 +553,7 @@
     if (it.type === 'article') renderArticle(scroll, it);
     if (it.type === 'leader') renderLeader(scroll, it);
     if (it.type === 'book') renderBook(scroll, it);
+    if (it.type === 'quote') renderQuote(scroll, it);
     c.appendChild(foot(it));
     c.appendChild(reactRow(it));
     return c;
@@ -518,20 +563,55 @@
     return `<div class="eyebrow"><span class="dot"></span><b>${esc(it.interest.name_he)}</b><span>·</span><span>${esc(kind)}</span>${extra ? '<span>·</span><span>' + esc(extra) + '</span>' : ''}</div>`;
   }
 
+  // Idea cards are told as a short story the reader taps through: hook → idea → points → quiz & practice.
   function renderChapter(root, it) {
     const { book, chapter: ch } = it;
-    root.innerHTML = `
-      <div class="head" data-img-query="${esc(ch.image_query || '')}" data-book-title="${esc(book.title)}">${eyebrow('רעיון מהספר', it, `רעיון ${it.ordinal}`)}<h2 class="idea">${esc(ch.idea_he)}</h2></div>
-      <p class="body">${esc(ch.body_he)}</p>
-      <ul class="points">${(ch.points_he || []).map(p => `<li>${esc(p)}</li>`).join('')}</ul>
-      ${ch.apply_he ? `<div class="apply"><b>איך זה נראה בפועל</b>${esc(ch.apply_he)}</div>` : ''}
-      ${ch.quote ? `<p class="quote">“${esc(ch.quote)}”</p>` : ''}
-      <div class="bookline"><div class="cover" data-cover="${esc(book.title)}|${esc(book.author)}">${esc(initials(book.title))}</div><div><div class="t">${esc(book.title)}</div><div class="a">${esc(book.author)}${book.year ? ' · ' + book.year : ''}</div></div></div>`;
-    if (ch.media && ch.media.youtube_id) explainer(root, ch.media);
+    const hasQuiz = ch.quiz && ch.quiz.q_he;
+    const bookline = `<div class="bookline"><div class="cover" data-cover="${esc(book.title)}|${esc(book.author)}">${esc(initials(book.title))}</div><div><div class="t">${esc(book.title)}</div><div class="a">${esc(book.author)}${book.year ? ' · ' + book.year : ''}</div></div></div>`;
+    const stages = [
+      { cls: 'st-hook', html: `<div class="hero" data-img-query="${esc(ch.image_query || '')}" data-book-title="${esc(book.title)}"><div class="hero-body">${eyebrow('רעיון מהספר', it, `רעיון ${it.ordinal}`)}<h2 class="hook">${esc(ch.hook_he || ch.idea_he)}</h2><p class="tap"><span>הקש כדי לגלות</span></p></div></div>` },
+      { cls: 'st-idea', html: `<div class="pad">${eyebrow(book.title, it)}<h2 class="idea">${esc(ch.idea_he)}</h2><p class="body">${esc(ch.body_he)}</p><p class="next">הקש להמשך</p></div>` },
+      { cls: 'st-points', html: `<div class="pad"><p class="k">מה לקחת מזה</p><ul class="points">${(ch.points_he || []).map((p, i) => `<li style="animation-delay:${i * 140}ms">${esc(p)}</li>`).join('')}</ul>${ch.quote ? `<p class="quote">“${esc(ch.quote)}”</p>` : ''}<p class="next">${hasQuiz ? 'הקש לשאלה' : 'הקש להמשך'}</p></div>` },
+      { cls: 'st-quiz', html: `<div class="pad">${hasQuiz ? `<div class="quiz" data-answer="${ch.quiz.answer ? '1' : '0'}"><p class="k">נכון או לא נכון?</p><p class="q">${esc(ch.quiz.q_he)}</p><div class="opts"><button class="opt" data-v="1">נכון</button><button class="opt" data-v="0">לא נכון</button></div><p class="verdict" hidden></p><p class="explain" hidden>${esc(ch.quiz.explain_he || '')}</p></div>` : ''}${ch.apply_he ? `<div class="apply"><b>איך זה נראה בפועל</b>${esc(ch.apply_he)}</div>` : ''}${bookline}</div>` }
+    ];
+    root.innerHTML = `<div class="progress">${stages.map(() => '<i></i>').join('')}</div><div class="stage"></div>`;
+    const stageEl = root.querySelector('.stage');
+    const segs = Array.from(root.querySelectorAll('.progress i'));
+    let cur = 0;
+    const show = i => {
+      cur = Math.max(0, Math.min(stages.length - 1, i));
+      stageEl.className = 'stage ' + stages[cur].cls;
+      stageEl.innerHTML = stages[cur].html;
+      segs.forEach((sg, k) => sg.classList.toggle('on', k <= cur));
+      root.scrollTop = 0;
+      if (cur === 1 && ch.media && ch.media.youtube_id) explainer(stageEl, ch.media);
+      if (cur === 0 && state.mediaOK) resolveHeroes();
+      if (hasQuiz && cur === 3) wireQuiz(stageEl.querySelector('.quiz'));
+      buzz(8);
+    };
+    show(0);
+    stageEl.addEventListener('click', e => {
+      if (e.target.closest('button, a, .quiz, iframe')) return;
+      if (cur < stages.length - 1) show(cur + 1); else stageEl.classList.add('bounce'), setTimeout(() => stageEl.classList.remove('bounce'), 300);
+    });
+    segs.forEach((sg, k) => sg.addEventListener('click', e => { e.stopPropagation(); show(k); }));
   }
+  function wireQuiz(q) {
+    if (!q) return;
+    const answer = q.dataset.answer === '1';
+    q.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+      const picked = b.dataset.v === '1', right = picked === answer;
+      q.classList.add(right ? 'right' : 'wrong');
+      q.querySelectorAll('.opt').forEach(x => { x.disabled = true; x.classList.toggle('chosen', x === b); x.classList.toggle('truth', (x.dataset.v === '1') === answer); });
+      const v = q.querySelector('.verdict'); v.textContent = right ? 'בדיוק. יפה.' : 'לא בדיוק.'; v.hidden = false;
+      q.querySelector('.explain').hidden = false;
+      buzz(right ? [20, 40, 20] : 60);
+    }));
+  }
+  const buzz = p => { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} };
 
   function explainer(root, m) {
-    const box = el('div', 'explain');
+    const box = el('div', 'clip' + (m.format === 'short' ? ' vertical' : ''));
     const play = el(state.mediaOK ? 'button' : 'a', 'play', ICON_PLAY);
     play.setAttribute('aria-label', 'נגן הסבר קצר');
     if (state.mediaOK) {
@@ -546,7 +626,7 @@
     } else { play.href = m.source_url; play.target = '_blank'; play.rel = 'noopener'; }
     box.appendChild(play);
     box.appendChild(el('span', 'cap', esc((m.duration_min ? m.duration_min + ' דק׳ · ' : '') + 'הסבר קצר' + (m.title ? ': ' + m.title : ''))));
-    root.querySelector('.head').insertAdjacentElement('afterend', box);
+    const anchor = root.querySelector('.idea'); if (anchor) anchor.insertAdjacentElement('afterend', box); else root.appendChild(box);
   }
 
   const LONG_RE = /podcast|episode|\bep\.? ?\d|full (interview|episode|conversation|talk)|#\d{2,}|\bhours?\b|masterclass|\blive\b|lecture/i;
@@ -554,12 +634,16 @@
   function renderVideo(root, it) {
     const { leader: L, video: v } = it;
     const media = el('div', 'media');
-    if (v.duration_min) media.appendChild(el('span', 'dur', esc(v.duration_min) + ' דק׳'));
+    if (v.format === 'short') { root.parentElement.classList.add('is-short'); media.appendChild(el('span', 'dur', 'קצר')); }
+    else if (v.duration_min) media.appendChild(el('span', 'dur', esc(v.duration_min) + ' דק׳'));
     else if (videoLong(v)) media.appendChild(el('span', 'dur', 'שיחה ארוכה'));
     const play = el(state.mediaOK ? 'button' : 'a', 'play', ICON_PLAY);
     play.setAttribute('aria-label', 'נגן');
     if (state.mediaOK) {
-      const img = new Image(); img.alt = ''; img.src = `https://i.ytimg.com/vi/${encodeURIComponent(v.youtube_id)}/hqdefault.jpg`;
+      const img = new Image(); img.alt = '';
+      const id = encodeURIComponent(v.youtube_id);
+      if (v.format === 'short') { img.src = `https://i.ytimg.com/vi/${id}/oardefault.jpg`; img.onerror = () => { img.onerror = null; img.src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`; }; }
+      else img.src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
       media.appendChild(img);
       play.addEventListener('click', () => {
         const f = document.createElement('iframe');
@@ -586,7 +670,7 @@
         ${v.bottom_line_he ? `<div><dt>השורה התחתונה</dt><dd>${esc(v.bottom_line_he)}</dd></div>` : ''}
         ${v.worth_he ? `<div><dt>כדאי לצפות אם</dt><dd>${esc(v.worth_he)}</dd></div>` : ''}
       </dl>` : (v.blurb_he ? `<p class="blurb">${esc(v.blurb_he)}</p>` : '')}
-      ${v.duration_min ? `<p class="meta">${esc(v.duration_min)} דקות</p>` : ''}`);
+      ${v.duration_min ? `<p class="meta">${v.duration_min === 1 ? 'כדקה' : esc(v.duration_min) + ' דקות'}</p>` : ''}`);
     root.appendChild(text);
   }
 
@@ -616,6 +700,11 @@
       </div>`;
   }
 
+  function renderQuote(root, it) {
+    const { book, chapter: ch } = it;
+    root.innerHTML = `
+      <div class="qwrap"><span class="mark">“</span><blockquote class="big">${esc(ch.quote)}</blockquote><p class="who">${esc(book.author)} · <i>${esc(book.title)}</i></p><p class="he">${esc(ch.idea_he)}</p>${eyebrow('ציטוט', it)}</div>`;
+  }
   function renderBook(root, it) {
     const b = it.book;
     root.innerHTML = `
@@ -631,7 +720,7 @@
     const links = el('div', 'links');
     const primary = it.type === 'video' ? it.video.source_url : it.type === 'article' ? it.article.url : null;
     if (primary) links.appendChild(link(primary, it.type === 'video' ? 'YouTube' : 'לקריאה', true));
-    if (it.type === 'chapter') (it.chapter.sources || []).slice(0, 2).forEach((s, i) => links.appendChild(link(s, i === 0 ? 'מקור' : 'מקור נוסף', false)));
+    if (it.type === 'chapter' || it.type === 'quote') (it.chapter.sources || []).slice(0, 2).forEach((s, i) => links.appendChild(link(s, i === 0 ? 'מקור' : 'מקור נוסף', false)));
     if (it.type === 'leader') links.appendChild(link('https://www.youtube.com/results?search_query=' + encodeURIComponent(it.leader.name), 'עוד סרטונים', false));
     if (it.type === 'book') links.appendChild(link('https://www.google.com/search?q=' + encodeURIComponent(it.book.title + ' ' + it.book.author + ' book'), 'על הספר', false));
     f.appendChild(links);
@@ -651,6 +740,7 @@
       b.addEventListener('click', () => {
         if (state.reactions[it.key] === v) delete state.reactions[it.key]; else state.reactions[it.key] = v;
         store.set('reactions', state.reactions);
+        buzz(25); b.classList.remove('pulse'); void b.offsetWidth; b.classList.add('pulse');
         btns.forEach(x => { const on = state.reactions[it.key] === x.className.split(' ')[0]; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
       });
       return b;
@@ -667,7 +757,7 @@
     store.set('saved', state.saved);
   }
   function itemTitle(it) {
-    if (it.type === 'chapter') return it.book.title + ' — ' + it.chapter.idea_he;
+    if (it.type === 'chapter' || it.type === 'quote') return it.book.title + ' — ' + it.chapter.idea_he;
     if (it.type === 'video') return it.video.title;
     if (it.type === 'article') return it.article.title;
     if (it.type === 'leader') return it.leader.name;
@@ -676,7 +766,7 @@
   function itemUrl(it) {
     if (it.type === 'video') return it.video.source_url;
     if (it.type === 'article') return it.article.url;
-    if (it.type === 'chapter') return (it.chapter.sources || [])[0] || '';
+    if (it.type === 'chapter' || it.type === 'quote') return (it.chapter.sources || [])[0] || '';
     if (it.type === 'leader') return ((it.leader.videos || [])[0] || {}).source_url || '';
     return '';
   }
@@ -777,7 +867,7 @@
     return img && j.type === 'standard' ? { src: img.source, page: j.content_urls && j.content_urls.desktop && j.content_urls.desktop.page, credit: 'Wikipedia' } : null;
   }
   async function resolveHeroes() {
-    const nodes = Array.from(document.querySelectorAll('.c-chapter .head:not([data-done])'));
+    const nodes = Array.from(document.querySelectorAll('.c-chapter .hero:not([data-done])'));
     for (const n of nodes) {
       n.dataset.done = '1';
       const q = n.dataset.imgQuery, title = n.dataset.bookTitle;
@@ -788,7 +878,7 @@
         if (!hit) continue;
         const img = new Image(); img.alt = '';
         img.onload = () => {
-          const wrap = el('div', 'hero-img'); wrap.appendChild(img); n.prepend(wrap); n.classList.add('has-img');
+          const wrap = el('div', 'hero-img'); wrap.appendChild(img); n.prepend(wrap); n.classList.add('has-img'); n.style.setProperty('--hero-ok', '1');
           if (hit.page) { const a = el('a', 'credit', esc(hit.credit)); a.href = hit.page; a.target = '_blank'; a.rel = 'noopener'; n.appendChild(a); }
         };
         img.src = hit.src;

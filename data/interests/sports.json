@@ -293,6 +293,24 @@
       "why_he": "המנהל הכללי שהביא את 'מוריבול' ל-NBA: זריקות שלשה, זריקות מהצבע וקבלת החלטות מבוססת נתונים",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "9FLAutV2OFg",
+          "title": "Daryl Morey owns up to \"big mistake\" from 2024",
+          "source_url": "https://www.youtube.com/shorts/9FLAutV2OFg",
+          "about_he": "דריל מורי, מנכ\"ל לשעבר של ה-76ers, מודה בטעות גדולה שעשה ב-2024.",
+          "worth_he": "למי שעוקב אחרי קבלת החלטות בניהול קבוצות ספורט."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "f8Lbx4i9N90",
+          "title": "Daryl Morey DESERVES credit for draft record",
+          "source_url": "https://www.youtube.com/shorts/f8Lbx4i9N90",
+          "about_he": "דיון בשאלה האם דריל מורי ראוי לקרדיט על שיא הדראפט שהשיג.",
+          "worth_he": "למי שעוקב אחרי עבודת הסקאוטינג בליגת ה-NBA."
+        },
+        {
           "youtube_id": "SofJPu7IJ30",
           "title": "Sixers Daryl Morey Uses AI Artificial Intelligence to Make Decisions - MIT Sloan Sports Conference",
           "source_url": "https://www.youtube.com/watch?v=SofJPu7IJ30",
@@ -303,12 +321,6 @@
           "title": "Daryl Morey and Nate Silver talk NBA Championship and U.S. Election outcomes | #RiskyBusiness",
           "source_url": "https://www.youtube.com/watch?v=_yuHdVlJHcg",
           "blurb_he": "שיחה בין מורי לנייט סילבר בתוכנית ה-podcast Risky Business על סיכויי אליפות ב-NBA וחיזוי תוצאות"
-        },
-        {
-          "youtube_id": "Xg5K1FZ-DQw",
-          "title": "How the 76ers decided on the 2026 ring - Daryl Morey and...",
-          "source_url": "https://www.youtube.com/watch?v=Xg5K1FZ-DQw",
-          "blurb_he": "מורי מסביר איך התקבלה ההחלטה על טבעת האליפות של הסיקסרס לשנת 2026"
         }
       ]
     },
@@ -319,6 +331,24 @@
       "role_he": "סטטיסטיקאי, מייסד FiveThirtyEight וכותב הידיעון Silver Bulletin",
       "why_he": "התחיל בחיזוי ביצועי שחקני בייסבול (PECOTA) והפך לסמל של חשיבה הסתברותית בספורט, פוקר ופוליטיקה",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "HwOQ8z7Gt44",
+          "title": "Nate Silver on the problem with prediction markets",
+          "source_url": "https://www.youtube.com/shorts/HwOQ8z7Gt44",
+          "about_he": "נייט סילבר על הבעיה עם שווקי חיזוי (prediction markets).",
+          "worth_he": "למי שמשתמש בשווקי חיזוי כדי להעריך סיכויים."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "2VJlLFAofS4",
+          "title": "Nate Silver on why you should watch prediction markets on election night",
+          "source_url": "https://www.youtube.com/shorts/2VJlLFAofS4",
+          "about_he": "נייט סילבר מסביר למה כדאי לעקוב אחרי שווקי חיזוי בליל בחירות.",
+          "worth_he": "למי שעוקב אחרי תחזיות בחירות."
+        },
         {
           "youtube_id": "k4os4WTRjgM",
           "title": "Nate Silver - Smart vs. Stupid Risk Taking | Prof G Conversations",
@@ -341,6 +371,15 @@
       "why_he": "האיש שהמציא את ניתוח הבייסבול המדעי בשנות ה-70 מהמרתף, והשפיע על כל מהפכת האנליטיקה שבאה אחריו",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "zWVtJumnJMo",
+          "title": "Sabermetrics: The Moneyball Origin Story & Bill James",
+          "source_url": "https://www.youtube.com/shorts/zWVtJumnJMo",
+          "about_he": "הסיפור מאחורי הסאברמטריקס - הגישה הסטטיסטית לבייסבול שהביאה ל\"מאניבול\", ותפקידו של ביל ג'יימס בה.",
+          "worth_he": "למי שרוצה להבין מאיפה הגיעה המהפכה הסטטיסטית בספורט."
+        },
+        {
           "youtube_id": "KngpvKxAHNc",
           "title": "Sabermetrics Interview with Bill James part 1",
           "source_url": "https://www.youtube.com/watch?v=KngpvKxAHNc",
@@ -361,6 +400,24 @@
       "role_he": "לשעבר מנהל כללי של אוקלנד אתלטיקס, גיבור 'מאניבול'",
       "why_he": "הוכיח בשטח שאפשר להתחרות בקבוצות עשירות פי שלושה על ידי קניית ניצחונות בזול דרך סטטיסטיקה",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "bj2F2LpSUfI",
+          "title": "Brad Pit played Billy Beane on Moneyball and asked such an important question …",
+          "source_url": "https://www.youtube.com/shorts/bj2F2LpSUfI",
+          "about_he": "בראד פיט, ששיחק את בילי בין בסרט \"מאניבול\", שואל שאלה חשובה שבילי בין שאל במציאות.",
+          "worth_he": "למי שאהב את הסרט ורוצה להכיר את הדמות האמיתית."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "6aUryP3FJoM",
+          "title": "Brad Pitt on why \"failure\" isn't what you think ❤️",
+          "source_url": "https://www.youtube.com/shorts/6aUryP3FJoM",
+          "about_he": "בראד פיט מסביר למה \"כישלון\" לא באמת אומר מה שחושבים, בהקשר לסיפורו של בילי בין.",
+          "worth_he": "למי שמתמודד עם כישלון מקצועי."
+        },
         {
           "youtube_id": "Aj2nmCwnpqo",
           "title": "Voices in the Field: Billy Beane of \"Moneyball\" Fame Shares Insights on Analytics in Sports | EP111",
@@ -383,6 +440,24 @@
       "why_he": "בנה שושלת סביב תרבות של שמחה, תחרותיות ופגיעוּת, והפך למודל למנהיגות מודרנית בספורט ובעסקים",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "PmEQhQqM5Ak",
+          "title": "Steve Kerr Defends Academic Freedom with Powerful Post-Game Message",
+          "source_url": "https://www.youtube.com/shorts/PmEQhQqM5Ak",
+          "about_he": "סטיב קר, מאמן ה-Warriors, נושא הצהרה חזקה בתמיכה בחופש אקדמי אחרי משחק.",
+          "worth_he": "למי שמתעניין במאמנים בספורט שמביעים עמדה חברתית."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "LrwImDw24i0",
+          "title": "Warriors coach Steve Kerr Speaks on the Kings firing of Mike Brown",
+          "source_url": "https://www.youtube.com/shorts/LrwImDw24i0",
+          "about_he": "סטיב קר מתייחס לפיטורי המאמן מייק בראון מה-Kings.",
+          "worth_he": "למי שעוקב אחרי דינמיקת מאמנים בליגת ה-NBA."
+        },
+        {
           "youtube_id": "AQxf75bYrdA",
           "title": "View From The Top: Steve Kerr On Leadership",
           "source_url": "https://www.youtube.com/watch?v=AQxf75bYrdA",
@@ -393,12 +468,6 @@
           "title": "Steve Kerr shares lessons that earned him 9 NBA championships",
           "source_url": "https://www.youtube.com/watch?v=VAl-dNaVU18",
           "blurb_he": "שיחה עם קר על מנהיגות, דפוס חשיבה ותרבות של אליפות שמאחורי 9 טבעות ה-NBA שלו"
-        },
-        {
-          "youtube_id": "-1yD6xrwZKo",
-          "title": "Steve Kerr on leadership, Steph Curry, Kevin Durant, Michael Jordan & MORE | Lead by Example",
-          "source_url": "https://www.youtube.com/watch?v=-1yD6xrwZKo",
-          "blurb_he": "קר על מנהיגות ועל מה שלמד מסטף קרי, קווין דוראנט ומייקל ג'ורדן"
         }
       ]
     },
@@ -410,6 +479,25 @@
       "why_he": "המאמן המשפיע ביותר בדורו: החזקת כדור, פוזיציונליות ואובססיה לפרטים ששינו את הטקטיקה של הכדורגל העולמי",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "EXEISMZ1h3U",
+          "title": "Possession as Pressure: Pep's Six-Second Rule #pep #football #tactics",
+          "source_url": "https://www.youtube.com/shorts/EXEISMZ1h3U",
+          "about_he": "פפ גוארדיולה מסביר את \"כלל שש השניות\" - איך החזקת כדור הופכת ללחץ על היריב.",
+          "bottom_line_he": "ברגע שהקבוצה מאבדת כדור, יש לה כשש שניות לנסות ולהחזיר אותו לפני שחוזרים להתארגנות הגנתית.",
+          "worth_he": "למי שרוצה להבין את פילוסופיית המשחק של גוארדיולה."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "POPjmcSIwtk",
+          "title": "Pep Guardiola's Build-Up Play Explained!",
+          "source_url": "https://www.youtube.com/shorts/POPjmcSIwtk",
+          "about_he": "הסבר על משחק הבנייה מאחור (Build-Up) של פפ גוארדיולה.",
+          "worth_he": "למי שרוצה להבין טקטיקה של כדורגל מודרני."
+        },
+        {
           "youtube_id": "YBm6JIS12yE",
           "title": "Pep Guardiola's Most Candid Interview Yet | On Spain, Brazil, Man City & the World Cup",
           "source_url": "https://www.youtube.com/watch?v=YBm6JIS12yE",
@@ -420,12 +508,6 @@
           "title": "\"What a time\" 😍 | Pep Guardiola FULL post-match interview after final game",
           "source_url": "https://www.youtube.com/watch?v=cIz5YS3J8Vw",
           "blurb_he": "ראיון הפרידה המלא של גווארדיולה אחרי המשחק האחרון שלו כמאמן מנצ'סטר סיטי"
-        },
-        {
-          "youtube_id": "EP_Gpn_uRvU",
-          "title": "PEP GUARDIOLA speaks on his FUTURE minutes after PREMIER LEAGUE heartbreak | MAN CITY",
-          "source_url": "https://www.youtube.com/watch?v=EP_Gpn_uRvU",
-          "blurb_he": "גווארדיולה מדבר על עתידו דקות אחרי אכזבה בפרמייר ליג"
         }
       ]
     },
@@ -436,6 +518,25 @@
       "role_he": "עיתונאי מדע, מחבר 'הגן הספורטיבי' ו'טווח'",
       "why_he": "הקול המוביל נגד פולחן ההתמחות המוקדמת: מראה בעזרת מחקר שספורטאים גדולים מגיעים ממסלולים מגוונים",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "BAUhBeh83Tk",
+          "title": "What Serena Williams Told David Epstein",
+          "source_url": "https://www.youtube.com/shorts/BAUhBeh83Tk",
+          "about_he": "דיוויד אפשטיין, מחבר \"הגן הספורטיבי\" ו\"טווח\", משתף רגע ששרינה וויליאמס אמרה לו.",
+          "worth_he": "למי שמתעניין בפיתוח ספורטאים עילית."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "LQ6iA0Gcm5o",
+          "title": "David Epstein reminds parents that not every kid is going to be a prodigy",
+          "source_url": "https://www.youtube.com/shorts/LQ6iA0Gcm5o",
+          "about_he": "דיוויד אפשטיין מזכיר להורים שלא כל ילד הולך להיות פרודיגי.",
+          "bottom_line_he": "רוב הילדים לא יהפכו לפרודיגי, וזה בסדר גמור.",
+          "worth_he": "להורים שדוחפים ילדים להישגיות ספורטיבית מוקדמת."
+        },
         {
           "youtube_id": "Jd6QQBP3rO8",
           "title": "David Epstein in Conversation with Malcolm Gladwell",
@@ -458,6 +559,25 @@
       "why_he": "פיזיולוג עם מעל 100 מאמרים מדעיים שעבד עם ספורטאי UFC, MLB, NBA ואולימפיאדה, ומתרגם מדע אימון לשפה ברורה",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "v3MOkM9haSc",
+          "title": "Dr. Andy Galpin: Strength training does not stunt growth in kids",
+          "source_url": "https://www.youtube.com/shorts/v3MOkM9haSc",
+          "about_he": "ד\"ר אנדי גלפין מסביר שאימוני כוח לא פוגעים בגדילה של ילדים.",
+          "bottom_line_he": "אימוני כוח מותאמים לא עוצרים את גדילת הילדים, בניגוד למיתוס הנפוץ.",
+          "worth_he": "להורים שחוששים מאימוני כוח לילדים."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "Obta07G5USg",
+          "title": "How Many Sets Per Week Are Best for Muscle Growth?",
+          "source_url": "https://www.youtube.com/shorts/Obta07G5USg",
+          "about_he": "אנדי גלפין מסביר כמה סטים בשבוע הכי טובים לבניית שריר.",
+          "worth_he": "למי שמתאמן בחדר כושר ורוצה למקסם תוצאות."
+        },
+        {
           "youtube_id": "oNkDA2F7CjM",
           "title": "Dr. Andy Galpin: How to Build Physical Endurance & Lose Fat | Huberman Lab Guest Series",
           "source_url": "https://www.youtube.com/watch?v=oNkDA2F7CjM",
@@ -479,6 +599,15 @@
       "why_he": "הפיזיקאי שבנה את מחלקת הנתונים של ליברפול בעידן קלופ והצביע על סלאח לפני שהפך לכוכב עולמי",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "tuD1p2j-kZs",
+          "title": "The four-step process for EVERY Liverpool transfer under Jürgen Klopp 📋",
+          "source_url": "https://www.youtube.com/shorts/tuD1p2j-kZs",
+          "about_he": "ד\"ר איאן גרהם, ראש מחקר הנתונים לשעבר של ליברפול, מסביר את תהליך ארבעת השלבים שליווה כל העברת שחקן בתקופת קלופ.",
+          "worth_he": "למי שמתעניין באיך נתונים משנים את עולם ההעברות בכדורגל."
+        },
+        {
           "youtube_id": "bgaEJlBLpLE",
           "title": "Behind the Scenes With Ian Graham, the Director of Research at Jurgen Klopp's Liverpool",
           "source_url": "https://www.youtube.com/watch?v=bgaEJlBLpLE",
@@ -499,6 +628,24 @@
       "role_he": "גיאוגרף, אנליסט כדורסל ומחבר SprawlBall, לשעבר סגן נשיא לאסטרטגיה בסן אנטוניו ספרס",
       "why_he": "המציא את מפות הזריקות המרחביות ששינו איך ה-NBA מבין את הזריקה, והפך נתונים לתמונות שכולם מבינים",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "aDjwjHGD594",
+          "title": "Former NBA Strategist Kirk Goldsberry",
+          "source_url": "https://www.youtube.com/shorts/aDjwjHGD594",
+          "about_he": "קירק גולדסברי, אסטרטג לשעבר בליגת ה-NBA, מוצג כאחד מחלוצי האנליטיקה בכדורסל.",
+          "worth_he": "למי שרוצה להכיר את האנשים שמאחורי מהפכת הנתונים בכדורסל."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "z1FCk9rSyMU",
+          "title": "The NBA's Greatest Winners EVER 📈📉",
+          "source_url": "https://www.youtube.com/shorts/z1FCk9rSyMU",
+          "about_he": "תגובה לגרף שמציג את הזוכים הגדולים בהיסטוריית ה-NBA, שנוצר על ידי קירק גולדסברי.",
+          "worth_he": "למי שאוהב לראות היסטוריית NBA מוצגת בנתונים."
+        },
         {
           "youtube_id": "uOnfbMka5-M",
           "title": "Kirk Goldsberry Talk \"Mapping the Modern NBA\"",
@@ -666,7 +813,20 @@
         "https://www.coursehero.com/lit/Moneyball/chapter-1-summary/",
         "https://www.enotes.com/topics/moneyball"
       ],
-      "image_query": "baseball scout binoculars"
+      "image_query": "baseball scout binoculars",
+      "hook_he": "הפנים היו מושלמים. הנתונים אמרו משהו אחר.",
+      "quiz": {
+        "q_he": "לפי הכרטיס, בין עצמו הוכיח שכישרון פיזי בלי חוסן מנטלי לא מספיק.",
+        "answer": true,
+        "explain_he": "הסקאוטים ראו כוכב עתידי, אבל משהו נחסם בינו לבין הכישרון שלו."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "zu1WFSylc1w",
+        "title": "The Good Face: how Moneyball exposed a century of gut-instinct hiring",
+        "source_url": "https://www.youtube.com/shorts/zu1WFSylc1w",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_inner_game_of_tennis",
@@ -687,7 +847,20 @@
         "https://www.nateliason.com/notes/inner-game-of-tennis-w-timothy-gallwey",
         "https://www.blinkist.com/en/books/the-inner-game-of-tennis-en"
       ],
-      "image_query": "tennis player focused serve"
+      "image_query": "tennis player focused serve",
+      "hook_he": "כמה שפחות אני מדבר, התלמידים משתפרים יותר.",
+      "quiz": {
+        "q_he": "לפי גאלוויי, ככל שהמדריך הרבה יותר בהוראות מילוליות, התלמידים לומדים טוב יותר.",
+        "answer": false,
+        "explain_he": "עודף הוראות מילוליות יוצר בלבול ומתח, והתלמידים השתפרו כשדיבר פחות."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "7vGENTCr25g",
+        "title": "The Inner Game of Tennis by W. Timothy Gallwey (Heroic Wisdom Daily)",
+        "source_url": "https://www.youtube.com/shorts/7vGENTCr25g",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_range",
@@ -708,7 +881,20 @@
         "https://readingraphics.com/book-summary-range-why-generalists-triumph-in-a-specialized-world/",
         "https://www.readbrightly.com/letting-kids-dabble/"
       ],
-      "image_query": "youth swimmer starting block"
+      "image_query": "youth swimmer starting block",
+      "hook_he": "אבא תכנן להם גאונות. זה לא עבד כמו שחשב.",
+      "quiz": {
+        "q_he": "לפי אפשטיין, התמחות יתר מוקדמת יכולה ליצור חשיבה נוקשה.",
+        "answer": true,
+        "explain_he": "זו ה'התבצרות קוגניטיבית', שבה קשה לראות פתרונות חדשים."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "XuB035_OpGo",
+        "title": "Is #curiosity a choice? NEW #podcast with #David #Epstein, author of #Range and #TheSportsGene!",
+        "source_url": "https://www.youtube.com/shorts/XuB035_OpGo",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_legacy",
@@ -730,7 +916,20 @@
         "https://whatgotyouthere.com/legacy-by-james-kerr/",
         "https://edmondchan.co.uk/legacy-what-the-all-blacks-can-teach-us-about-the-business-of-life-by-james-kerr/"
       ],
-      "image_query": "broom locker room floor"
+      "image_query": "broom locker room floor",
+      "hook_he": "הם ניצחו 42-7. ואז טאטאו את המלתחה.",
+      "quiz": {
+        "q_he": "באול בלאקס, שחקנים בכירים מנקים את חדר ההלבשה אחרי כל משחק.",
+        "answer": true,
+        "explain_he": "הענווה והתשומת לב לפרטים הקטנים הן חלק מתרבות הנבחרת."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "xX0CnaVlmUw",
+        "title": "All Blacks Legacy: Leave the Jersey Better Than You Found It.",
+        "source_url": "https://www.youtube.com/shorts/xX0CnaVlmUw",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_peak",
@@ -751,7 +950,20 @@
         "https://readingraphics.com/book-summary-peak/",
         "https://setzeus.medium.com/peak-ef10d4cba231"
       ],
-      "image_query": "piano practice sheet music"
+      "image_query": "piano practice sheet music",
+      "hook_he": "לעשות הרבה שעות לא מספיק. כך עושים נכון.",
+      "quiz": {
+        "q_he": "לפי אריקסון, אימון נאיבי הוא אימון שדוחף מעט מעבר לאזור הנוחות.",
+        "answer": false,
+        "explain_he": "זה אימון מכוון; אימון נאיבי הוא פעילות בלי מטרה או משוב."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "bFPRHWXvuJE",
+        "title": "Peak by Anders Ericsson (Heroic Wisdom Daily)",
+        "source_url": "https://www.youtube.com/shorts/bFPRHWXvuJE",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_eleven_rings",
@@ -773,7 +985,20 @@
         "https://acoachsdiary.blogspot.com/2015/05/phil-jackson-circle-of-love.html",
         "https://sobrief.com/books/eleven-rings"
       ],
-      "image_query": "basketball team huddle hands"
+      "image_query": "basketball team huddle hands",
+      "hook_he": "לא הטבעת. משהו אחר מחבר אלופים.",
+      "quiz": {
+        "q_he": "לפי ג'קסון, הסוד לאליפות הוא טבעת הזהב ולא הקשר בין השחקנים.",
+        "answer": false,
+        "explain_he": "הסוד הוא המעגל שנוצר בין השחקנים, אהבה גדולה זה לזה."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "KE81K-7DmuM",
+        "title": "Phil Jackson's 11 Championship Rings: A Basketball Legend #shorts",
+        "source_url": "https://www.youtube.com/shorts/KE81K-7DmuM",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_moneyball",
@@ -793,7 +1018,13 @@
         "https://www.coursehero.com/lit/Moneyball/chapter-2-summary/",
         "https://www.amazinavenue.com/2010/11/19/1825196/amazin-avenue-book-club-moneyball-chapter-two"
       ],
-      "image_query": "laptop baseball statistics"
+      "image_query": "laptop baseball statistics",
+      "hook_he": "הוא חיפש שחקנים במחשב הנייד של העוזר שלו.",
+      "quiz": {
+        "q_he": "העוני של הקבוצה אילץ את בין לחפש יתרון במקום שאחרים התעלמו ממנו.",
+        "answer": true,
+        "explain_he": "הצורך הכלכלי, לא רק תובנה, הוא שדחף לשינוי השיטה."
+      }
     },
     {
       "book_id": "b_moneyball",
@@ -813,7 +1044,13 @@
         "https://www.litcharts.com/lit/moneyball/chapter-3-the-enlightenment",
         "https://www.shortform.com/blog/bill-james-moneyball/"
       ],
-      "image_query": "spreadsheet baseball statistics"
+      "image_query": "spreadsheet baseball statistics",
+      "hook_he": "ממוצע חבטות לא מודד מה שאמור למדוד.",
+      "quiz": {
+        "q_he": "לפי ביל ג'יימס, מדדי הבייסבול המסורתיים מודדים בצורה מדויקת את מה שמנבא ניצחונות.",
+        "answer": false,
+        "explain_he": "הוא טען שהם מודדים דברים לא נכונים ולא מנבאים ניצחונות."
+      }
     },
     {
       "book_id": "b_moneyball",
@@ -833,7 +1070,13 @@
         "https://www.litcharts.com/lit/moneyball/chapter-4-field-of-ignorance",
         "https://www.hrmaturity.com/talent-stats-a-book-review-of-moneyball-by-michael-lewis/"
       ],
-      "image_query": "baseball scouts stadium seats"
+      "image_query": "baseball scouts stadium seats",
+      "hook_he": "המאמנים רצו לבדר. הקבוצות העניות רצו לנצח.",
+      "quiz": {
+        "q_he": "לפי לואיס, מאמנים אימצו מיד תובנות סטטיסטיות שהיו נכונות.",
+        "answer": false,
+        "explain_he": "מאמנים שמרנים התנגדו להן גם כשהיו נכונות."
+      }
     },
     {
       "book_id": "b_inner_game_of_tennis",
@@ -853,7 +1096,13 @@
         "https://grahammann.net/book-notes/the-inner-game-of-tennis-timothy-gallwey",
         "https://getonwithit.blog/2024/02/28/self-1-and-self-2/"
       ],
-      "image_query": "tennis player mirror reflection"
+      "image_query": "tennis player mirror reflection",
+      "hook_he": "בתוככם יש מבקר, ויש גוף שיודע יותר ממנו.",
+      "quiz": {
+        "q_he": "לפי גאלוויי, עצמי 2 מוכשר הרבה יותר ממה שעצמי 1 מוכן להודות.",
+        "answer": true,
+        "explain_he": "עצמי 1 לא סומך על עצמי 2 ויוצר מתח שרירים."
+      }
     },
     {
       "book_id": "b_inner_game_of_tennis",
@@ -873,7 +1122,13 @@
         "https://www.nateliason.com/notes/inner-game-of-tennis-w-timothy-gallwey",
         "https://emeritus.org/videos/the-inner-game-of-tennis-summary-chapter-3/"
       ],
-      "image_query": "tennis serve motion blur"
+      "image_query": "tennis serve motion blur",
+      "hook_he": "לתת לזה לקרות זה לא פסיביות. זה אמון.",
+      "quiz": {
+        "q_he": "לפי גאלוויי, 'לתת לזה לקרות' פירושו להיות פסיבי.",
+        "answer": false,
+        "explain_he": "זו לא פסיביות אלא אמון, והמאמץ היתר הוא ביטוי לחוסר אמון."
+      }
     },
     {
       "book_id": "b_inner_game_of_tennis",
@@ -893,7 +1148,13 @@
         "https://www.shortform.com/summary/the-inner-game-of-tennis-summary-w-timothy-gallwey",
         "https://www.sloww.co/inner-game-tennis/"
       ],
-      "image_query": "tennis ball seams close-up"
+      "image_query": "tennis ball seams close-up",
+      "hook_he": "הסתכלו על התפרים. הראש ישתוק.",
+      "quiz": {
+        "q_he": "לפי גאלוויי, ריכוז אמיתי הוא מאמץ נוסף של חשיבה וחישוב.",
+        "answer": false,
+        "explain_he": "ריכוז אמיתי הוא השקטה, פחות חישוב ופחות שיפוט."
+      }
     },
     {
       "book_id": "b_range",
@@ -913,7 +1174,13 @@
         "https://commoncog.com/range-book-summary/",
         "https://www.driverlesscrocodile.com/books-and-recommendations/david-epstein-on-kind-and-wicked-learning-environments/"
       ],
-      "image_query": "chess board tournament"
+      "image_query": "chess board tournament",
+      "hook_he": "רוב החיים אינם גולף ואינם שחמט.",
+      "quiz": {
+        "q_he": "לפי אפשטיין, בסביבות ערמומיות המשוב מגיע בזמן ומדויק.",
+        "answer": false,
+        "explain_he": "זו סביבה נדיבה; בסביבה ערמומית המשוב מאוחר, מוטעה או חסר."
+      }
     },
     {
       "book_id": "b_range",
@@ -933,7 +1200,13 @@
         "https://feedingcuriosity.net/blueprint-range/chapter-3",
         "https://www.linkedin.com/pulse/range-when-less-same-more-sneha-gupta"
       ],
-      "image_query": "youth sampling sports gear"
+      "image_query": "youth sampling sports gear",
+      "hook_he": "פדרר דגם ענפים. וודס התמחה. שניהם הצליחו.",
+      "quiz": {
+        "q_he": "לפי אפשטיין, אין דרך אחת למצוינות, וגם התמחות מוקדמת וגם דגימה הצליחו.",
+        "answer": true,
+        "explain_he": "פדרר דגם ענפים רבים, וודס התמחה מוקדם בגולף - שני מסלולים תקפים."
+      }
     },
     {
       "book_id": "b_range",
@@ -953,7 +1226,13 @@
         "https://feedingcuriosity.net/blueprint-range/chapter-4",
         "https://zettelkasten.de/posts/david-epstein-range-episode-5/"
       ],
-      "image_query": "textbook highlighter studying"
+      "image_query": "textbook highlighter studying",
+      "hook_he": "למידה מהירה עלולה להיות שקרית.",
+      "quiz": {
+        "q_he": "לפי אפשטיין, רמזים מוגזמים משפרים ביצוע מיידי אך פוגעים בהתקדמות ארוכת הטווח.",
+        "answer": true,
+        "explain_he": "קשיים רצויים מאטים עכשיו אך משפרים שימור לאורך זמן."
+      }
     },
     {
       "book_id": "b_legacy",
@@ -973,7 +1252,13 @@
         "https://cove.army.gov.au/article/legacy-what-all-blacks-can-teach-us-about-business-life-james-kerr",
         "https://medium.com/@razbachar/legacy-15-lessons-in-leadership-by-james-kerr-book-review-d5f7d362a755"
       ],
-      "image_query": "rugby ball field play"
+      "image_query": "rugby ball field play",
+      "hook_he": "דווקא על הגג, תשנו את המשחק.",
+      "quiz": {
+        "q_he": "לפי קר, כשאתם בשיא כדאי לנוח על הזרים ולשמור על המצב.",
+        "answer": false,
+        "explain_he": "לפי הכרטיס, בשיא זה בדיוק הרגע לשנות את המשחק."
+      }
     },
     {
       "book_id": "b_legacy",
@@ -993,7 +1278,13 @@
         "https://www.shortform.com/blog/james-kerr-legacy-book/",
         "https://www.zilvold.com/blog-allblacks-lessons/"
       ],
-      "image_query": "captain armband jersey"
+      "image_query": "captain armband jersey",
+      "hook_he": "מנהיג אמיתי מייצר מנהיגים. לא עוקבים.",
+      "quiz": {
+        "q_he": "לפי קר, ניהול משימה כולל הגדרת מטרות ואז מתן חופש פעולה אמיתי לביצוע.",
+        "answer": true,
+        "explain_he": "האול בלאקס מעבירים אחריות מנהיגותית לשחקנים עצמם."
+      }
     },
     {
       "book_id": "b_legacy",
@@ -1013,7 +1304,13 @@
         "https://cove.army.gov.au/article/legacy-what-all-blacks-can-teach-us-about-business-life-james-kerr",
         "https://www.linkedin.com/pulse/legacy-15-lessons-leadership-james-kerr-what-all-blacks-epelle"
       ],
-      "image_query": "war dance performance"
+      "image_query": "war dance performance",
+      "hook_he": "הטקס הפך לריק. אז הם כתבו אותו מחדש.",
+      "quiz": {
+        "q_he": "לפי קר, האול בלאקס התעלמו מהבעיה בהאקה והמשיכו כרגיל.",
+        "answer": false,
+        "explain_he": "המאמנים זיהו את הבעיה וטיפלו בה, בעבודה עם מומחה תרבות מאורי."
+      }
     },
     {
       "book_id": "b_peak",
@@ -1033,7 +1330,13 @@
         "https://readingraphics.com/book-summary-peak/",
         "https://onlinelibrary.wiley.com/doi/full/10.1002/hipo.23395"
       ],
-      "image_query": "london black taxi cab"
+      "image_query": "london black taxi cab",
+      "hook_he": "המוח של נהג מונית בלונדון גדל. פיזית.",
+      "quiz": {
+        "q_he": "לפי אריקסון, החלק האחורי של ההיפוקמפוס גדול יותר אצל נהגי מוניות מנוסים.",
+        "answer": true,
+        "explain_he": "זו ראיה לכך שהמוח משתנה פיזית בתגובה לאימון אינטנסיבי."
+      }
     },
     {
       "book_id": "b_peak",
@@ -1053,7 +1356,13 @@
         "https://commoncog.com/peak-book-summary/",
         "https://medium.com/@brijsethi/peak-anders-ericsson-robert-pool-book-summary-c998bbeb1597"
       ],
-      "image_query": "chess board pieces pattern"
+      "image_query": "chess board pieces pattern",
+      "hook_he": "לגרנד-מאסטר אין זיכרון טוב יותר. הוא פשוט רואה אחרת.",
+      "quiz": {
+        "q_he": "לפי אריקסון, גראנד-מאסטרים זוכרים היטב גם סידורים אקראיים של כלים.",
+        "answer": false,
+        "explain_he": "הם זוכרים מצבי שחמט אמיתיים, כי הם מזהים תבניות ולא כי הזיכרון שלהם טוב יותר."
+      }
     },
     {
       "book_id": "b_peak",
@@ -1073,7 +1382,13 @@
         "https://readingraphics.com/book-summary-peak/",
         "https://mathblog.com/book-review-peak-secrets-from-the-new-science-of-expertise/"
       ],
-      "image_query": "violin sheet music practice"
+      "image_query": "violin sheet music practice",
+      "hook_he": "הכנרים הכי טובים לא היו הכי מחוננים. הם תרגלו אחרת.",
+      "quiz": {
+        "q_he": "לפי אריקסון, בין קבוצות הכנרים רק כמות שעות התרגול קבעה את התוצאה.",
+        "answer": false,
+        "explain_he": "גם איכות התרגול קבעה: תרגול מבודד, ממוקד ומכוון."
+      }
     },
     {
       "book_id": "b_eleven_rings",
@@ -1093,7 +1408,13 @@
         "https://en.wikipedia.org/wiki/Triangle_offense",
         "https://thepowermoves.com/eleven-rings/"
       ],
-      "image_query": "basketball court diagram play"
+      "image_query": "basketball court diagram play",
+      "hook_he": "משולש במגרש הכדורסל שהפך ביקורת לדבר לא אישי.",
+      "quiz": {
+        "q_he": "לפי הכרטיס, התקפת המשולש פותחה על ידי טקס וינטר.",
+        "answer": true,
+        "explain_he": "המאמן העוזר טקס וינטר פיתח אותה, והיא פיזרה אחריות בין השחקנים."
+      }
     },
     {
       "book_id": "b_eleven_rings",
@@ -1113,7 +1434,13 @@
         "https://en.wikipedia.org/wiki/Triangle_offense",
         "https://www.amazon.com/Eleven-Rings-Success-Phil-Jackson/dp/1594205116"
       ],
-      "image_query": "basketball coach whiteboard"
+      "image_query": "basketball coach whiteboard",
+      "hook_he": "הוא רצה משמעת. היא רצה לאלתר. ואיכשהו זה עבד.",
+      "quiz": {
+        "q_he": "לפי ג'קסון, המתח בין משמעת לגמישות הוא מה שיש לבטל.",
+        "answer": false,
+        "explain_he": "המתח, ולא ביטולו, היה מקור הכוח."
+      }
     },
     {
       "book_id": "b_eleven_rings",
@@ -1133,7 +1460,13 @@
         "https://www.theemotionmachine.com/10-lessons-in-zen-leadership-practiced-by-legendary-coach-phil-jackson/",
         "https://nabilmurad.substack.com/p/eleven-rings-by-phil-jackson-book"
       ],
-      "image_query": "meditation circle sitting"
+      "image_query": "meditation circle sitting",
+      "hook_he": "שחקני NBA ישבו בשקט ונשמו יחד.",
+      "quiz": {
+        "q_he": "לפי הכרטיס, נשימה משותפת בשקט יישרה את הקבוצה ברמה לא-מילולית.",
+        "answer": true,
+        "explain_he": "היא עשתה זאת בצורה יעילה יותר ממילים."
+      }
     }
   ]
 }

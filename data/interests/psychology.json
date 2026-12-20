@@ -305,6 +305,25 @@
       "why_he": "אבי חקר ההטיות הקוגניטיביות ותורת הערך; ספרו 'לחשוב מהר, לחשוב לאט' עיצב דור שלם של חשיבה על החלטות.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "UsTaKsuuG1U",
+          "title": "Thinking Fast and Slow - What You See Is All There Is by Daniel Kahneman: Animated Summary #WYSIATI",
+          "source_url": "https://www.youtube.com/shorts/UsTaKsuuG1U",
+          "about_he": "סיכום מונפש לרעיון \"מה שאתה רואה זה כל מה שיש\" מתוך \"לחשוב מהר, לחשוב לאט\" מאת דניאל כהנמן.",
+          "bottom_line_he": "המוח שלנו נוטה להסתמך רק על המידע שגלוי לעין, ולהתעלם ממה שהוא לא רואה.",
+          "worth_he": "למי שרוצה להבין הטיה חשיבתית מרכזית מהספר."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "3ELXDPWHzHQ",
+          "title": "Unlock Your Mind: System 1 vs. System 2 Thinking Explained #shorts",
+          "source_url": "https://www.youtube.com/shorts/3ELXDPWHzHQ",
+          "about_he": "הסבר קצר על מערכת 1 ומערכת 2 - שתי דרכי החשיבה של המוח לפי דניאל כהנמן.",
+          "worth_he": "למי שרוצה את הבסיס של הספר תוך דקה."
+        },
+        {
           "youtube_id": "CjVQJdIrDJ0",
           "title": "Thinking, Fast and Slow | Daniel Kahneman | Talks at Google",
           "source_url": "https://www.youtube.com/watch?v=CjVQJdIrDJ0",
@@ -325,6 +344,25 @@
       "role_he": "פסיכולוג חברתי, פרופסור אמריטוס באוניברסיטת אריזונה סטייט",
       "why_he": "המומחה המוביל בעולם למדע השכנוע; עקרונות ההשפעה שלו מלמדים בכל קורס שיווק, משא ומתן ומנהיגות.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "FlirlKv1460",
+          "title": "The 6 Factors of Influence #shorts",
+          "source_url": "https://www.youtube.com/shorts/FlirlKv1460",
+          "about_he": "רוברט צ'לדיני מציג את ששת גורמי ההשפעה מתוך הספר \"השפעה\".",
+          "worth_he": "למי שרוצה להכיר במהירות את עקרונות השכנוע הבסיסיים."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "rzAyTVGuJ-E",
+          "title": "How to use the principle of Commitment and Consistency to persuade",
+          "source_url": "https://www.youtube.com/shorts/rzAyTVGuJ-E",
+          "about_he": "רוברט צ'לדיני מסביר איך להשתמש בעיקרון המחויבות והעקביות כדי לשכנע.",
+          "bottom_line_he": "ברגע שאדם מתחייב להצהרה קטנה, הוא נוטה להתנהג בעקביות איתה גם בהמשך.",
+          "worth_he": "למי שמנסה לשכנע מישהו לשנות התנהגות."
+        },
         {
           "youtube_id": "QADrD9M1Ldk",
           "title": "Hsu Untied interview with Robert Cialdini, Author of “Influence” and “Pre-Suasion”",
@@ -347,6 +385,24 @@
       "why_he": "מהחוקרים הפופולריים ביותר של מוטיבציה, מקוריות ומשמעות בעבודה, עם ספרים רבי-מכר והרצאות TED נצפות מאוד.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "VmX0834Gl4U",
+          "title": "Which Reciprocity Style Are You?",
+          "source_url": "https://www.youtube.com/shorts/VmX0834Gl4U",
+          "about_he": "אדם גרנט מסביר אילו סגנונות הדדיות קיימים - נותנים, לוקחים ומתאימים.",
+          "worth_he": "למי שרוצה להבין את הדינמיקה החברתית במקום העבודה."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "WBdJTMjolGQ",
+          "title": "Originals by Adam Grant (Heroic Wisdom Daily)",
+          "source_url": "https://www.youtube.com/shorts/WBdJTMjolGQ",
+          "about_he": "הצגת הספר \"מקוריים\" מאת אדם גרנט, על אנשים שמאתגרים את הסטטוס קוו.",
+          "worth_he": "למי שרוצה לדעת איך יוצרים שינוי בלי להיות הקול הכי חזק בחדר."
+        },
+        {
           "youtube_id": "fxbCHn6gE3U",
           "title": "The surprising habits of original thinkers | Adam Grant | TED",
           "source_url": "https://www.youtube.com/watch?v=fxbCHn6gE3U",
@@ -357,12 +413,6 @@
           "title": "Adam Grant: How to stop languishing and start finding flow | TED",
           "source_url": "https://www.youtube.com/watch?v=a3zPgyvCiJI",
           "blurb_he": "הרצאת TED על תחושת ה'דשדוש' (languishing) ואיך למצוא זרימה במקומה."
-        },
-        {
-          "youtube_id": "KqJ4prbm7tI",
-          "title": "Davos 2026: Day 2, with Adam Grant",
-          "source_url": "https://www.youtube.com/watch?v=KqJ4prbm7tI",
-          "blurb_he": "גרנט בוועידת דאבוס 2026 על פוטנציאל אנושי ומקום העבודה המשתנה."
         }
       ]
     },
@@ -373,6 +423,25 @@
       "role_he": "חוקרת ופרופסור באוניברסיטת יוסטון, חוקרת פגיעות, בושה ואומץ",
       "why_he": "הרצאת ה-TED שלה על כוחה של הפגיעות היא מהנצפות בהיסטוריה, וספריה שינו את השיח על אומץ ומנהיגות.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "se3ELDwLXVo",
+          "title": "The Power of Vulnerability - Brené Brown's Book #Shorts",
+          "source_url": "https://www.youtube.com/shorts/se3ELDwLXVo",
+          "about_he": "הצגת הספר \"עוצמתה של פגיעות\" מאת ברנה בראון.",
+          "worth_he": "למי שמפחד להיראות פגיע מול אחרים."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "QCzDIfmyrXQ",
+          "title": "Brené Brown: Why Vulnerability is the True Measure of Courage ❤️🔥",
+          "source_url": "https://www.youtube.com/shorts/QCzDIfmyrXQ",
+          "about_he": "ברנה בראון מסבירה למה פגיעות היא המדד האמיתי לאומץ.",
+          "bottom_line_he": "פגיעות היא לא חולשה - היא המדד האמיתי לאומץ.",
+          "worth_he": "למי שמתבייש להראות רגישות."
+        },
         {
           "youtube_id": "iCvmsMzlF7o",
           "title": "The power of vulnerability | Brené Brown",
@@ -395,6 +464,24 @@
       "why_he": "מהקולות המשפיעים בפסיכולוגיה המוסרית, ומאז 'הדור החרד' — הקול המרכזי בדיון על סמארטפונים ובריאות הנפש של ילדים.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "aXYLJjgzYFY",
+          "title": "The Four Norms for Kids and Smartphones",
+          "source_url": "https://www.youtube.com/shorts/aXYLJjgzYFY",
+          "about_he": "ג'ונתן הייט מציג ארבע נורמות שהורים ובתי ספר יכולים לאמץ בנוגע לילדים וסמארטפונים.",
+          "worth_he": "להורים לילדים ובני נוער."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "Dh0tAOtLR9E",
+          "title": "Why Kids Are Struggling with Social Skills in the Age of Social Media",
+          "source_url": "https://www.youtube.com/shorts/Dh0tAOtLR9E",
+          "about_he": "ג'ונתן הייט מסביר למה ילדים מתקשים במיומנויות חברתיות בעידן הרשתות החברתיות.",
+          "worth_he": "למי שדואג להשפעת הרשתות החברתיות על ילדים."
+        },
+        {
           "youtube_id": "Z-nBEX1FgBk",
           "title": "Jonathan Haidt on Smartphones and Children | Interview",
           "source_url": "https://www.youtube.com/watch?v=Z-nBEX1FgBk",
@@ -415,6 +502,25 @@
       "role_he": "פסיכולוגית, פרופסור באוניברסיטת פנסילבניה, מחברת 'גריט'",
       "why_he": "חוקרת האופי וההתמדה שהפכה את המושג 'גריט' לנחלת הכלל בחינוך ובעולם העסקים.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "dJEKK4wMRsc",
+          "title": "Grit by Angela Duckworth (Summary): How to Build Grit + Deliberate Practice",
+          "source_url": "https://www.youtube.com/shorts/dJEKK4wMRsc",
+          "about_he": "סיכום לספר \"חוסן\" מאת אנג'לה דאקוורת' - איך בונים התמדה ותרגול מכוון.",
+          "worth_he": "למי שרוצה את התמצית של הספר במהירות."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "5DkHbncrQYc",
+          "title": "Grit Is the Fuel. Situation Is the Foundation 💡",
+          "source_url": "https://www.youtube.com/shorts/5DkHbncrQYc",
+          "about_he": "אנג'לה דאקוורת' מסבירה שחוסן הוא הדלק, אבל המצב הוא הבסיס.",
+          "bottom_line_he": "גם אדם עם חוסן מקסימלי לא מגיע רחוק במצב שלא נותן לו הזדמנות אמיתית.",
+          "worth_he": "למי שחושב שרק נחישות מספיקה כדי להצליח."
+        },
         {
           "youtube_id": "W-ONEAcBeTk",
           "title": "Grit: The Power of Passion and Perseverance | Angela Duckworth | Talks at Google",
@@ -437,6 +543,24 @@
       "why_he": "מהאינטלקטואלים הציבוריים המשפיעים בעולם — כותב על טבע האדם, שפה, רציונליות וקדמה.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "QOXt3QXA6xc",
+          "title": "Steven Pinker Explains How Social Media Generates Common Knowledge",
+          "source_url": "https://www.youtube.com/shorts/QOXt3QXA6xc",
+          "about_he": "סטיבן פינקר מסביר איך רשתות חברתיות יוצרות \"ידע משותף\" בין אנשים.",
+          "worth_he": "למי שרוצה להבין למה מידע מסוים הופך ל\"כולם יודעים\"."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "FDLWJOcq9j4",
+          "title": "Steven Pinker On How The Mind Works & Common Knowledge",
+          "source_url": "https://www.youtube.com/shorts/FDLWJOcq9j4",
+          "about_he": "סטיבן פינקר על איך המוח עובד ועל הרעיון של ידע משותף.",
+          "worth_he": "מבוא קצר לדרך החשיבה של פינקר."
+        },
+        {
           "youtube_id": "GZKU7TgR6IU",
           "title": "How Common Knowledge Shapes the World | Steven Pinker | TED",
           "source_url": "https://www.youtube.com/watch?v=GZKU7TgR6IU",
@@ -458,6 +582,24 @@
       "why_he": "הקול הבולט בעולם על תשוקה, אינטימיות ובגידה בזוגיות מודרנית, עם הרצאות TED שנצפו עשרות מיליוני פעמים.",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "rCgRuvHqlxs",
+          "title": "The 3 arguments couples have",
+          "source_url": "https://www.youtube.com/shorts/rCgRuvHqlxs",
+          "about_he": "אסתר פרל מפרקת את שלושת סוגי הוויכוחים הנפוצים בין זוגות.",
+          "worth_he": "לזוגות שרבים כל פעם על אותם דברים."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "AehzgL9HBDw",
+          "title": "Why love in your 20s vs. 30s follows completely different rules — Esther Perel",
+          "source_url": "https://www.youtube.com/shorts/AehzgL9HBDw",
+          "about_he": "אסתר פרל מסבירה למה אהבה בשנות העשרים שונה לגמרי מאהבה בשנות השלושים.",
+          "worth_he": "למי שתוהה איך הציפיות מזוגיות משתנות עם הגיל."
+        },
+        {
           "youtube_id": "P2AUat93a8Q",
           "title": "Rethinking infidelity ... a talk for anyone who has ever loved | Esther Perel | TED",
           "source_url": "https://www.youtube.com/watch?v=P2AUat93a8Q",
@@ -468,12 +610,6 @@
           "title": "Why Remote Work Feels Lonely: Esther Perel Talks to a Newsroom During Covid | Where Should We Begin?",
           "source_url": "https://www.youtube.com/watch?v=71EjQLIMq_s",
           "blurb_he": "פרל משוחחת עם צוות מערכת עיתון על הבדידות של עבודה מרחוק בתקופת הקורונה."
-        },
-        {
-          "youtube_id": "Ic3EkQGzCQ4",
-          "title": "Esther Perel: The Truth About Love, Desire & Modern Relationships",
-          "source_url": "https://www.youtube.com/watch?v=Ic3EkQGzCQ4",
-          "blurb_he": "פרל על למה תשוקה נעלמת מיחסים ואיך טכנולוגיה שינתה את הדרך שבה אנחנו מתחברים."
         }
       ]
     },
@@ -484,6 +620,24 @@
       "role_he": "נוירוביולוג, פרופסור בסטנפורד ומנחה ה-podcast Huberman Lab",
       "why_he": "הפך את מדעי המוח לכלים יומיומיים לשינה, מיקוד ומוטיבציה, עם אחד התוכניות podcast המדעיים הנשמעים בעולם.",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "FRmfTe474OM",
+          "title": "\"The Science of Dopamine: Explained by Andrew Huberman\"",
+          "source_url": "https://www.youtube.com/shorts/FRmfTe474OM",
+          "about_he": "אנדרו הוברמן, נוירוביולוג, מסביר את המדע שמאחורי דופמין.",
+          "worth_he": "למי שרוצה להבין מדעית מה משפיע על המוטיבציה שלנו."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "B_fXSJ97H0E",
+          "title": "Neuroscientist: How To Focus In 30 Seconds",
+          "source_url": "https://www.youtube.com/shorts/B_fXSJ97H0E",
+          "about_he": "אנדרו הוברמן נותן טיפ מעשי איך להתמקד תוך 30 שניות.",
+          "worth_he": "למי שצריך להתרכז עכשיו, מיד."
+        },
         {
           "youtube_id": "qOlMacXOirw",
           "title": "Andrew Huberman - The Keys to Healthy Living | Prof G Conversations",
@@ -506,10 +660,22 @@
       "why_he": "מהחוקרות המצוטטות בעולם בתחום הרגש; תיאוריית הרגש הנבנה שלה מאתגרת את ההנחה שרגשות הם תגובות מולדות.",
       "videos": [
         {
-          "youtube_id": "FeRgqJVALMQ",
-          "title": "Dr. Lisa Feldman Barrett: How to Understand Emotions | Huberman Lab Podcast",
-          "source_url": "https://www.youtube.com/watch?v=FeRgqJVALMQ",
-          "blurb_he": "שיחה בתוכנית ה-podcast של הוברמן על איך להבין רגשות ומה המוח באמת עושה."
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "MbgJXUjJlCY",
+          "title": "The Neuroscience of Emotions: How Emotions Are Made - Lisa Feldman Barrett",
+          "source_url": "https://www.youtube.com/shorts/MbgJXUjJlCY",
+          "about_he": "ליסה פלדמן בארט מסבירה את התיאוריה שלה על איך רגשות נבנים במוח.",
+          "worth_he": "למי שרוצה להבין שרגשות הם לא תגובה אוטומטית אלא בנייה של המוח."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "3neitYiN3tw",
+          "title": "One myth about emotions you shouldn't believe",
+          "source_url": "https://www.youtube.com/shorts/3neitYiN3tw",
+          "about_he": "ליסה פלדמן בארט מפריכה מיתוס נפוץ על רגשות.",
+          "worth_he": "למי שלמד בבית הספר שלכל רגש יש \"חתימה\" קבועה במוח."
         },
         {
           "youtube_id": "HlJQXfL_GeM",
@@ -680,7 +846,20 @@
         "https://plasubtil.wordpress.com/2015/11/05/thinking-fast-and-slow-chapter-1-the-characters-of-the-story/",
         "https://www.scientificamerican.com/article/kahneman-excerpt-thinking-fast-and-slow/"
       ],
-      "image_query": "hare and tortoise race"
+      "image_query": "hare and tortoise race",
+      "hook_he": "רוב מה שאתם חושבים הגיע ממערכת שלא ביקשתם להפעיל.",
+      "quiz": {
+        "q_he": "לפי כהנמן, מערכת 2 מהירה, אוטומטית ותמיד פעילה.",
+        "answer": false,
+        "explain_he": "זו מערכת 1; מערכת 2 איטית, מאומצת ומתעייפת בקלות."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "dwEfVzRqT9g",
+        "title": "Understanding System 1 vs System 2: Intuitive vs Thinking Models",
+        "source_url": "https://www.youtube.com/shorts/dwEfVzRqT9g",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_influence",
@@ -702,7 +881,20 @@
         "https://sites.google.com/site/724ecialdiniwiki/chapter-1-weapons-of-influence",
         "https://www.media-studies.ca/articles/influence.htm"
       ],
-      "image_query": "vending machine button press"
+      "image_query": "vending machine button press",
+      "hook_he": "תרנגולת מגוננת על האויב. ואתם?",
+      "quiz": {
+        "q_he": "לפי צ'אלדיני, דפוסי פעולה קבועים מופעלים על ידי תכונה מפעילה אחת ולא על ידי המצב כולו.",
+        "answer": true,
+        "explain_he": "כמו תרנגולת ההודו שמגוננת על כל מה שמשמיע 'צ'יפ-צ'יפ', גם בני אדם מגיבים לגירוי יחיד."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "UK77Hu7P25E",
+        "title": "Robert Cialdini - Influence #shorts",
+        "source_url": "https://www.youtube.com/shorts/UK77Hu7P25E",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_mans_search_for_meaning",
@@ -723,7 +915,20 @@
         "https://www.sparknotes.com/lit/mans-search-for-meaning/summary-and-analysis/",
         "https://www.enotes.com/topics/mans-search-for-meaning/chapter-summaries"
       ],
-      "image_query": "empty train platform fog"
+      "image_query": "empty train platform fog",
+      "hook_he": "שלושה שלבים. ובאמצע, האדישות היא ההגנה.",
+      "quiz": {
+        "q_he": "לפי פרנקל, אדישות של אסיר היא פגם מוסרי.",
+        "answer": false,
+        "explain_he": "האדישות היא הגנה נחוצה ולא פגם מוסרי."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "VrM2Hvcy840",
+        "title": "Man's Search for Meaning",
+        "source_url": "https://www.youtube.com/shorts/VrM2Hvcy840",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_body_keeps_the_score",
@@ -745,7 +950,20 @@
         "https://doctorlib.org/travma/body-keeps-score/1.html",
         "https://www.penguinrandomhouse.ca/books/313183/the-body-keeps-the-score-by-bessel-van-der-kolk-md/9780143127741/excerpt"
       ],
-      "image_query": "veteran combat boots"
+      "image_query": "veteran combat boots",
+      "hook_he": "הוא נראה בסדר מבחוץ. מבפנים הוא היה מת.",
+      "quiz": {
+        "q_he": "לפי ואן דר קולק, טראומה לא יכולה להסתתר מאחורי חיים שנראים נורמליים לגמרי.",
+        "answer": false,
+        "explain_he": "טראומה יכולה להסתתר מאחורי חיים שנראים מבחוץ נורמליים לחלוטין."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "9E9vSH51BFU",
+        "title": "'Body Keeps Score': An Animated Journey Through Trauma's Echoes 🎬💔",
+        "source_url": "https://www.youtube.com/shorts/9E9vSH51BFU",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_emotional_intelligence",
@@ -766,7 +984,20 @@
         "https://www.shortform.com/summary/emotional-intelligence-summary-daniel-goleman",
         "https://www.runn.io/blog/emotional-intelligence-summary"
       ],
-      "image_query": "startled deer forest"
+      "image_query": "startled deer forest",
+      "hook_he": "הכעס שלך לא בא מהראש. הוא בא מהגוף.",
+      "quiz": {
+        "q_he": "לפי גולמן, רגשות הם דחפים לפעולה שעזרו לאדם לשרוד.",
+        "answer": true,
+        "explain_he": "כל רגש בסיסי מכין את הגוף לתגובה ספציפית, למשל דם לידיים בכעס."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "4MY1yMT4l1g",
+        "title": "Emotional Intelligence by Daniel Goleman (Heroic Wisdom Daily)",
+        "source_url": "https://www.youtube.com/shorts/4MY1yMT4l1g",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_predictably_irrational",
@@ -788,7 +1019,20 @@
         "https://dansilvestre.com/summaries/predictably-irrational-summary/",
         "https://en.wikipedia.org/wiki/Predictably_Irrational"
       ],
-      "image_query": "restaurant menu price list"
+      "image_query": "restaurant menu price list",
+      "hook_he": "אף אחד לא בחר באפשרות הזו. ובכל זאת היא שינתה הכול.",
+      "quiz": {
+        "q_he": "לפי אריאלי, אנחנו מחליטים על בסיס ערך מוחלט ולא על בסיס יתרון יחסי.",
+        "answer": false,
+        "explain_he": "אנחנו מחליטים לפי יתרון יחסי, ולכן 'פיתיון' משנה את הבחירה."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "b8jbJZSnjgQ",
+        "title": "Predictably Irrational by Dan Ariely #personalfinance",
+        "source_url": "https://www.youtube.com/shorts/b8jbJZSnjgQ",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_thinking_fast_and_slow",
@@ -808,7 +1052,13 @@
         "https://tcagley.wordpress.com/2019/05/04/thinking-fast-and-slow-by-daniel-kahneman-re-read-week-3-chapter-2-attention-and-effort/",
         "https://medium.com/@wealthyliving/decoding-human-thought-a-summary-of-thinking-fast-and-slow-858723bf94e2"
       ],
-      "image_query": "juggler balancing balls"
+      "image_query": "juggler balancing balls",
+      "hook_he": "כשמשהו הופך לשגרה, המוח מוריד אותו לקומה התחתונה.",
+      "quiz": {
+        "q_he": "לפי כהנמן, תרגול הופך משימה שדרשה מאמץ לאוטומטית ו'מעביר' אותה למערכת 1.",
+        "answer": true,
+        "explain_he": "כך נחסך קשב, שהוא משאב מוגבל."
+      }
     },
     {
       "book_id": "b_thinking_fast_and_slow",
@@ -828,7 +1078,13 @@
         "https://plasubtil.wordpress.com/2015/11/19/thinking-fast-and-slow-chapter-3-the-lazy-controller/",
         "https://tcagley.wordpress.com/2019/05/11/thinking-fast-and-slow-by-daniel-kahneman-re-read-week-4-chapter-3-the-lazy-controller/"
       ],
-      "image_query": "sleeping cat couch"
+      "image_query": "sleeping cat couch",
+      "hook_he": "מערכת 2 אוהבת מאמץ ומחפשת משימות קשות.",
+      "quiz": {
+        "q_he": "לפי כהנמן, מערכת 2 מעדיפה מאמץ ומחפשת משימות קשות.",
+        "answer": false,
+        "explain_he": "היא עצלה מטבעה ונוטה להימנע ממאמץ אלא אם נאלצת."
+      }
     },
     {
       "book_id": "b_thinking_fast_and_slow",
@@ -848,7 +1104,13 @@
         "https://www.litcharts.com/lit/thinking-fast-and-slow/part-1-chapter-4",
         "https://akashrathiblog.wordpress.com/2024/02/10/ch-4-the-associative-machine/"
       ],
-      "image_query": "scrabble tiles word"
+      "image_query": "scrabble tiles word",
+      "hook_he": "מילה אחת, והלכתם לאט יותר.",
+      "quiz": {
+        "q_he": "בניסוי בארג', מילים הקשורות לזקנה גרמו לסטודנטים ללכת לאט יותר.",
+        "answer": true,
+        "explain_he": "הם עשו זאת בלי מודעות לכך."
+      }
     },
     {
       "book_id": "b_influence",
@@ -868,7 +1130,13 @@
         "https://theprocesshacker.com/blog/influence-book-summary",
         "https://grahammann.net/book-notes/influence-robert-cialdini"
       ],
-      "image_query": "gift box ribbon"
+      "image_query": "gift box ribbon",
+      "hook_he": "קיבלתם משהו קטן? עכשיו אתם חייבים.",
+      "quiz": {
+        "q_he": "לפי צ'אלדיני, כלל ההדדיות פועל רק כלפי אנשים שאוהבים.",
+        "answer": false,
+        "explain_he": "הכלל עובד גם כלפי אדם שלא אוהבים, כמעט בלי קשר לסימפטיה."
+      }
     },
     {
       "book_id": "b_influence",
@@ -888,7 +1156,13 @@
         "https://scottfenstermaker.com/the-six-weapons-of-influence-part-2-commitment-and-consistency/",
         "https://www.coursehero.com/lit/Influence-The-Psychology-of-Persuasion/chapter-3-summary/"
       ],
-      "image_query": "signature contract pen"
+      "image_query": "signature contract pen",
+      "hook_he": "חתמתם על עצומה קטנה? זה בדיוק מה שהם רצו.",
+      "quiz": {
+        "q_he": "לפי צ'אלדיני, התחייבות קטנה יוצרת פתח להתחייבות גדולה יותר.",
+        "answer": true,
+        "explain_he": "הדחף להיראות עקביים מגדיל את הסיכוי להסכמה גדולה בהמשך."
+      }
     },
     {
       "book_id": "b_influence",
@@ -908,7 +1182,13 @@
         "https://www.supersummary.com/influence/chapter-4-summary/",
         "https://medium.com/@pranamyjain_/influence-the-psychology-of-persuasion-chapter-4-social-proof-90c02ce1b82e"
       ],
-      "image_query": "long queue line people"
+      "image_query": "long queue line people",
+      "hook_he": "הצחוק המוקלט עובד. גם על הבדיחות הגרועות.",
+      "quiz": {
+        "q_he": "לפי צ'אלדיני, צחוק מוקלט גורם לקהל לצחוק פחות כי הוא מרגיש מניפולציה.",
+        "answer": false,
+        "explain_he": "הוא גורם לקהל לצחוק יותר זמן ולראות חומר חלש כמצחיק יותר."
+      }
     },
     {
       "book_id": "b_mans_search_for_meaning",
@@ -928,7 +1208,13 @@
         "https://www.litcharts.com/lit/man-s-search-for-meaning/logotherapy-in-a-nutshell-the-essence-of-existence",
         "https://gettherapybirmingham.com/viktor-frankl-finding-meaning-in-the-face-of-suffering/"
       ],
-      "image_query": "compass in hand"
+      "image_query": "compass in hand",
+      "hook_he": "לא תענוג ולא כוח. מה באמת מניע אותנו?",
+      "quiz": {
+        "q_he": "לפי פרנקל, הרצון למשמעות חזק יותר מהרצון לתענוג ומהרצון לכוח.",
+        "answer": true,
+        "explain_he": "אדם יכול לשאת כאב גדול כשהוא רואה בו משמעות."
+      }
     },
     {
       "book_id": "b_mans_search_for_meaning",
@@ -948,7 +1234,13 @@
         "https://www.litcharts.com/lit/man-s-search-for-meaning/logotherapy-in-a-nutshell-the-meaning-of-suffering",
         "https://gettherapybirmingham.com/viktor-frankl-finding-meaning-in-the-face-of-suffering/"
       ],
-      "image_query": "mountain climber struggle"
+      "image_query": "mountain climber struggle",
+      "hook_he": "את הנסיבות אי אפשר לשנות. את היחס אליהן כן.",
+      "quiz": {
+        "q_he": "לפי פרנקל, כשאי אפשר לשנות נסיבות, הסבל נעשה משמעותי רק כשמעלימים אותו.",
+        "answer": false,
+        "explain_he": "הוא נעשה משמעותי דרך האופן שבו מגיבים אליו, לא דרך העלמתו."
+      }
     },
     {
       "book_id": "b_mans_search_for_meaning",
@@ -968,7 +1260,13 @@
         "https://www.enotes.com/topics/mans-search-for-meaning/chapter-summaries/postscript-case-tragic-optimism-summary",
         "https://reasonandmeaning.com/2017/03/03/summary-of-victor-frankls-tragic-optimism/"
       ],
-      "image_query": "sunrise over mountains"
+      "image_query": "sunrise over mountains",
+      "hook_he": "כאב, אשמה ומוות. ובכל זאת אפשר לבחור משמעות.",
+      "quiz": {
+        "q_he": "לפי פרנקל, אשמה יכולה לשמש הזדמנות לשינוי אישי חיובי.",
+        "answer": true,
+        "explain_he": "הוא רואה בה הזדמנות, לא רק נטל."
+      }
     },
     {
       "book_id": "b_body_keeps_the_score",
@@ -988,7 +1286,13 @@
         "https://medium.com/@theprofessional68/book-summary-the-body-keeps-the-score-brain-mind-and-body-in-the-healing-of-trauma-dfeaba28b6c6",
         "https://www.supersummary.com/the-body-keeps-the-score/part-2/"
       ],
-      "image_query": "pill bottle prescription"
+      "image_query": "pill bottle prescription",
+      "hook_he": "הכדור הרגיל לא החזיר להם את היכולת להסתגל.",
+      "quiz": {
+        "q_he": "לפי ואן דר קולק, המטרה האמיתית של ריפוי היא השתקת התסמינים.",
+        "answer": false,
+        "explain_he": "המטרה היא להשיב את יכולת ההסתגלות, לא רק להשתיק תסמינים."
+      }
     },
     {
       "book_id": "b_body_keeps_the_score",
@@ -1008,7 +1312,13 @@
         "https://www.sparknotes.com/lit/the-body-keeps-the-score/summary-and-analysis/",
         "https://tarlowlab.com/2019/10/02/the-body-keeps-the-score-chapters-2-and-3/"
       ],
-      "image_query": "mri brain scan machine"
+      "image_query": "mri brain scan machine",
+      "hook_he": "הטראומה השתיקה את החלק שמדבר.",
+      "quiz": {
+        "q_he": "לפי ואן דר קולק, טראומה משתיקה את חצי הכדור השמאלי, האחראי על ניסוח מילולי.",
+        "answer": true,
+        "explain_he": "לכן ניצולי טראומה מתקשים לספר במילים את מה שקרה להם."
+      }
     },
     {
       "book_id": "b_body_keeps_the_score",
@@ -1028,7 +1338,13 @@
         "https://medium.com/@bookey.en/the-body-keeps-the-score-explained-a-speedy-overview-for-you-38e53fca4f70",
         "https://www.bookrags.com/studyguide-the-body-keeps-the-score-brain-mind-and-body-in-the-healing-of-trauma/chapanal005.html"
       ],
-      "image_query": "child running street"
+      "image_query": "child running street",
+      "hook_he": "הוא ראה את הפיגוע ולא נפגע נפשית. למה?",
+      "quiz": {
+        "q_he": "לפי ואן דר קולק, יכולת לפעול ולברוח בזמן אירוע מסוכן מפחיתה את הסיכוי לטראומה.",
+        "answer": true,
+        "explain_he": "גם סביבה תומכת אחרי האירוע היא גורם מגן מרכזי."
+      }
     },
     {
       "book_id": "b_emotional_intelligence",
@@ -1048,7 +1364,13 @@
         "https://www.simplypsychology.org/amygdala-hijack.html",
         "https://study.com/academy/lesson/emotional-intelligence-amygdala-hijacking.html"
       ],
-      "image_query": "fire alarm flashing light"
+      "image_query": "fire alarm flashing light",
+      "hook_he": "הרגשת כעס לפני שהבנת למה. זה לא תקלה.",
+      "quiz": {
+        "q_he": "לפי גולמן, המוח הרציונלי מעבד מידע מילישניות לפני המוח הרגשי.",
+        "answer": false,
+        "explain_he": "המוח הרגשי הוא שמעבד מידע לפניו, ולכן קורית 'חטיפת אמיגדלה'."
+      }
     },
     {
       "book_id": "b_emotional_intelligence",
@@ -1068,7 +1390,13 @@
         "https://readingraphics.com/book-summary-emotional-intelligence-daniel-goleman/",
         "https://parentotheca.com/2021/07/16/emotional-intelligence-daniel-goleman-summary/"
       ],
-      "image_query": "person looking mirror"
+      "image_query": "person looking mirror",
+      "hook_he": "להרגיש כעס זה קל. לשים לב שאתם כועסים זה הכישרון.",
+      "quiz": {
+        "q_he": "לפי גולמן, מודעות עצמית היא היסוד לשאר מרכיבי האינטליגנציה הרגשית.",
+        "answer": true,
+        "explain_he": "היא מאפשרת ויסות רגשי, אמפתיה וכישורים חברתיים."
+      }
     },
     {
       "book_id": "b_emotional_intelligence",
@@ -1088,7 +1416,13 @@
         "https://medium.com/@admin_64419/emotional-intelligence-why-it-fails-to-cause-success-9ae5aca30be6",
         "https://journals.ku.edu/amsj/article/download/4779/5991/12470"
       ],
-      "image_query": "marshmallow plate child"
+      "image_query": "marshmallow plate child",
+      "hook_he": "ממתק אחד עכשיו או שניים בעוד כמה דקות? זה ניבא את החיים.",
+      "quiz": {
+        "q_he": "לפי גולמן, דחיית סיפוק היא תכונה מולדת שאי אפשר ללמוד.",
+        "answer": false,
+        "explain_he": "גולמן טוען שזו מיומנות שניתנת ללמידה."
+      }
     },
     {
       "book_id": "b_predictably_irrational",
@@ -1108,7 +1442,13 @@
         "http://www.barelkarsan.com/2011/12/predictably-irrational-chapter-2.html",
         "https://alinadenisenko.wordpress.com/2014/09/28/the-fallacy-of-supply-and-demand-ch-2-25-53/"
       ],
-      "image_query": "auction gavel paddle"
+      "image_query": "auction gavel paddle",
+      "hook_he": "המחיר הראשון שראיתם משגע לכם את הראש לתמיד.",
+      "quiz": {
+        "q_he": "לפי אריאלי, מחיר ראשוני שרירותי משפיע באופן עקבי על ההחלטות הבאות.",
+        "answer": true,
+        "explain_he": "הוא מכנה זאת 'קוהרנטיות שרירותית', כמו בדוגמת הפנינים השחורות."
+      }
     },
     {
       "book_id": "b_predictably_irrational",
@@ -1128,7 +1468,13 @@
         "https://www.coursehero.com/lit/Predictably-Irrational/chapter-2-summary/",
         "https://medium.com/@ashkanentezari/summary-of-predictably-irrational-76a3a2964e"
       ],
-      "image_query": "free samples table"
+      "image_query": "free samples table",
+      "hook_he": "חינם הוא המחיר שהכי יקר לכם.",
+      "quiz": {
+        "q_he": "לפי אריאלי, כשמשהו 'חינמי' שיקול הערך האמיתי נשאר חשוב.",
+        "answer": false,
+        "explain_he": "שיקול הערך האמיתי כמעט נעלם כשמשהו חינמי."
+      }
     },
     {
       "book_id": "b_predictably_irrational",
@@ -1148,7 +1494,13 @@
         "https://the7circles.uk/predictably-irrational-2-social-norms-arousal-procrastination-and-ownership/",
         "https://www.studocu.com/en-us/document/saddleback-college/principles-micro/predictably-irrational-chapter-4-notes/9111808"
       ],
-      "image_query": "neighbor helping moving boxes"
+      "image_query": "neighbor helping moving boxes",
+      "hook_he": "תשלמו קצת ותקבלו פחות.",
+      "quiz": {
+        "q_he": "לפי אריאלי, הכנסת תשלום קטן ליחסי טובה חברתית עלולה להרוס את הרצון הטוב.",
+        "answer": true,
+        "explain_he": "עורכי דין סירבו לתעריף מוזל אך הסכימו לעזור בהתנדבות מלאה."
+      }
     }
   ]
 }

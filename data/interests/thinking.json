@@ -294,6 +294,25 @@
       "why_he": "הפכה את שולחן הפוקר למעבדה לקבלת החלטות תחת אי-ודאות, ומלמדת מנהלים ומשקיעים לחשוב בהימורים",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "2TIlySyYqxs",
+          "title": "Annie Duke: How to Make Better Decisions (and Avoid Regret)",
+          "source_url": "https://www.youtube.com/shorts/2TIlySyYqxs",
+          "about_he": "אני דיוק מסבירה איך לקבל החלטות טובות יותר ולהימנע מחרטה.",
+          "worth_he": "למי שמקבל החלטה חשובה ומפחד לטעות."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "x5xm4WrGsyk",
+          "title": "Life Is More Like Poker Than Chess #shorts",
+          "source_url": "https://www.youtube.com/shorts/x5xm4WrGsyk",
+          "about_he": "אני דיוק מסבירה למה החיים דומים יותר לפוקר מאשר לשחמט.",
+          "bottom_line_he": "בשחמט יש לך מידע מלא; בחיים, כמו בפוקר, אתה תמיד מחליט עם מידע חלקי ומזל מעורב.",
+          "worth_he": "למי שמוכן להפסיק להעניש את עצמו על כל החלטה שלא הצליחה."
+        },
+        {
           "youtube_id": "uYNsSeYjkp4",
           "title": "Thinking in Bets | Annie Duke | Talks at Google",
           "source_url": "https://www.youtube.com/watch?v=uYNsSeYjkp4",
@@ -336,6 +355,25 @@
       "why_he": "מחבר סדרת 'אינצ'רטו' שהכניסה לשיח את הברבור השחור, האנטי-שבירות ו'עור במשחק'",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "BzeBoqRtlko",
+          "title": "Nassim Taleb's Barbell Strategy: Why the Middle Destroys Your Money",
+          "source_url": "https://www.youtube.com/shorts/BzeBoqRtlko",
+          "about_he": "נאסים טאלב מציג את \"אסטרטגיית המקל\" - למה האמצע הוא המקום הכי מסוכן להשקיע בו.",
+          "bottom_line_he": "עדיף לשלב קיצוניות של ביטחון מוחלט וסיכון קטן ומבוקר, במקום לשבת ב\"אמצע\" המסוכן.",
+          "worth_he": "למי שבונה תיק השקעות ורוצה להגן מפני אירועים קיצוניים."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "wrfqLfPNUGo",
+          "title": "Why Damage Makes You Stronger: Nassim Taleb's Hormesis Explained",
+          "source_url": "https://www.youtube.com/shorts/wrfqLfPNUGo",
+          "about_he": "נאסים טאלב מסביר את הרעיון של \"הורמזיס\" - איך נזק מבוקר דווקא מחזק אותך.",
+          "worth_he": "למי שרוצה להבין את העיקרון שמאחורי \"אנטי-שביר\"."
+        },
+        {
           "youtube_id": "mkVgnP1chLU",
           "title": "Nassim Taleb: How to Be Antifragile in a Fragile World | Nassim Nicholas Taleb LATEST INTERVIEW 2025",
           "source_url": "https://www.youtube.com/watch?v=mkVgnP1chLU",
@@ -346,12 +384,6 @@
           "title": "[THE DIGITAL FACTORY] Nassim Nicholas Taleb on Antifragile",
           "source_url": "https://www.youtube.com/watch?v=g2LYTUEOn20",
           "blurb_he": "טאלב דן בתכונות של מערכות שמסוגלות להתמודד עם אי-סדר ולהרוויח ממנו"
-        },
-        {
-          "youtube_id": "YgHQZH_49cI",
-          "title": "How the Social Fabric Works: A Conversation With Nassim Nicholas Taleb",
-          "source_url": "https://www.youtube.com/watch?v=YgHQZH_49cI",
-          "blurb_he": "שיחה עם טאלב על איך הרקמה החברתית פועלת בעולם של אי-ודאות וברבורים שחורים"
         }
       ]
     },
@@ -362,6 +394,24 @@
       "role_he": "כלכלן, חתן פרס נובל לכלכלה 2017, אוניברסיטת שיקגו",
       "why_he": "נחשב לאבי הכלכלה ההתנהגותית ומי שהביא את רעיון ה'דחיפה' לממשלות ולחברות",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "P17wEV-Hh9w",
+          "title": "Richard Thaler — The Nobel Idea That Changed Economics (2017) #Shorts",
+          "source_url": "https://www.youtube.com/shorts/P17wEV-Hh9w",
+          "about_he": "ריצ'רד ת'יילר על הרעיון שזיכה אותו בפרס נובל: תורת ה\"דחיפה\" (Nudge).",
+          "worth_he": "למי שרוצה להבין איך שינויים קטנים בסביבה משפיעים על החלטות שלנו."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "oMSykkWgMsQ",
+          "title": "The Urinal Fly Helped an Economist Win a Nobel Prize",
+          "source_url": "https://www.youtube.com/shorts/oMSykkWgMsQ",
+          "about_he": "הסיפור על איך ציור זבוב על משתנה עזר לכלכלן לזכות בפרס נובל.",
+          "worth_he": "למי שאוהב דוגמה קטנה וקולעת לכוחן של \"דחיפות\" עדינות."
+        },
         {
           "youtube_id": "UKEWv35kVMw",
           "title": "Richard Thaler | Nudge | Talks at Google",
@@ -384,6 +434,24 @@
       "why_he": "החוקר הישראלי-אמריקאי שהפך את הכלכלה ההתנהגותית לפופולרית באמצעות ניסויים יצירתיים",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "_6PwWhJ8DR8",
+          "title": "Is anyone really rational?",
+          "source_url": "https://www.youtube.com/shorts/_6PwWhJ8DR8",
+          "about_he": "דן אריאלי שואל אם מישהו באמת רציונלי.",
+          "worth_he": "למי שחושב שהוא תמיד מקבל החלטות הגיוניות."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "V4PqIeqNVws",
+          "title": "Why We Misjudge Money with Dan Ariely",
+          "source_url": "https://www.youtube.com/shorts/V4PqIeqNVws",
+          "about_he": "דן אריאלי מסביר למה אנחנו טועים בשיפוט שווי של כסף.",
+          "worth_he": "למי שמתלבט בהחלטות כספיות יומיומיות."
+        },
+        {
           "youtube_id": "9X68dm92HVI",
           "title": "Are we in control of our decisions? | Dan Ariely",
           "source_url": "https://www.youtube.com/watch?v=9X68dm92HVI",
@@ -404,6 +472,16 @@
       "role_he": "סופרת, מנחת ה-podcast Rationally Speaking, ממייסדות מרכז לרציונליות יישומית",
       "why_he": "טבעה את ההבחנה בין 'תודעת החייל' ל'תודעת הסייר' והפכה את הרציונליות לנגישה ואנושית",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "7JfCzzjCfUs",
+          "title": "The 'Sunk Cost Fallacy' with Julia Galef. #shorts",
+          "source_url": "https://www.youtube.com/shorts/7JfCzzjCfUs",
+          "about_he": "ג'וליה גלף מסבירה את \"כשל העלויות השקועות\" - למה קשה לנו לוותר על משהו שכבר השקענו בו.",
+          "bottom_line_he": "ההשקעה שכבר בוצעה לא אמורה להשפיע על ההחלטה אם להמשיך הלאה, אבל אנחנו תמיד נותנים לה להשפיע.",
+          "worth_he": "למי שממשיך בפרויקט כושל רק כי כבר השקיע בו הרבה."
+        },
         {
           "youtube_id": "3MYEtQ5Zdn8",
           "title": "Why \"scout mindset\" is crucial to good judgment | Julia Galef | TEDxPSU",
@@ -432,6 +510,25 @@
       "why_he": "ההיסטוריון הישראלי שהפך לאחד הקולות המשפיעים בעולם על העבר והעתיד של המין האנושי",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "-D2i2zY8vw8",
+          "title": "Sapiens by Yuval Noah Harari - 1 Minute Summary #sapiens #homosapien #book #booksummary #shorts",
+          "source_url": "https://www.youtube.com/shorts/-D2i2zY8vw8",
+          "about_he": "סיכום של דקה אחת לספר \"קיצור תולדות האנושות\" מאת יובל נח הררי.",
+          "worth_he": "למי שלא קרא את הספר ורוצה את התמצית במהירות."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "6-x13VM_1Ww",
+          "title": "Yuval Noah Harari: AI is a knife that can decide by itself whether to cut salad or to commit murder.",
+          "source_url": "https://www.youtube.com/shorts/6-x13VM_1Ww",
+          "about_he": "יובל נח הררי משווה בינה מלאכותית לסכין שיכולה להחליט בעצמה אם לחתוך סלט או לרצוח.",
+          "bottom_line_he": "בניגוד לכלים קודמים, בינה מלאכותית יכולה לקבל החלטות בעצמה בלי שאדם יכוון אותה בכל רגע.",
+          "worth_he": "למי שרוצה לחשוב מחדש על הסיכון שבבינה מלאכותית."
+        },
+        {
           "youtube_id": "LWiM-LuRe6w",
           "title": "AI and the future of humanity | Yuval Noah Harari at the Frontiers Forum",
           "source_url": "https://www.youtube.com/watch?v=LWiM-LuRe6w",
@@ -452,6 +549,24 @@
       "role_he": "ביולוג אבולוציוני, פרופסור אמריטוס באוקספורד",
       "why_he": "מחבר 'הגן האנוכי', אחד מספרי המדע המשפיעים בכל הזמנים, ומי שטבע את המונח 'מם'",
       "videos": [
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "FEQCJ1xQbfU",
+          "title": "The Selfish Gene by Richard Dawkins - 1 Minute Summary #1Min1Book #BookSummary #TheSelfishGene",
+          "source_url": "https://www.youtube.com/shorts/FEQCJ1xQbfU",
+          "about_he": "סיכום של דקה אחת לספר \"הגן האנוכי\" מאת ריצ'רד דוקינס.",
+          "worth_he": "למי שלא קרא את הספר ורוצה את התמצית."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "KY0RYbXL114",
+          "title": "Richard Dawkins Tells Joe Rogan a Shrew Became Human in 100M Years 🤯",
+          "source_url": "https://www.youtube.com/shorts/KY0RYbXL114",
+          "about_he": "ריצ'רד דוקינס מספר לג'ו רוגן איך חדפון הפך לאדם תוך 100 מיליון שנה.",
+          "worth_he": "למי שרוצה לתפוס את קנה המידה העצום של האבולוציה."
+        },
         {
           "youtube_id": "KZEsqLAER0Q",
           "title": "Revolutionising Science: The Selfish Gene - Richard Dawkins & Derren Brown | Intelligence Squared",
@@ -474,6 +589,24 @@
       "why_he": "פילוסוף המדע שטוען שהסברים טובים הם מקור כל ההתקדמות ושאין גבול לידע האנושי",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "tjl6kgsUJAA",
+          "title": "David Deutsch's 'Beginning of Infinity': A Must-Read? #shorts",
+          "source_url": "https://www.youtube.com/shorts/tjl6kgsUJAA",
+          "about_he": "שאלה אם הספר \"ראשית האינסוף\" מאת דיוויד דויטש שווה קריאה.",
+          "worth_he": "למי ששוקל לקרוא ספר פילוסופיה מדעית מאתגר."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "AlD8qDRgl5E",
+          "title": "David Deutsch: the laws of physics link all possible intelligences.",
+          "source_url": "https://www.youtube.com/shorts/AlD8qDRgl5E",
+          "about_he": "דיוויד דויטש על הרעיון שחוקי הפיזיקה מקשרים בין כל סוגי האינטליגנציה האפשריים.",
+          "worth_he": "למי שמתעניין בפילוסופיה של מדע ובינה מלאכותית."
+        },
+        {
           "youtube_id": "IVA2bK9qjzE",
           "title": "The beginning of infinity | David Deutsch | Strange Loop | Ep 3",
           "source_url": "https://www.youtube.com/watch?v=IVA2bK9qjzE",
@@ -495,6 +628,24 @@
       "why_he": "מרצה אגדי שסדרת ההרצאות שלו בסטנפורד על ביולוגיה של התנהגות נצפתה על ידי מיליונים",
       "videos": [
         {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "q1N3Sl65kwY",
+          "title": "Behave by Robert Sapolsky",
+          "source_url": "https://www.youtube.com/shorts/q1N3Sl65kwY",
+          "about_he": "הצגת הספר \"להתנהג\" מאת רוברט סאפולסקי, על הביולוגיה שמאחורי ההתנהגות האנושית.",
+          "worth_he": "למי שרוצה להבין למה אנשים מתנהגים כפי שהם מתנהגים, מנקודת מבט ביולוגית."
+        },
+        {
+          "format": "short",
+          "duration_min": 1,
+          "youtube_id": "Sipgx7-IENE",
+          "title": "Robert Sapolsky: What Baboons Can Teach Us About Longevity",
+          "source_url": "https://www.youtube.com/shorts/Sipgx7-IENE",
+          "about_he": "רוברט סאפולסקי על מה שבבונים יכולים ללמד אותנו על אריכות ימים.",
+          "worth_he": "למי שמתעניין בקשר בין סטרס חברתי לבריאות."
+        },
+        {
           "youtube_id": "pcPZ0Z0bO1o",
           "title": "Mindscape 134 | Robert Sapolsky on Why We Behave the Way We Do",
           "source_url": "https://www.youtube.com/watch?v=pcPZ0Z0bO1o",
@@ -505,12 +656,6 @@
           "title": "2. Human Behavioral Biology: Evolution of Behavior 1 by Robert Sapolsky",
           "source_url": "https://www.youtube.com/watch?v=5izfiuLvRpk",
           "blurb_he": "הרצאה מסדרת הקורס של ספולסקי בסטנפורד על האבולוציה של ההתנהגות"
-        },
-        {
-          "youtube_id": "jfbhx8Odb50",
-          "title": "Free will is scientifically impossible | Robert Sapolsky, Paul Bloom, and Lucy Allais",
-          "source_url": "https://www.youtube.com/watch?v=jfbhx8Odb50",
-          "blurb_he": "פאנל עם ספולסקי על הטענה המדעית שלו שרצון חופשי הוא בלתי אפשרי"
         }
       ]
     }
@@ -666,7 +811,20 @@
         "https://readingraphics.com/book-summary-thinking-in-bets/",
         "https://evansamek.substack.com/p/thinking-in-bets-by-annie-duke"
       ],
-      "image_query": "poker table chips"
+      "image_query": "poker table chips",
+      "hook_he": "החלטה מצוינת יכולה להפסיד. וגרועה יכולה לזכות.",
+      "quiz": {
+        "q_he": "לפי דיוק, תוצאה טובה מוכיחה שההחלטה הייתה טובה.",
+        "answer": false,
+        "explain_he": "תוצאה טובה אינה מוכיחה שההחלטה הייתה טובה, ולהפך."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "x5xm4WrGsyk",
+        "title": "Life Is More Like Poker Than Chess #shorts",
+        "source_url": "https://www.youtube.com/shorts/x5xm4WrGsyk",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_superforecasting",
@@ -686,7 +844,13 @@
         "https://www.theinvestorspodcast.com/billionaire-book-club-executive-summary/executive-summary-superforecasting/",
         "http://faculty.bard.edu/hhaggard/teaching/sci127Sp20/notes/TetlockGardnerSuperforecasting1.pdf"
       ],
-      "image_query": "weather forecaster map"
+      "image_query": "weather forecaster map",
+      "hook_he": "למה המומחים חוזים גרוע יותר ממטבע? לא כולם.",
+      "quiz": {
+        "q_he": "לפי טטלוק, יש אנשים שחוזים טוב באופן עקבי, וההבדל הוא בשיטת החשיבה.",
+        "answer": true,
+        "explain_he": "הוא מציג שאפשר ללמוד את המיומנות הזו, ולא מדובר רק בידע."
+      }
     },
     {
       "book_id": "b_the_black_swan",
@@ -706,7 +870,20 @@
         "https://www.cxoadvisory.com/big-ideas/the-black-swan-the-impact-of-the-highly-improbable-chapter-by-chapter-review/",
         "https://auresnotes.com/summary-the-black-swan-nassim-taleb/"
       ],
-      "image_query": "rearview mirror road"
+      "image_query": "rearview mirror road",
+      "hook_he": "ההיסטוריה ברורה רק כשמסתכלים אחורה.",
+      "quiz": {
+        "q_he": "לפי טאלב, עיוות בדיעבד גורם להיסטוריה להיראות מסודרת רק כשמסתכלים אחורה.",
+        "answer": true,
+        "explain_he": "זה אחד משלושת רכיבי 'שלישיית האטימות'."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "fKT2LxWAZNI",
+        "title": "The Black Swan by Nassim Nicholas Taleb #booksummary #motivation #books",
+        "source_url": "https://www.youtube.com/shorts/fKT2LxWAZNI",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_sapiens",
@@ -727,7 +904,20 @@
         "https://saurabhdashora.com/sapiens-chapter-1-summary-analysis/",
         "https://medium.com/reading-collaboration/1-an-animal-of-no-significance-1fe20a0a8f17"
       ],
-      "image_query": "prehistoric human skull"
+      "image_query": "prehistoric human skull",
+      "hook_he": "חיינו כאחד מכמה מיני אדם. והיינו לא משמעותיים.",
+      "quiz": {
+        "q_he": "לפי הררי, במשך רוב ההיסטוריה חי רק הומו סאפיינס אחד על כדור הארץ.",
+        "answer": false,
+        "explain_he": "לפחות שישה מיני אדם חיו בו-זמנית."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "WVnGiTcirvk",
+        "title": "Sapiens Explained: The Story of Humanity That Will Change How You See the World",
+        "source_url": "https://www.youtube.com/shorts/WVnGiTcirvk",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_sapiens",
@@ -747,7 +937,13 @@
         "https://www.litcharts.com/lit/sapiens/chapter-2-the-tree-of-knowledge",
         "https://saurabhdashora.com/sapiens-chapter-2-summary-analysis/"
       ],
-      "image_query": "ancient manuscript scroll"
+      "image_query": "ancient manuscript scroll",
+      "hook_he": "סיפור אחד משותף מחבר מיליוני זרים.",
+      "quiz": {
+        "q_he": "לפי הררי, שימפנזים משתפים פעולה בקבוצות גדולות של זרים.",
+        "answer": false,
+        "explain_he": "שימפנזים משתפים פעולה רק בקבוצות קטנות של מוכרים."
+      }
     },
     {
       "book_id": "b_sapiens",
@@ -767,7 +963,13 @@
         "https://www.litcharts.com/lit/sapiens/chapter-3-a-day-in-the-life-of-adam-and-eve",
         "https://saurabhdashora.com/sapiens-chapter-3-summary-analysis/"
       ],
-      "image_query": "forager basket berries"
+      "image_query": "forager basket berries",
+      "hook_he": "לא יצאנו לציד כל יום. ליקטנו.",
+      "quiz": {
+        "q_he": "לפי הררי, רוב התזונה של ציידים-לקטים הגיעה מציד גדול.",
+        "answer": false,
+        "explain_he": "רוב התזונה הגיעה מליקוט, כמו פירות יער ושורשים."
+      }
     },
     {
       "book_id": "b_sapiens",
@@ -787,7 +989,13 @@
         "https://www.litcharts.com/lit/sapiens/chapter-4-the-flood",
         "https://saurabhdashora.com/sapiens-chapter-4-summary-the-flood/"
       ],
-      "image_query": "mammoth skeleton museum"
+      "image_query": "mammoth skeleton museum",
+      "hook_he": "האשם הוא לא מזג האוויר. הוא אנחנו.",
+      "quiz": {
+        "q_he": "לפי הררי, תזמון ההכחדות באוסטרליה תואם את הגעת הספיינס ולא את שינויי האקלים.",
+        "answer": true,
+        "explain_he": "גם חיות ים כמעט ולא נכחדו, וזו ראיה נגד הסבר אקלימי."
+      }
     },
     {
       "book_id": "b_selfish_gene",
@@ -807,7 +1015,20 @@
         "https://www.supersummary.com/the-selfish-gene/chapters-1-3/",
         "https://www.bookrags.com/studyguide-the-selfish-gene/chapanal001.html"
       ],
-      "image_query": "ant colony close-up"
+      "image_query": "ant colony close-up",
+      "hook_he": "אנחנו רק כלים של גנים. ואין בזה פסק מוסרי.",
+      "quiz": {
+        "q_he": "לפי דוקינס, יחידת הברירה הטבעית היא הפרט.",
+        "answer": false,
+        "explain_he": "יחידת הברירה היא הגן, לא הפרט ולא הקבוצה."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "Xm2yUdA4rjE",
+        "title": "Richard Dawkins on The Selfish Gene #shorts #richarddawkins #philosophy",
+        "source_url": "https://www.youtube.com/shorts/Xm2yUdA4rjE",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_factfulness",
@@ -827,7 +1048,20 @@
         "https://marklooi.medium.com/summary-and-commentary-on-roslings-factfulness-8aa52621d96f",
         "https://readingraphics.com/book-summary-factfulness/"
       ],
-      "image_query": "world map two halves"
+      "image_query": "world map two halves",
+      "hook_he": "העולם לא מחולק לעשירים ועניים. רוב האנשים באמצע.",
+      "quiz": {
+        "q_he": "לפי רוסלינג, רוב האנשים בעולם שייכים למעמד ביניים הולך וגדל.",
+        "answer": true,
+        "explain_he": "הם לא עשירים מאוד ולא עניים מאוד, ולכן חשיבה בינארית מעוותת את התמונה."
+      },
+      "media": {
+        "format": "short",
+        "youtube_id": "1WsezMXeJkg",
+        "title": "FACTFULNESS de HANS ROSLING",
+        "source_url": "https://www.youtube.com/shorts/1WsezMXeJkg",
+        "duration_min": 1
+      }
     },
     {
       "book_id": "b_thinking_in_bets",
@@ -847,7 +1081,13 @@
         "https://journals.cambridgemedia.com.au/jhtam/volume-5-number-1/Thinking-in%20bets-making-smarter-decisions-when-you-don%E2%80%99t-have-all-the-facts-by-Annie-Duke",
         "https://readingraphics.com/book-summary-thinking-in-bets/"
       ],
-      "image_query": "betting chips dice"
+      "image_query": "betting chips dice",
+      "hook_he": "תגידו '70% בטוח'. זה משנה הכול.",
+      "quiz": {
+        "q_he": "לפי דיוק, ניסוח החלטה כהימור מאפשר להימנע מהערכת הסתברויות.",
+        "answer": false,
+        "explain_he": "הוא מכריח הערכה כנה של הסתברויות והשלכות."
+      }
     },
     {
       "book_id": "b_thinking_in_bets",
@@ -867,7 +1107,13 @@
         "https://www.shortform.com/summary/thinking-in-bets-summary-annie-duke",
         "https://grahammann.net/book-notes/thinking-in-bets-annie-duke"
       ],
-      "image_query": "magnifying glass evidence"
+      "image_query": "magnifying glass evidence",
+      "hook_he": "עשרים שנה ניסיון, או שנה אחת עשרים פעם?",
+      "quiz": {
+        "q_he": "לפי דיוק, מומחיות אמיתית דורשת רפלקציה פעילה על הניסיון ולא רק צבירת שנים.",
+        "answer": true,
+        "explain_he": "מי שרק צבר שנים לא הפך את הניסיון למומחיות."
+      }
     },
     {
       "book_id": "b_thinking_in_bets",
@@ -887,7 +1133,13 @@
         "https://trunin.com/en/2022/03/thinking-in-bets-04-the-buddy-system/",
         "https://ericsandroni.com/thinking-in-bets-summary/"
       ],
-      "image_query": "friends talking coffee table"
+      "image_query": "friends talking coffee table",
+      "hook_he": "חברים שמסכימים איתכם אינם עושים לכם טובה.",
+      "quiz": {
+        "q_he": "לפי דיוק, מטרת קבוצת ה'חברים' היא נוחות והסכמה.",
+        "answer": false,
+        "explain_he": "מטרתה דיוק ואחריותיות."
+      }
     },
     {
       "book_id": "b_superforecasting",
@@ -907,7 +1159,13 @@
         "http://faculty.bard.edu/hhaggard/teaching/sci127Sp20/notes/TetlockGardnerSuperforecasting1.pdf",
         "https://lifeitself.org/blog/notes-on-tetlock-and-gardners-superforecasting"
       ],
-      "image_query": "fortune teller crystal ball"
+      "image_query": "fortune teller crystal ball",
+      "hook_he": "המומחה בטוח ב-90%. וטועה לגמרי.",
+      "quiz": {
+        "q_he": "לפי טטלוק, אנשים, כולל מומחים, מעריכים בחסר את יכולת החיזוי שלהם.",
+        "answer": false,
+        "explain_he": "הם מעריכים יתר על המידה את יכולת החיזוי שלהם."
+      }
     },
     {
       "book_id": "b_superforecasting",
@@ -927,7 +1185,13 @@
         "https://rufuspollock.com/post/tetlock-gardner-2015-superforecasting-the-art-and-science-of-prediction/",
         "https://jamesstuber.com/super-forecasting/"
       ],
-      "image_query": "scoreboard stadium numbers"
+      "image_query": "scoreboard stadium numbers",
+      "hook_he": "אם לא רושמים תחזית, אי אפשר לדעת אם צדקתם.",
+      "quiz": {
+        "q_he": "לפי טטלוק, כיול הוא ההתאמה בין רמת הביטחון שלכם לשיעור ההצלחה בפועל.",
+        "answer": true,
+        "explain_he": "שמירת תוצאות שיטתית היא הדרך להתגבר על אשליית הידע."
+      }
     },
     {
       "book_id": "b_superforecasting",
@@ -947,7 +1211,13 @@
         "https://www.shortform.com/summary/superforecasting-summary-philip-e-tetlock",
         "https://jaknguyen.medium.com/superforecasting-the-art-and-science-of-prediction-summary-7d2bb0eea2e1"
       ],
-      "image_query": "notebook journal writing"
+      "image_query": "notebook journal writing",
+      "hook_he": "מה מנבא טוב פי שלושה מאינטליגנציה? עדכון.",
+      "quiz": {
+        "q_he": "לפי טטלוק, 'קיפודים' עם רעיון גדול אחד מנבאים טוב יותר משועלים.",
+        "answer": false,
+        "explain_he": "שועלים שיודעים הרבה דברים קטנים מנבאים טוב יותר."
+      }
     },
     {
       "book_id": "b_the_black_swan",
@@ -967,7 +1237,13 @@
         "https://readingraphics.com/book-summary-the-black-swan/",
         "https://www.slideshare.net/slideshow/taleb-the-black-swan/255189763"
       ],
-      "image_query": "stack of rejected letters"
+      "image_query": "stack of rejected letters",
+      "hook_he": "נדחה שוב ושוב. ואז כולם 'ידעו'.",
+      "quiz": {
+        "q_he": "לפי טאלב, אחרי שאירוע נדיר קורה אנחנו בונים לו הסבר שנשמע כמעט הכרחי.",
+        "answer": true,
+        "explain_he": "ההסבר בדיעבד מסתיר עד כמה האירוע היה בלתי צפוי."
+      }
     },
     {
       "book_id": "b_the_black_swan",
@@ -987,7 +1263,13 @@
         "https://www.theinvestorspodcast.com/billionaire-book-club-executive-summary/the-black-swan/",
         "https://boolefund.com/the-black-swan/"
       ],
-      "image_query": "stock exchange trading floor"
+      "image_query": "stock exchange trading floor",
+      "hook_he": "במקצוע הלא נכון אי אפשר להרוויח הרבה פתאום.",
+      "quiz": {
+        "q_he": "לפי טאלב, במקצוע לא-מדרגי ההכנסה גדלה בלי קשר לשעות העבודה.",
+        "answer": false,
+        "explain_he": "במקצוע לא-מדרגי ההכנסה קשורה ישירות לשעות עבודה."
+      }
     },
     {
       "book_id": "b_the_black_swan",
@@ -1007,7 +1289,13 @@
         "https://www.shortform.com/summary/the-black-swan-summary-nassim-nicholas-taleb",
         "https://auresnotes.com/summary-the-black-swan-nassim-taleb/"
       ],
-      "image_query": "turkey being fed farm"
+      "image_query": "turkey being fed farm",
+      "hook_he": "אלף ימים של אוכל. והיום ה-1,001.",
+      "quiz": {
+        "q_he": "לפי טאלב, תחושת הביטחון הגבוהה ביותר מגיעה לרוב ממש לפני אסון.",
+        "answer": true,
+        "explain_he": "ניסיון עבר אינו ערובה לביטחון עתידי, כמו אצל התרנגול."
+      }
     },
     {
       "book_id": "b_selfish_gene",
@@ -1027,7 +1315,13 @@
         "https://www.litcharts.com/lit/the-selfish-gene/chapter-2-the-replicators",
         "https://sites.nd.edu/carmen-alvarez/general-summary/chapter-2/"
       ],
-      "image_query": "test tube chemistry lab"
+      "image_query": "test tube chemistry lab",
+      "hook_he": "מולקולה אחת העתיקה את עצמה. וזה הכול.",
+      "quiz": {
+        "q_he": "לפי דוקינס, שגיאות שכפול יצרו משכפלים מתחרים, שהם התנאי להתרחשות אבולוציה.",
+        "answer": true,
+        "explain_he": "עותקים לא מדויקים הם הבסיס לאבולוציה."
+      }
     },
     {
       "book_id": "b_selfish_gene",
@@ -1047,7 +1341,13 @@
         "https://www.litcharts.com/lit/the-selfish-gene/chapter-3-immortal-coils",
         "http://theselfishgeneareading.blogspot.com/2009/09/chapter-3.html"
       ],
-      "image_query": "dna double helix strand"
+      "image_query": "dna double helix strand",
+      "hook_he": "אתם זמניים. הגנים שלכם כמעט נצחיים.",
+      "quiz": {
+        "q_he": "לפי דוקינס, האלמוות של הגן הוא בשרידות פיזית של המולקולה עצמה.",
+        "answer": false,
+        "explain_he": "האלמוות הוא באמצעות עותקים חוזרים ונשנים ולא שרידות המולקולה."
+      }
     },
     {
       "book_id": "b_selfish_gene",
@@ -1067,7 +1367,13 @@
         "https://www.litcharts.com/lit/the-selfish-gene/chapter-4-the-gene-machine",
         "https://medium.com/@ahilyatrivedi_30233/the-selfish-gene-1127dd217d75"
       ],
-      "image_query": "chess clock timer"
+      "image_query": "chess clock timer",
+      "hook_he": "גנים פועלים לאט. למוח נתנו מהירות.",
+      "quiz": {
+        "q_he": "לפי דוקינס, מוח וזיכרון התפתחו כדי לאפשר תנועה מתואמת ומהירה.",
+        "answer": true,
+        "explain_he": "הם כלי הישרדות מרכזי, כמו ריצה מפני טורפים."
+      }
     },
     {
       "book_id": "b_factfulness",
@@ -1087,7 +1393,13 @@
         "https://mindblog.dericbownds.net/2019/04/factfulness-roslings-instinctual-mental.html",
         "https://www.shortform.com/summary/factfulness-summary-hans-rosling"
       ],
-      "image_query": "newspaper headlines stack"
+      "image_query": "newspaper headlines stack",
+      "hook_he": "העולם משתפר. אבל איש לא יספר לכם.",
+      "quiz": {
+        "q_he": "לפי רוסלינג, שיפור הדרגתי נחשב לחדשות ולכן מדווח בהרחבה.",
+        "answer": false,
+        "explain_he": "שיפור הדרגתי כמעט לעולם אינו נחשב 'חדשות', ולכן אינו מדווח."
+      }
     },
     {
       "book_id": "b_factfulness",
@@ -1107,7 +1419,13 @@
         "https://mindblog.dericbownds.net/2019/04/factfulness-roslings-instinctual-mental.html",
         "https://professornerdster.com/synopsis-of-factfulness/"
       ],
-      "image_query": "graph chart arrow up"
+      "image_query": "graph chart arrow up",
+      "hook_he": "קו עולה לא יעלה לנצח.",
+      "quiz": {
+        "q_he": "לפי רוסלינג, רוב המגמות האמיתיות הן קווים ישרים.",
+        "answer": false,
+        "explain_he": "רובן עקומות, כמו עקומות S, גבשושיות או מדרונות."
+      }
     },
     {
       "book_id": "b_factfulness",
@@ -1127,7 +1445,13 @@
         "https://www.supersummary.com/factfulness/chapters-4-5/",
         "https://mindblog.dericbownds.net/2019/04/factfulness-roslings-instinctual-mental_24.html"
       ],
-      "image_query": "shark fin ocean"
+      "image_query": "shark fin ocean",
+      "hook_he": "הפחד בוחר מה תשמעו. ואז מה תאמינו.",
+      "quiz": {
+        "q_he": "לפי רוסלינג, התקשורת מסקרת אסונות נדירים בהרחבה ופחות את גורמי המוות הנפוצים.",
+        "answer": true,
+        "explain_he": "מה ששומעים עליו נבחר כי הוא מפחיד, לא כי הוא נפוץ."
+      }
     }
   ]
 }

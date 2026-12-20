@@ -1,5 +1,5 @@
 name: Publish site
-# GitHub Pages serves the gh-pages branch. This mirrors main into it on every push.
+# GitHub Pages serves the gh-pages branch. This stamps the build id and mirrors main into it on every push.
 on:
   push:
     branches: [main]
@@ -14,8 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Push main to gh-pages
+      - name: Stamp build id and push to gh-pages
         run: |
+          sed -i "s/__BUILD__/${GITHUB_SHA}/" index.html
+          echo "{\"v\":\"${GITHUB_SHA}\"}" > version.json
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Publish ${GITHUB_SHA}"
           git push --force origin HEAD:gh-pages

@@ -965,7 +965,27 @@
     const wide = h > w * 1.25 && w > 560;
     $('#app').style.zoom = wide ? String(Math.min(w / 430, 3.2)) : '';
   }
+  // Self-update: an installed app stays alive in the background and would otherwise keep an old copy.
+  // The publish workflow stamps BUILD and writes version.json; when they differ, refresh once.
+  const BUILD = '__BUILD__';
+  let lastCheck = 0;
+  async function checkUpdate() {
+    if (BUILD.indexOf('__') === 0 || Date.now() - lastCheck < 120000) return;
+    lastCheck = Date.now();
+    try {
+      const r = await fetch('version.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) return;
+      const v = (await r.json()).v;
+      let done = ''; try { done = sessionStorage.getItem('lapid.updated') || ''; } catch (e) {}
+      if (!v || v === BUILD || done === v) return;
+      try { sessionStorage.setItem('lapid.updated', v); } catch (e) {}
+      try { await fetch(location.pathname, { cache: 'reload' }); } catch (e) {}
+      location.reload();
+    } catch (e) { /* offline or no version file: keep running */ }
+  }
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) checkUpdate(); });
   async function boot() {
+    checkUpdate();
     fitViewport();
     window.addEventListener('resize', fitViewport);
     applyTheme();

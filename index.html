@@ -8,7 +8,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#f7f6f2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;700;900&family=Heebo:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800;900&family=Heebo:wght@300;400;500;700&display=swap">
 <style>
   :root {
     --bg: #15120e;
@@ -217,7 +217,7 @@
   .bookline .a { color: var(--muted); font-size: 13px; direction: ltr; text-align: left; }
   /* short explainer clip inside an idea card */
   .c-chapter .clip { position: relative; margin: 14px 0 4px; border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 9; max-width: 100%; background: #0c0b09; display: grid; place-items: center; }
-  .c-chapter .clip.vertical { aspect-ratio: 9 / 12; max-height: 44vh; margin-inline: auto; }
+  .c-chapter .clip.vertical { aspect-ratio: 9 / 13; width: min(230px, 62%); margin-inline: auto; }
   .c-chapter .clip img, .c-chapter .clip iframe { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
   .c-chapter .clip .play { width: 52px; height: 52px; }
   .c-chapter .clip .play svg { width: 22px; height: 22px; }
@@ -378,6 +378,88 @@
   .loading { display: grid; place-items: center; height: 100%; color: var(--muted); }
 
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+  /* ===== Look A: full colour, Rubik, one action bar ===== */
+  :root { --font-display: "Rubik", "Heebo", Arial, sans-serif; }
+  .brand h1 { font-weight: 900; }
+  .card { --c: #B3124F; --deep: color-mix(in srgb, var(--c) 52%, #000); --tintbg: color-mix(in srgb, var(--c) 15%, #fff); border-radius: 26px; transition: background-color .35s ease, color .35s ease; }
+  .card[data-tone="field"] { background: var(--c); }
+  .card[data-tone="deep"] { background: var(--deep); }
+  .card[data-tone="field"], .card[data-tone="deep"] { color: #fff; --ink: #fff; --ink-2: rgba(255,255,255,.92); --muted: rgba(255,255,255,.82); --line: rgba(255,255,255,.28); --surface-2: rgba(255,255,255,.14); --tint: rgba(255,255,255,.14); --tint-2: rgba(255,255,255,.55); --tint-ink: #fff; --amber: #FFD9A0; --amber-ink: #14161A; }
+  .card[data-tone="dark"] { background: #0E0F12; color: #fff; --ink: #fff; --ink-2: #D9DCE3; --muted: #B9BEC8; --line: #2B2E35; --surface-2: #1B1D22; --tint: #1B1D22; --tint-2: var(--c); --tint-ink: #fff; --amber: #FFB34D; --amber-ink: #14161A; }
+  .card[data-tone="light"] { background: var(--tintbg); }
+  .card[data-tone="paper"] { background: #fff; }
+  .card[data-tone="light"], .card[data-tone="paper"] { color: #14161A; --ink: #14161A; --ink-2: #2A2E36; --muted: #5B6270; --line: color-mix(in srgb, var(--c) 22%, #fff); --surface-2: #F4F5F7; --tint: var(--tintbg); --tint-2: color-mix(in srgb, var(--c) 40%, #fff); --tint-ink: var(--c); --amber: var(--c); --amber-ink: #fff; }
+
+  /* story stages */
+  .progress i { background: rgba(255,255,255,.35); }
+  .progress i.on { background: #fff; }
+  .card[data-tone="light"] .progress i { background: color-mix(in srgb, var(--c) 25%, #fff); }
+  .card[data-tone="light"] .progress i.on { background: var(--c); }
+  .st-hook .hero { background: transparent; overflow: hidden; }
+  .st-hook .glyph { position: absolute; top: 56px; left: -16px; z-index: 0; font-family: var(--font-display); font-weight: 900; font-size: 300px; line-height: 1; color: rgba(255,255,255,.13); animation: float 7s ease-in-out infinite; }
+  .blob { position: absolute; z-index: 0; width: 260px; height: 260px; border-radius: 50%; background: rgba(255,255,255,.1); bottom: -70px; right: -80px; animation: drift 11s ease-in-out infinite; }
+  @keyframes float { 50% { transform: translateY(-14px) rotate(-4deg); } }
+  @keyframes drift { 50% { transform: translate(-40px, -30px) scale(1.12); } }
+  .st-hook .hero.has-img .glyph, .st-hook .hero.has-img .blob { display: none; }
+  .st-hook .hero .hero-img img { mix-blend-mode: luminosity; opacity: .55; animation: kenburns 16s ease-out both; }
+  .st-hook .hero .hero-img { background: var(--c); }
+  .st-hook .hero .hero-img::after { background: linear-gradient(180deg, color-mix(in srgb, var(--c) 35%, transparent) 0%, color-mix(in srgb, var(--c) 55%, transparent) 45%, var(--deep) 100%); }
+  .st-hook .hook { font-weight: 900; font-size: clamp(34px, 10vw, 46px); line-height: 1.1; text-shadow: none; animation: pop .55s cubic-bezier(.2,.9,.2,1.1) both; }
+  @keyframes pop { from { opacity: 0; transform: translateY(26px) scale(.96); } to { opacity: 1; transform: none; } }
+  .st-idea .band { position: relative; flex: 0 0 auto; height: 150px; overflow: hidden; background: var(--c); }
+  .st-idea .band .blob { width: 190px; height: 190px; bottom: -80px; right: 30px; }
+  .st-idea .band .hero-img { position: absolute; inset: 0; }
+  .st-idea .band .hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; mix-blend-mode: luminosity; opacity: .6; animation: kenburns 16s ease-out both; }
+  .st-idea .band .credit { position: absolute; bottom: 6px; inset-inline-start: 12px; font-size: 10px; color: rgba(255,255,255,.8); text-decoration: none; }
+  .st-idea .pad { padding-top: 22px; }
+  .c-chapter .idea { font-weight: 900; font-size: clamp(27px, 7.6vw, 36px); line-height: 1.14; }
+  .c-chapter .body { font-size: 18.5px; line-height: 1.6; }
+  .stage .next { color: rgba(255,255,255,.85); }
+  .stage .next::before { background: #fff; }
+  .st-points .k { font-family: var(--font-display); font-weight: 900; font-size: 28px; letter-spacing: 0; color: var(--c); margin-bottom: 16px; }
+  .st-points .points { gap: 16px; }
+  .st-points .points li { grid-template-columns: 30px 1fr; gap: 14px; font-size: 18.5px; font-weight: 500; }
+  .st-points .points li::before { content: none; }
+  .st-points .points li b { font-family: var(--font-display); font-weight: 900; font-size: 38px; line-height: .95; color: var(--c); }
+  .st-points .apply { background: var(--c); color: #fff; border: 0; border-radius: 20px; padding: 18px; margin: 20px 0 14px; font-size: 17px; font-weight: 500; animation: rise .6s .45s cubic-bezier(.2,.7,.2,1) both; }
+  .st-points .apply b { color: #FFD9A0; }
+  .st-points .cover { background: #14161A; color: #fff; }
+
+  /* other cards */
+  .c-quote .scroll { background: transparent; }
+  .c-quote .big { font-weight: 800; }
+  .c-leader .hero { background: var(--c); color: #fff; }
+  .c-leader .hero .avatar { background: rgba(255,255,255,.2); color: #fff; box-shadow: 0 0 0 6px rgba(255,255,255,.18); }
+  .c-book .hero { background: transparent; }
+  .c-video .title, .c-article .title, .c-leader .name, .c-book .title { font-weight: 800; }
+  .card .scroll > * { animation: rise .45s cubic-bezier(.2,.7,.2,1) both; }
+
+  /* one action bar */
+  .foot { gap: 8px; padding: 12px 14px 16px; border-top: 1px solid var(--line); }
+  .foot .react { border: 0; padding: 0; gap: 8px; flex: 0 0 auto; }
+  .foot .react .q { display: none; }
+  .foot .react button, .foot > button.chip { position: relative; width: 46px; height: 46px; padding: 0; border-radius: 23px; justify-content: center; border: 1px solid var(--line); background: var(--surface-2); color: var(--ink); }
+  .foot .react button svg, .foot > button.chip svg { width: 21px; height: 21px; }
+  .foot .react button span, .foot > button.chip span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .foot .react button.on, .foot .react button.on.down, .foot > button.chip.saved { background: var(--ink); color: var(--c); border-color: var(--ink); }
+  .card[data-tone="light"] .foot .react button.on, .card[data-tone="paper"] .foot .react button.on, .card[data-tone="light"] .foot > button.chip.saved, .card[data-tone="paper"] .foot > button.chip.saved { background: var(--c); color: #fff; border-color: var(--c); }
+  .card[data-tone="dark"] .foot .react button.on, .card[data-tone="dark"] .foot > button.chip.saved { background: #fff; color: #14161A; border-color: #fff; }
+  .foot .links { flex: 1 1 auto; justify-content: center; flex-wrap: nowrap; min-width: 0; }
+  .foot .links .chip:nth-child(n+2) { display: none; }
+  .foot .links .chip { height: 46px; padding: 0 16px; border-radius: 23px; font-size: 14px; font-weight: 700; border: 1px solid var(--line); background: transparent; color: var(--ink); }
+  .foot .links .chip.primary { background: var(--ink); color: var(--c); border-color: var(--ink); }
+  .card[data-tone="paper"] .foot .links .chip.primary, .card[data-tone="light"] .foot .links .chip.primary { background: #14161A; color: #fff; border-color: #14161A; }
+  .card[data-tone="dark"] .foot .links .chip.primary { background: #fff; color: #14161A; border-color: #fff; }
+
+  /* onboarding tiles in the interest colour */
+  .tile .sw { background: var(--c); width: 34px; height: 8px; border-radius: 4px; }
+  .tile.on { background: var(--c); border-color: var(--c); color: #fff; }
+  .tile.on .sw { background: #fff; }
+  .tile .check { background: #fff; color: var(--c); }
+  .cta { font-family: var(--font-display); font-weight: 800; }
+  @media (prefers-reduced-motion: reduce) { .st-hook .glyph, .blob, .st-hook .hook, .card .scroll > *, .hero-img img { animation: none !important; } }
+
   /* Wide landscape screens (laptops): keep the card phone-shaped and centred. Tall screens keep full width. */
   @media (min-width: 720px) and (min-aspect-ratio: 4/5) {
     .feed { padding: 0; }
@@ -498,7 +580,8 @@
         const list = perBook[bid].sort((a, b) => a.chapter_index - b.chapter_index);
         const book = bookById[bid]; if (!book) return;
         const keyOf = c => 'ch:' + id + ':' + bid + ':' + c.chapter_index;
-        let c = list.find(x => !state.reactions[keyOf(x)]);
+        const finished = x => state.reactions[keyOf(x)] || (state.seen[keyOf(x)] && state.seen[keyOf(x)] < day);
+        let c = list.find(x => !finished(x));
         const done = !c;
         if (done) c = list[list.length - 1];
         byType.chapter.push({ type: 'chapter', key: keyOf(c), interest: meta, book, chapter: c, ordinal: list.indexOf(c) + 1, of: list.length, done, liked: list.some(x => state.reactions[keyOf(x)] === 'up') });
@@ -545,6 +628,8 @@
   function card(it) {
     const c = el('article', 'card c-' + it.type);
     c.style.setProperty('--hue', it.interest.hue);
+    c.style.setProperty('--c', it.interest.color || '#B3124F');
+    c.dataset.tone = { chapter: 'field', video: 'dark', quote: 'field', leader: 'paper', article: 'paper', book: 'light' }[it.type] || 'paper';
     c.dataset.key = it.key;
     const scroll = el('div', 'scroll');
     c.appendChild(scroll);
@@ -554,8 +639,7 @@
     if (it.type === 'leader') renderLeader(scroll, it);
     if (it.type === 'book') renderBook(scroll, it);
     if (it.type === 'quote') renderQuote(scroll, it);
-    c.appendChild(foot(it));
-    c.appendChild(reactRow(it));
+    const f = foot(it); f.prepend(reactRow(it)); c.appendChild(f);
     return c;
   }
 
@@ -566,13 +650,11 @@
   // Idea cards are told as a short story the reader taps through: hook → idea → points → quiz & practice.
   function renderChapter(root, it) {
     const { book, chapter: ch } = it;
-    const hasQuiz = ch.quiz && ch.quiz.q_he;
     const bookline = `<div class="bookline"><div class="cover" data-cover="${esc(book.title)}|${esc(book.author)}">${esc(initials(book.title))}</div><div><div class="t">${esc(book.title)}</div><div class="a">${esc(book.author)}${book.year ? ' · ' + book.year : ''}</div></div></div>`;
     const stages = [
-      { cls: 'st-hook', html: `<div class="hero" data-img-query="${esc(ch.image_query || '')}" data-book-title="${esc(book.title)}"><div class="hero-body">${eyebrow('רעיון מהספר', it, `רעיון ${it.ordinal}`)}<h2 class="hook">${esc(ch.hook_he || ch.idea_he)}</h2><p class="tap"><span>הקש כדי לגלות</span></p></div></div>` },
-      { cls: 'st-idea', html: `<div class="pad">${eyebrow(book.title, it)}<h2 class="idea">${esc(ch.idea_he)}</h2><p class="body">${esc(ch.body_he)}</p><p class="next">הקש להמשך</p></div>` },
-      { cls: 'st-points', html: `<div class="pad"><p class="k">מה לקחת מזה</p><ul class="points">${(ch.points_he || []).map((p, i) => `<li style="animation-delay:${i * 140}ms">${esc(p)}</li>`).join('')}</ul>${ch.quote ? `<p class="quote">“${esc(ch.quote)}”</p>` : ''}<p class="next">${hasQuiz ? 'הקש לשאלה' : 'הקש להמשך'}</p></div>` },
-      { cls: 'st-quiz', html: `<div class="pad">${hasQuiz ? `<div class="quiz" data-answer="${ch.quiz.answer ? '1' : '0'}"><p class="k">נכון או לא נכון?</p><p class="q">${esc(ch.quiz.q_he)}</p><div class="opts"><button class="opt" data-v="1">נכון</button><button class="opt" data-v="0">לא נכון</button></div><p class="verdict" hidden></p><p class="explain" hidden>${esc(ch.quiz.explain_he || '')}</p></div>` : ''}${ch.apply_he ? `<div class="apply"><b>איך זה נראה בפועל</b>${esc(ch.apply_he)}</div>` : ''}${bookline}</div>` }
+      { cls: 'st-hook', html: `<div class="hero" data-img-query="${esc(ch.image_query || '')}" data-book-title="${esc(book.title)}"><div class="glyph" aria-hidden="true">?</div><div class="blob" aria-hidden="true"></div><div class="hero-body">${eyebrow('רעיון מהספר', it, `רעיון ${it.ordinal}`)}<h2 class="hook">${esc(ch.hook_he || ch.idea_he)}</h2><p class="tap"><span>הקש כדי לגלות</span></p></div></div>` },
+      { cls: 'st-idea', html: `<div class="band" data-img-query="${esc(ch.image_query || '')}" data-book-title="${esc(book.title)}"><div class="blob" aria-hidden="true"></div></div><div class="pad">${eyebrow(book.title, it)}<h2 class="idea">${esc(ch.idea_he)}</h2><p class="body">${esc(ch.body_he)}</p><p class="next">הקש להמשך</p></div>` },
+      { cls: 'st-points', html: `<div class="pad"><p class="k">מה לקחת מזה</p><ul class="points">${(ch.points_he || []).map((p, i) => `<li style="animation-delay:${i * 160}ms"><b>${i + 1}</b><span>${esc(p)}</span></li>`).join('')}</ul>${ch.apply_he ? `<div class="apply"><b>איך זה נראה בפועל</b>${esc(ch.apply_he)}</div>` : ''}${ch.quote ? `<p class="quote">“${esc(ch.quote)}”</p>` : ''}${bookline}</div>` }
     ];
     root.innerHTML = `<div class="progress">${stages.map(() => '<i></i>').join('')}</div><div class="stage"></div>`;
     const stageEl = root.querySelector('.stage');
@@ -581,12 +663,12 @@
     const show = i => {
       cur = Math.max(0, Math.min(stages.length - 1, i));
       stageEl.className = 'stage ' + stages[cur].cls;
+      root.parentElement.dataset.tone = ['field', 'deep', 'light'][cur] || 'light';
       stageEl.innerHTML = stages[cur].html;
       segs.forEach((sg, k) => sg.classList.toggle('on', k <= cur));
       root.scrollTop = 0;
       if (cur === 1 && ch.media && ch.media.youtube_id) explainer(stageEl, ch.media);
-      if (cur === 0 && state.mediaOK) resolveHeroes();
-      if (hasQuiz && cur === 3) wireQuiz(stageEl.querySelector('.quiz'));
+      if (cur < 2 && state.mediaOK) resolveHeroes();
       buzz(8);
     };
     show(0);
@@ -595,18 +677,6 @@
       if (cur < stages.length - 1) show(cur + 1); else stageEl.classList.add('bounce'), setTimeout(() => stageEl.classList.remove('bounce'), 300);
     });
     segs.forEach((sg, k) => sg.addEventListener('click', e => { e.stopPropagation(); show(k); }));
-  }
-  function wireQuiz(q) {
-    if (!q) return;
-    const answer = q.dataset.answer === '1';
-    q.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
-      const picked = b.dataset.v === '1', right = picked === answer;
-      q.classList.add(right ? 'right' : 'wrong');
-      q.querySelectorAll('.opt').forEach(x => { x.disabled = true; x.classList.toggle('chosen', x === b); x.classList.toggle('truth', (x.dataset.v === '1') === answer); });
-      const v = q.querySelector('.verdict'); v.textContent = right ? 'בדיוק. יפה.' : 'לא בדיוק.'; v.hidden = false;
-      q.querySelector('.explain').hidden = false;
-      buzz(right ? [20, 40, 20] : 60);
-    }));
   }
   const buzz = p => { try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) {} };
 
@@ -867,7 +937,7 @@
     return img && j.type === 'standard' ? { src: img.source, page: j.content_urls && j.content_urls.desktop && j.content_urls.desktop.page, credit: 'Wikipedia' } : null;
   }
   async function resolveHeroes() {
-    const nodes = Array.from(document.querySelectorAll('.c-chapter .hero:not([data-done])'));
+    const nodes = Array.from(document.querySelectorAll('.c-chapter .hero:not([data-done]), .c-chapter .band:not([data-done])'));
     for (const n of nodes) {
       n.dataset.done = '1';
       const q = n.dataset.imgQuery, title = n.dataset.bookTitle;
@@ -901,7 +971,7 @@
     const tiles = $('#tiles', s);
     state.index.interests.forEach(m => {
       const t = el('button', 'tile' + (picked.has(m.id) ? ' on' : ''), `<span class="sw"></span><span class="n">${esc(m.name_he)}</span><span class="check">${ICON_CHECK}</span>`);
-      t.style.setProperty('--hue', m.hue); t.setAttribute('aria-pressed', picked.has(m.id));
+      t.style.setProperty('--hue', m.hue); t.style.setProperty('--c', m.color || '#B3124F'); t.setAttribute('aria-pressed', picked.has(m.id));
       t.addEventListener('click', () => { picked.has(m.id) ? picked.delete(m.id) : picked.add(m.id); t.classList.toggle('on', picked.has(m.id)); t.setAttribute('aria-pressed', picked.has(m.id)); $('#go', s).disabled = picked.size === 0; });
       tiles.appendChild(t);
     });
@@ -926,6 +996,7 @@
         <button class="ghost ${state.theme === 'light' ? 'on' : ''}" data-theme="light">בהיר</button></div></div>
       <div class="sect"><h3>שמורים (${state.saved.length})</h3><div class="list" id="savedList"></div></div>
       <div class="sect"><h3>המקורות</h3><p class="fine" style="margin:0 0 10px">כל ספר, אדם וכתב עת שמזינים את הלפיד, לפי תחום. שום דבר לא מומצא: כל כרטיס מקשר למקור שלו.</p><div id="srcs"></div></div>
+      <div class="sect"><h3>התגובות שלי</h3><p class="fine" style="margin:0 0 10px">התגובות נשמרות רק בטלפון הזה. שיתוף שולח רשימה של מה שאהבת ומה לא, כדי שהתוכן הבא ייבחר לפיה.</p><button class="ghost" id="shareReact">שתף את התגובות שלי</button></div>
       <div class="sect"><button class="ghost" id="resetSeen">אפס את מה שכבר ראיתי ואת התגובות</button></div>`);
     const sel = $('#sel', s);
     state.selected.forEach(id => { const m = state.index.interests.find(x => x.id === id); if (m) sel.appendChild(el('div', 'row', `<span>${esc(m.name_he)}</span>`)); });
@@ -950,9 +1021,30 @@
       </div>`;
       srcs.appendChild(g);
     });
+    $('#shareReact', s).addEventListener('click', async () => {
+      const text = reactionsReport();
+      try { if (navigator.share) { await navigator.share({ title: 'לפיד: התגובות שלי', text }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
+      try { await navigator.clipboard.writeText(text); toast('הועתק. הדבק בשיחה עם Claude'); } catch (e) { toast('לא הצלחתי להעתיק'); }
+    });
     $('#resetSeen', s).addEventListener('click', () => { state.seen = {}; store.set('seen', {}); state.reactions = {}; store.set('reactions', {}); buildItems(); renderFeed(true); toast('אופס'); s.remove(); });
   }
 
+  // A plain-text list of what the reader liked and disliked, by item, for tuning the next content run.
+  function reactionsReport() {
+    const label = {};
+    Object.keys(state.interests).forEach(id => {
+      const d = state.interests[id]; const books = Object.fromEntries((d.books || []).map(b => [b.id, b]));
+      (d.chapters || []).forEach(c => { const b = books[c.book_id]; if (!b) return; label['ch:' + id + ':' + c.book_id + ':' + c.chapter_index] = 'רעיון | ' + b.title + ' | ' + c.idea_he; label['qt:' + id + ':' + c.book_id + ':' + c.chapter_index] = 'ציטוט | ' + b.title; });
+      (d.leaders || []).forEach(L => { label['ld:' + id + ':' + L.id] = 'מוביל דעה | ' + L.name; (L.videos || []).forEach(v => { label['vd:' + id + ':' + v.youtube_id] = 'סרטון | ' + L.name + ' | ' + v.title; }); });
+      (d.publications || []).forEach(P => (P.articles || []).forEach(a => { label['ar:' + id + ':' + hashStr(a.url)] = 'מאמר | ' + P.name + ' | ' + a.title; }));
+      (d.books || []).forEach(b => { label['bk:' + id + ':' + b.id] = 'ספר | ' + b.title; });
+    });
+    const groups = { up: [], ok: [], down: [] };
+    Object.keys(state.reactions).forEach(k => { const g = groups[state.reactions[k]]; if (g) g.push('- [' + k.split(':')[1] + '] ' + (label[k] || k)); });
+    const NL = String.fromCharCode(10);
+    const part = (t, a) => t + ' (' + a.length + ')' + NL + (a.length ? a.join(NL) : '-');
+    return ['לפיד: התגובות שלי', 'תחומים: ' + state.selected.join(', '), 'נצפו: ' + Object.keys(state.seen).length, '', part('אהבתי', groups.up), '', part('סבבה', groups.ok), '', part('לא בשבילי', groups.down)].join(NL);
+  }
   function updateWeekLabel() { $('#weekLabel').textContent = state.selected.length ? 'שבוע ' + weekNumber() : ''; }
   let toastT;
   function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 1600); }

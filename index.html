@@ -1067,7 +1067,7 @@
   }
   // Self-update: an installed app stays alive in the background and would otherwise keep an old copy.
   // The publish workflow stamps BUILD and writes version.json; when they differ, refresh once.
-  const BUILD = '__BUILD__';
+  const BUILD = 'e9d205256fc6e513c8ab92e3b795f9126d27b7eb';
   let lastCheck = 0;
   async function checkUpdate() {
     if (BUILD.indexOf('__') === 0 || Date.now() - lastCheck < 120000) return;
